@@ -1,0 +1,68 @@
+{
+  "kdv-all-critical-lean/deps/kdv_base/KdV/Operator/Shifts.lean": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source_sha256": "7006eb2441f1a1cc5e360b0dc10ab822b879ca1dd0f50e9c7acb11740b7dec94",
+    "adaptation": "PDEControl.Duality.Generator"
+  },
+  "kdv-all-critical-lean/deps/kdv_base/KdV/Operator/Balakrishnan.lean": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source_sha256": "b2cf68c20e095733913988ed440059825b70e15846f17ae988f19a66f297787a",
+    "adaptation": "PDEControl.Duality.Generator"
+  },
+  "kdv-all-critical-lean/deps/kdv_base/KdV/Control/Yosida.lean": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source_sha256": "3e2de6d568c5538373ca3e699bf7f5d64c9c13f71410ce3ec7393ba837004075",
+    "adaptation": "PDEControl.Duality.Generator"
+  },
+  "kdv-all-critical-lean/deps/kdv_base/KdV/Control/YosidaLimit.lean": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source_sha256": "5a88a219c10aa6d63e8a493cf4e09f1562970802bea3d6fbe320d29fe54181fe",
+    "adaptation": "PDEControl.Duality.Generator"
+  },
+  "kdv-all-critical-lean/deps/kdv_base/KdV/Control/HomogeneousEvolution.lean": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source_sha256": "032414937b30d9c723b987b9481f4c5ac36b29583fd69717d347e9507cc67a2d",
+    "adaptation": "PDEControl.Duality.Generator"
+  },
+  "kdv-all-critical-lean/deps/kdv_base/KdV/Control/HomogeneousGenerator.lean": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source_sha256": "3b8ff20f597b5fbeda54c1a948de13a4fb416a5078143ae01d27539b91aa0f16",
+    "adaptation": "PDEControl.Duality.Generator"
+  },
+  "kdv-all-critical-lean/KdVFull/Linear/ForcedOrbit.lean": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source_sha256": "5f7955963b198e54ba203ba60bde98f5d62faf42324a492831744f23a83f23dd",
+    "adaptation": "PDEControl.Duality.Duhamel"
+  },
+  "noslip-ns-lean/NoSlip/DuoB/F21Resolvent.lean": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source_sha256": "0b84d46a2095e7565fc33d4d99d5aa9105c1a2080c4c3ab9e2153a43b06eecfa",
+    "adaptation": "PDEControl.Duality.HUM"
+  },
+  "noslip-ns-lean/NoSlip/A/LinearDuhamel.lean": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source_sha256": "45e5b7d09d3bb63e2dd7d4e66a85b11e5a0bd3395c08c3608aaea88ea664b267",
+    "adaptation": "PDEControl.Duality.Bochner"
+  },
+  "kdv-all-critical-lean/deps/kdv_base/KdV/Control/EnergySpace.lean": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source_sha256": "3b7b4d3d5228af68e4404165b2522a7143626f137a0b91b847f5ab2510a31f8d",
+    "adaptation": "PDEControl.Duality.EnergySpace"
+  },
+  "noslip-ns-lean/NoSlip/B/HilbertExtension.lean": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source_sha256": "fbacecaa593124d2532dda71b0f70f37bd48a5a28b966d9b4bf2316beca333d8",
+    "adaptation": "PDEControl.Duality.Admissible"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "PDEControl.Vendor.ComplexSinc": {
+    "adapted_sha256": "dfcde9b8ac21c89da2320c9078bf042adbf23543bf97298209f8f5abe209a136",
+    "sha256": "dfcde9b8ac21c89da2320c9078bf042adbf23543bf97298209f8f5abe209a136",
+    "source": "https://github.com/google-deepmind/formal-papers/blob/a83cc06f548cf3e81555fba2de928e8d66fbe8e5/PaperLib/Analysis/SpecialFunctions/ComplexSinc.lean"
+  },
+  "PDEControl.Vendor.Continuous": {
+    "adapted_sha256": "ea15945960c03cb779f6628e4d73ac689327395ba3141f69141cc92dbfd5e857",
+    "sha256": "148fdd938ffcd86ef70685f93a455214d70a5c4e84d4d43a65b86aed242f0704",
+    "source": "https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/MeasureTheory/Function/AEEqOfIntegral/Continuous.lean"
+  },
+  "PDEControl.Vendor.Defs": {
+    "adapted_sha256": "6941988ef68ec5484be70df4c77246ec941b29c907af083904f513853e8bba9d",
+    "sha256": "6941988ef68ec5484be70df4c77246ec941b29c907af083904f513853e8bba9d",
+    "source": "https://github.com/google-deepmind/formal-papers/blob/a83cc06f548cf3e81555fba2de928e8d66fbe8e5/PaperLib/Analysis/LaplaceTransform/PaleyWiener/Defs.lean"
+  },
+  "PDEControl.Vendor.Heat": {
+    "adapted_sha256": "9f67d0cdb274e753c3dbbb3b79f3f83f9ee9a0e9bfca3b398127bf239d0c7558",
+    "sha256": "443de1555a546309bacc477a2590e0ebffc515de9aac5191b8e6c7f3ff5c77d1",
+    "source": "https://github.com/google-deepmind/formal-papers-2020/blob/de9e00702beb677229bd1134aabfdf49be910caf/arxiv/2008.02094/Papers/arxiv_2008_02094/HeatSemigroup.lean"
+  },
+  "PDEControl.Vendor.HeatExponentialBiorthogonal": {
+    "adapted_sha256": "c95536e0811ef36853e517dea9a9926b23c411f6719cde2e32bbadb43a1891b3",
+    "sha256": "b8e49aa1438c82d9710af487016467c87aeda668c0102aae1757cb70403f125c",
+    "source": "https://github.com/google-deepmind/formal-papers/blob/a83cc06f548cf3e81555fba2de928e8d66fbe8e5/PaperLib/Analysis/Fourier/HeatExponentialBiorthogonal.lean"
+  },
+  "PDEControl.Vendor.Orthogonality": {
+    "adapted_sha256": "28557863c2f84c69096d816ac73c2d45d04bdb6ef675adac2cd3d89e4d364930",
+    "sha256": "28557863c2f84c69096d816ac73c2d45d04bdb6ef675adac2cd3d89e4d364930",
+    "source": "https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/SpecialFunctions/Trigonometric/Orthogonality.lean"
+  },
+  "PDEControl.Vendor.RealIdentity": {
+    "adapted_sha256": "e170d24945ba1fa4cbdc1c70cdfc1e944c3c0fd9c6d86f591b9cf7107214f7ac",
+    "sha256": "e170d24945ba1fa4cbdc1c70cdfc1e944c3c0fd9c6d86f591b9cf7107214f7ac",
+    "source": "https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Complex/RealIdentity.lean"
+  },
+  "PDEControl.Vendor.SineCosineSeries": {
+    "adapted_sha256": "07b97cf7d2dadfc7f2b7b107f99fdd1e30acff32cb1dd5a3b6fec6acf6960008",
+    "sha256": "895f25f7561ae302fc511f8ea8bde9b1c826f792b1e25ac7075e294a786e543f",
+    "source": "https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Fourier/SineCosineSeries.lean"
+  },
+  "PDEControl.Vendor.Truncated": {
+    "adapted_sha256": "e496ebe278d3af3f2d71bb71590fc6b43673546da725c531afbd26f88d429d12",
+    "extra_source": {
+      "sha256": "d6493da8113a7a393218163185775bca12db13e8d65424ba0d044905fd76b38b",
+      "source": "https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/MeasureTheory/Integral/Exp/Complex.lean#L146-L153"
+    },
+    "sha256": "0bed232816b2ed94758a22e08d635d76d2f0ad5d506893f910df02c0de531633",
+    "source": "https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/LaplaceTransform/Truncated.lean"
+  },
+  "PDEControl.Vendor.TwoSided": {
+    "adapted_sha256": "6684af9bd70d8371f36f1b9e310addf27ae17988dbbaa5aa07fcb0044292b41d",
+    "sha256": "8c8c5897eca38d63c9ebb9d33d26c618796e91b172e0cb4da26468f203862f57",
+    "source": "https://github.com/google-deepmind/formal-papers/blob/a83cc06f548cf3e81555fba2de928e8d66fbe8e5/PaperLib/Analysis/LaplaceTransform/PaleyWiener/TwoSided.lean"
+  },
+  "PDEControl.Vendor.Uniqueness": {
+    "adapted_sha256": "f3fd38388a2cce99fb687db324024f225eac2ff98d06999513a00db44b0db090",
+    "sha256": "53afd1fe7d3b0f3c52f9152402778b7a175f102b94f37655675defd804c28dc9",
+    "source": "https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Analysis/Fourier/Uniqueness.lean"
+  }
+}

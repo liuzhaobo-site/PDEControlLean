@@ -1,0 +1,889 @@
+{
+  "archive": "noslip-ns-lean-v1.0.0.zip",
+  "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+  "modules": {
+    "PDEControl.Domain.A.Rellich": {
+      "source": "noslip-ns-lean/NoSlip/A/Rellich.lean",
+      "sha256": "d80ddb4971a591ceb4c9b08944757d302691cdc02f1b497d6de20edc8e9c8269",
+      "adapted_sha256": "c82f94cf96358fd1eeaee32245dec1bc959bcd5cb3a50adf946a0a4615a18ab3",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "Rellich compact embedding",
+        "solenoidal",
+        "Navier Stokes"
+      ],
+      "summaries": {
+        "near_test": "Approximate an energy unit ball element by a bounded energy test in L\u00b2.",
+        "compact_inclusion": "Compactness of the Dirichlet solenoidal energy space embedding into L\u00b2."
+      }
+    },
+    "PDEControl.Domain.A.AverageSampling": {
+      "source": "noslip-ns-lean/NoSlip/A/AverageSampling.lean",
+      "sha256": "e3b3a4aee598b009a397ad1e0152d8e9ade9796125f6c37a4f7b4d5d036ebf75",
+      "adapted_sha256": "d9a7710c9e54f1edbc821f48c4eec13c7b92aa0618c60525a448c0235d0827b3"
+    },
+    "PDEControl.Domain.A.UniformApprox": {
+      "source": "noslip-ns-lean/NoSlip/A/UniformApprox.lean",
+      "sha256": "ce987e4cf3fd0db4d99412f8f9aad6804ac855ff2545d76af33af29433419482",
+      "adapted_sha256": "9a8f6eda03e063614b216f11d2de9702dc9514f8bcaa4a6f14a54033d4d4762c",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "mollifier",
+        "uniform approximation",
+        "energy"
+      ],
+      "summaries": {
+        "shift_bound": "Bound the integrated translation error by the weighted kernel radius squared and dissipation.",
+        "mean_gap": "Bound the integrated squared smoothing error by radius squared times dissipation.",
+        "average_gap": "Bound the L\u00b2 smoothing error by the outer radius for tests of dissipation at most one."
+      }
+    },
+    "PDEControl.Domain.A.MollifierDifference": {
+      "source": "noslip-ns-lean/NoSlip/A/MollifierDifference.lean",
+      "sha256": "2a0b3bdd9bf63135bf02f3fb2f5f641301a4d8acfaba8991179279abd8f623f1",
+      "adapted_sha256": "e5b1096c9101a9daea6ca27ffcc0749f5f5318fc75bf8f4ff6b42c70cd3ca126"
+    },
+    "PDEControl.Domain.A.TranslationEnergy": {
+      "source": "noslip-ns-lean/NoSlip/A/TranslationEnergy.lean",
+      "sha256": "c8ebfe073b28f207e99f0b20e28e58998cb2e12748e2399885cd7bdd46f17ee0",
+      "adapted_sha256": "0e1b4a4f0bced22a77b2cd322b5d6c4e6cf55ca8c355e65b7c61ea94d8f441cc",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "translation estimate",
+        "gradient energy"
+      ],
+      "summaries": {
+        "translation_energy": "Bound the squared translation error by displacement squared times Dirichlet energy."
+      }
+    },
+    "PDEControl.Domain.A.LineSquare": {
+      "source": "noslip-ns-lean/NoSlip/A/LineSquare.lean",
+      "sha256": "a9e2b4bb9d537ce23791680b760cd6740185d21ec7e9eaa347b1166ea2ebccbb",
+      "adapted_sha256": "b2216e0463fb1926f308aaed052906fd9097be482551ef8561d96921465011eb"
+    },
+    "PDEControl.Domain.A.SegmentEnergy": {
+      "source": "noslip-ns-lean/NoSlip/A/SegmentEnergy.lean",
+      "sha256": "50cc4644518e55b7e113e7b4020227b892c1eada24948679bb07a0083ded64bf",
+      "adapted_sha256": "37f0b1bf449472bbc6ca844e3c8c1083f34fcde8ded9dcf20d90e53393a4d73d"
+    },
+    "PDEControl.Domain.NS.ClassicalSlice": {
+      "source": "noslip-ns-lean/NoSlip/NS/ClassicalSlice.lean",
+      "sha256": "f3407269415b5c321945d35f6abb9d3c05a6e501185c7121807627c73d1fb471",
+      "adapted_sha256": "71e316cd87f306dc92c827cb361a79c06d188429358996b35296a81968fc5f1a",
+      "namespace": "NoSlip.NS",
+      "keywords": [
+        "weak gradient",
+        "advection",
+        "classical derivative"
+      ],
+      "summaries": {
+        "classical_ibp": "Integrate a smooth field by parts against a compactly supported test.",
+        "Sobolev.classical": "Weak gradient columns agree almost everywhere with the derivatives of a smooth representative.",
+        "Sobolev.advect_classical": "For a smooth representative the weak advection formula gives every directional derivative on one full measure set."
+      }
+    },
+    "PDEControl.Domain.NS.GraphUnique": {
+      "source": "noslip-ns-lean/NoSlip/NS/GraphUnique.lean",
+      "sha256": "76c5599737af3dde107be5a790b27443233bb169f380c0f76c43d0459b4152c3",
+      "adapted_sha256": "18d397fbd0c220eb55915d1ef593e1ab8b1d67a8cbb8b3b1a781372c90749a4a",
+      "namespace": "NoSlip.NS",
+      "keywords": [
+        "weak derivative",
+        "uniqueness",
+        "open domain"
+      ],
+      "summaries": {
+        "field_zero_of_tests": "An L\u00b2 field annihilating interior tests vanishes on an open region.",
+        "Sobolev.of_zero": "The derivative of the zero field is zero.",
+        "Sobolev.unique": "Weak Jacobians on open sets are unique.",
+        "Dirichlet.unique": "Uniqueness of the zero extension gradient.",
+        "StrongOn.gradient_match": "Strong trajectories with a common endpoint velocity have matching gradients at the join.",
+        "Sobolev.congr_value": "Equal velocity data on an open region have identical weak gradients."
+      }
+    },
+    "PDEControl.Domain.NS.GraphClosed": {
+      "source": "noslip-ns-lean/NoSlip/NS/GraphClosed.lean",
+      "sha256": "a26e6622eba80ee9fd741aec1aef492bd30e381e6355bac44eb9dd61ca652df6",
+      "adapted_sha256": "f51f0f2a1a24330219df3786531ff62174ad2bbe072667f51ccf1e5679c983f8",
+      "namespace": "NoSlip.NS",
+      "keywords": [
+        "closed graph",
+        "Sobolev",
+        "weak derivative"
+      ],
+      "summaries": {
+        "jacobian_iff_probe": "Characterize a weak Jacobian by L\u00b2 pairings.",
+        "weak_jacobian_graph_closed": "The graph is closed for any prescribed scalar test class.",
+        "WeakJacobian.limit": "Strong limits of fields and their weak gradients preserve the graph.",
+        "sobolev_closed": "Closedness of the free Sobolev graph.",
+        "dirichlet_closed": "Closedness of the zero extension graph.",
+        "WeakJacobian.add": "Addition preserves the weak Jacobian relation.",
+        "WeakJacobian.smul": "Scalar multiplication preserves the weak Jacobian relation.",
+        "WeakJacobian.sub": "Subtraction preserves the weak Jacobian relation."
+      }
+    },
+    "PDEControl.Domain.NS.Trajectory": {
+      "source": "noslip-ns-lean/NoSlip/NS/Trajectory.lean",
+      "sha256": "e9b76396758ff5abdd4a20a0f17dde5e2cd641536331b4a800ade42498937739",
+      "adapted_sha256": "bff3f0fa5123c715e274d6533c1108fd5f01fa9eaa4d8ad0079f7353dba37be5"
+    },
+    "PDEControl.Domain.NS.Dirichlet": {
+      "source": "noslip-ns-lean/NoSlip/NS/Dirichlet.lean",
+      "sha256": "a10e972c37c706074b09d7fd44dec2d2349cd1e3c927eb10ee42d3a9dfd253e8",
+      "adapted_sha256": "7492e9c2d0b391b3468b02b058c1ab326793f050600ef171f6d83ddf98075d5d",
+      "namespace": "NoSlip.NS",
+      "keywords": [
+        "Sobolev",
+        "H1",
+        "weak derivative",
+        "zero trace"
+      ],
+      "summaries": {
+        "WeakJacobian": "Distributional Jacobian with a specified test class.",
+        "Sobolev": "Free boundary vector Sobolev graph using interior tests.",
+        "Dirichlet": "Weak derivative of the zero extension tested across the boundary.",
+        "Dirichlet.sobolev": "The zero extension graph implies the interior graph.",
+        "diss": "Sum of squared column norms of the gradient.",
+        "diss_nonneg": "Gradient energy is nonnegative.",
+        "dirichlet_zero": "The zero field has zero Dirichlet derivative."
+      }
+    },
+    "PDEControl.Domain.NS.Space": {
+      "source": "noslip-ns-lean/NoSlip/NS/Space.lean",
+      "sha256": "12b4fedad6e6659e1cef820d49c7d387b78747f5da6eaa72159c666bc9724f64",
+      "adapted_sha256": "f2132382af2c03c2ab06b7685167a4f60318bfab38f35ab4c002fdbacf81a093",
+      "namespace": "NoSlip.NS",
+      "keywords": [
+        "Euclidean domain",
+        "Leray projection",
+        "solenoidal field"
+      ],
+      "summaries": {
+        "Space": "Euclidean space in dimension d.",
+        "Field": "Square integrable vector fields on a region.",
+        "Grad": "Columns of a square integrable Jacobian.",
+        "Regular": "Bounded connected open region with smooth local defining functions and nonvanishing boundary gradients.",
+        "Test": "Smooth solenoidal vector field supported compactly inside the region.",
+        "ScalarTest": "Ambient smooth compactly supported scalar function.",
+        "sol": "Orthogonal complement of the closed potential directions.",
+        "State": "Incompressible L\u00b2 state with weak zero normal trace.",
+        "sol_closed": "The solenoidal space is closed.",
+        "leray": "Orthogonal projection onto the solenoidal space.",
+        "leray_onto": "The Leray projection is surjective.",
+        "leray_inner": "Pairing with a solenoidal vector removes the projection.",
+        "leray_grad": "The projection annihilates gradient tests.",
+        "leray_quotient": "Two fields have equal projections exactly when their difference belongs to the closure of the potential span.",
+        "zero_extended_divergence": "Distributional incompressibility of the zero extension."
+      }
+    },
+    "PDEControl.Domain.NS.WeakNormal": {
+      "source": "noslip-ns-lean/NoSlip/NS/WeakNormal.lean",
+      "sha256": "0ea2d0c2cf94fe2f9ba0c8a9e8d26863ef543c7d63f01d38af8d391f63794574",
+      "adapted_sha256": "c3452274062ea9d7bb84a9a93fbdef0bb1d37a44bc2ec3fa3a0b4eaefc93eb13",
+      "namespace": "NoSlip.NS",
+      "keywords": [
+        "normal trace",
+        "distributional divergence"
+      ],
+      "summaries": {
+        "weak_normal_iff": "Characterization of solenoidal fields with weak zero normal trace by ambient gradient tests."
+      }
+    },
+    "PDEControl.Domain.NS.Momentum": {
+      "source": "noslip-ns-lean/NoSlip/NS/Momentum.lean",
+      "sha256": "1f6b4daa35ceb195331f9d53765531f8159c38f28bbe250ecfebe43abceeb555",
+      "adapted_sha256": "9f83f90aed4914c217e34ccdf55032869d285bd017c56e87967cd45ac611f05f"
+    },
+    "PDEControl.Domain.D.SquareJensen": {
+      "source": "noslip-ns-lean/NoSlip/D/SquareJensen.lean",
+      "sha256": "fc14d8481233cfa86a578cf21b2d7e7f654e6b20d2b22ee7cec76f81e755b1e6",
+      "adapted_sha256": "47dbd085e796f3a7d3b92fac0e3812894173e0942f92c1b3bf3eab1521257deb",
+      "namespace": "NoSlip.Push",
+      "keywords": [
+        "Jensen",
+        "convolution"
+      ],
+      "summaries": {
+        "square_jensen": "Bound a squared norm of a normalized weighted integral by the weighted second moment."
+      }
+    },
+    "PDEControl.Domain.A.DirichletMass": {
+      "source": "noslip-ns-lean/NoSlip/A/DirichletMass.lean",
+      "sha256": "efc16b976865649e930ad0efe9f064e44bbec534b6307c1624557b8fe795545f",
+      "adapted_sha256": "850a4984cac53ccdac9f94b463e6223aabae463c318a835628cadd7394126943"
+    },
+    "PDEControl.Domain.D.TestGraph": {
+      "source": "noslip-ns-lean/NoSlip/D/TestGraph.lean",
+      "sha256": "b2c37a1749b7c919b0e1f11799fde1c757235f9d29ed8e7e5c1f62f3c24f3a7c",
+      "adapted_sha256": "8fce78c157c88e3223e1434e412affeefa213ebf61f987fc3a4fa124cc949538"
+    },
+    "PDEControl.Domain.A.CorePair": {
+      "source": "noslip-ns-lean/NoSlip/A/CorePair.lean",
+      "sha256": "c3f445ec429dc5d2c844c689010b2401e4c8d53d0f9fd99c39a58bbfe40f3062",
+      "adapted_sha256": "33d96943f2679d721da6c819b8afc18e693906d51c2086b15c25fa5563b0862d"
+    },
+    "PDEControl.Domain.D.ZeroExtension": {
+      "source": "noslip-ns-lean/NoSlip/D/ZeroExtension.lean",
+      "sha256": "45d85e946a0df4264b8376fb88edfe20cb95954dc7a738f33350bbbc829821a3",
+      "adapted_sha256": "84c2362ef9123e32cb2bc93fda6ad336b60e444e8eb46e3aa6e7155cdbd707de",
+      "namespace": "NoSlip.Push",
+      "keywords": [
+        "zero extension",
+        "weak derivative",
+        "solenoidal"
+      ],
+      "summaries": {
+        "extend_mem": "Zero extension of a field on an open set preserves square integrability.",
+        "extend_back": "The zero extension agrees with the original field on its domain.",
+        "extend_support": "The support of the zero extension is contained in the domain.",
+        "extend_sol": "Zero extension of a solenoidal state satisfies the whole-space weak constraint.",
+        "integral_extend": "Transfer a weighted integral of a zero extension to the domain.",
+        "extend_derivative": "For Dirichlet data the distributional derivative of the zero extension is the extended gradient."
+      }
+    },
+    "PDEControl.Domain.D.WeakSol": {
+      "source": "noslip-ns-lean/NoSlip/D/WeakSol.lean",
+      "sha256": "002f884d3f81f9019dcfdf34ad04457ca04cdf285880e790b97fe09b30259880",
+      "adapted_sha256": "3420f40f35965ac1367a2764b20e4b64559e9b4de916a4726ba5e3d744079e0b"
+    },
+    "PDEControl.Domain.D.WholeWeak": {
+      "source": "noslip-ns-lean/NoSlip/D/WholeWeak.lean",
+      "sha256": "a755111597d5d7111207622cecadd4a927c36d3e7d1d3d7c4125f46dc9dce1ef",
+      "adapted_sha256": "11c4fd159291128e351bbdad41d063b46fb3c832e26281f263557e54ead549d0"
+    },
+    "PDEControl.Domain.NS.ClassicalDivergence": {
+      "source": "noslip-ns-lean/NoSlip/NS/ClassicalDivergence.lean",
+      "sha256": "ed0861c428fd1b5737446cd0186f35cd640ee2f2c83677fcacdc162461694c14",
+      "adapted_sha256": "3c5372fe3e579cfd6f8073667d2c0a0f0ebe7191fe662d777bb00c057b4fb1be",
+      "namespace": "NoSlip.NS",
+      "keywords": [
+        "divergence",
+        "solenoidal"
+      ],
+      "summaries": {
+        "classical_solenoidal": "A smooth representative of a solenoidal state has pointwise zero divergence in the open region."
+      }
+    },
+    "PDEControl.Domain.D.WholeMollifier": {
+      "source": "noslip-ns-lean/NoSlip/D/WholeMollifier.lean",
+      "sha256": "7a86f20cf6e1eee9f669c71e12d41bfff6f7341b0a0156397eb0a551e33eb5af",
+      "adapted_sha256": "5a391d273409514464987ab7c9ddbcee257718755ab817a8a687d492267b19f8"
+    },
+    "PDEControl.Domain.D.MollifierSquare": {
+      "source": "noslip-ns-lean/NoSlip/D/MollifierSquare.lean",
+      "sha256": "73c79a05e008718db23f3b95edf608f380cf2f892ea05f44160dba9f479411cb",
+      "adapted_sha256": "75c8b89e72a1b4ad639b7556ea48c91145e2dd2d4632aa836b896de7a22c4a32",
+      "namespace": "NoSlip.Push",
+      "keywords": [
+        "mollifier",
+        "convolution",
+        "L2 contraction"
+      ],
+      "summaries": {
+        "meanSquare_integrable": "Mollifying the squared norm of L\u00b2 data gives an integrable function.",
+        "meanSquare_mass": "Normalized mollification preserves the integral of the squared norm being averaged.",
+        "mollified_energy": "Bound the squared norm of a mollified field by the mollified squared norm pointwise.",
+        "smoothBy_two": "Smoothing preserves square integrability for locally integrable L\u00b2 data.",
+        "smoothBy_contraction": "Smoothing by the normalized bump is contractive in L\u00b2."
+      }
+    },
+    "PDEControl.Domain.D.InsideTube": {
+      "source": "noslip-ns-lean/NoSlip/D/InsideTube.lean",
+      "sha256": "c32bfd27ddecb2b14731cd7a3ca956d972080075588e0b21259b421e2f63ca3f",
+      "adapted_sha256": "f0d43521a2ae48b79c0203738be626d5881421837792a10d2c7716a3f3888c95"
+    },
+    "PDEControl.Domain.D.MollifierDiv": {
+      "source": "noslip-ns-lean/NoSlip/D/MollifierDiv.lean",
+      "sha256": "07dd0871872a62667f53acfb2384194b83fae0e299c2fa853ea322fe7911f611",
+      "adapted_sha256": "c71bdc74dcc5442d4fd2dc992dc781a696168fb5352a7d9d9e5a94cc3d5a78f4"
+    },
+    "PDEControl.Domain.D.RankTrace": {
+      "source": "noslip-ns-lean/NoSlip/D/RankTrace.lean",
+      "sha256": "5d73c8a5dfecf464e18a3df443f2d47a2395dfc506aecd8c3158113acd644d35",
+      "adapted_sha256": "3bd42878f12051916c22a553305c625a331d75a4325007600ba9a1c454d79744"
+    },
+    "PDEControl.Domain.D.ReflectedKernel": {
+      "source": "noslip-ns-lean/NoSlip/D/ReflectedKernel.lean",
+      "sha256": "fdccf781deb545f0212a0c7b158fc506b4b2e81f22ddfb08c01473b0c4bff2e7",
+      "adapted_sha256": "84b6b8903b1e1454898d41ce743e41b3f86b8ba591b8bf9fe47e811f08425dff"
+    },
+    "PDEControl.Domain.D.TwoNorm": {
+      "source": "noslip-ns-lean/NoSlip/D/TwoNorm.lean",
+      "sha256": "1cab7204a9f61615107c2c22cdceb328e87b6dcb0f86c368627fb90a79b24ba7",
+      "adapted_sha256": "5c3ed7f5137c56c374996a1f71b50361c03f22d60dae99e112236ea80c5b689a"
+    },
+    "PDEControl.Domain.D.D42_BochnerEhrling": {
+      "source": "noslip-ns-lean/NoSlip/D/D42_BochnerEhrling.lean",
+      "sha256": "eea060adfcbd8518e1debec12a6f1061f9b3e7b451d97ff97c7ddcbfe7029861",
+      "adapted_sha256": "eb46020e788ea3a10b7f9db313005ff89c272349f3a66c37f74ee10d048897a6",
+      "namespace": "NoSlip.D",
+      "keywords": [
+        "Ehrling",
+        "Bochner L2",
+        "finite observations"
+      ],
+      "summaries": {
+        "d3_L2_norm_sq_integral": "Express the squared Bochner L\u00b2 norm as the integral of the squared pointwise norm.",
+        "d3_L2_sq_integrable": "The squared pointwise norm of an L\u00b2 representative is integrable.",
+        "d3_compLp_sub": "Composition by a bounded linear operator preserves subtraction in L\u00b2.",
+        "d3_integrate_finite_tests": "Lift a fixed finite observation inequality to Bochner L\u00b2 with the same tests.",
+        "d3_ehrling_L2": "Obtain finitely many observations selected from a separating family in the integrated Ehrling inequality for a compact embedding."
+      }
+    },
+    "PDEControl.Domain.D.D41_EhrlingFinite": {
+      "source": "noslip-ns-lean/NoSlip/D/D41_EhrlingFinite.lean",
+      "sha256": "e62360282dccd7fbcee14f8924b84705fd86374c1c19126fc05d3af588eb0bfd",
+      "adapted_sha256": "e62360282dccd7fbcee14f8924b84705fd86374c1c19126fc05d3af588eb0bfd",
+      "namespace": "NoSlip.D",
+      "keywords": [
+        "Ehrling",
+        "compactness",
+        "finite observations"
+      ],
+      "summaries": {
+        "d3_compact_finite_tests": "Bound squared norms on a compact set by finitely many weighted tests from a separating family and a positive error.",
+        "d3_ehrling_finite": "Control the image norm squared by a small multiple of the source norm squared and finitely many weighted observations."
+      }
+    },
+    "PDEControl.Domain.D.FatouL2": {
+      "source": "noslip-ns-lean/NoSlip/D/FatouL2.lean",
+      "sha256": "d87cff2281abf039d2c76a76c4bfb089e35f15f45f731a8840ce8ba4fb708253",
+      "adapted_sha256": "a6330b3e9f5357f458783725cd88269afc5c81592fb34d9396fb203f70cc8ed9"
+    },
+    "PDEControl.Domain.D.FixedTransport": {
+      "source": "noslip-ns-lean/NoSlip/D/FixedTransport.lean",
+      "sha256": "c262844a7fbb5642771c08ed8a216295bb334dc5b81b86d69339ce0fbe6f4bc3",
+      "adapted_sha256": "52f042b531a7893fa20252b5c79561aaef432bdb82b2a7878831b326e4be9a14"
+    },
+    "PDEControl.Domain.D.TransportFamily": {
+      "source": "noslip-ns-lean/NoSlip/D/TransportFamily.lean",
+      "sha256": "6abd72f77d3f728990e026d7a81edf8b9451f16e2e5d730e095bb4b5df9f2563",
+      "adapted_sha256": "88ab0c86a7ac9510d51d94ee538c9f2f3af4ee75e8765ee7f6c485a594005773"
+    },
+    "PDEControl.Domain.D.TransportBound": {
+      "source": "noslip-ns-lean/NoSlip/D/TransportBound.lean",
+      "sha256": "b45f1a13198860268afcd3485d8444ce51c68b5f3dea2dc22b73baa7f3e4b870",
+      "adapted_sha256": "03e2870bed7f1805634aee0cfd904fb7177f255e712c821572a2093008ca6497"
+    },
+    "PDEControl.Domain.D.Motions": {
+      "source": "noslip-ns-lean/NoSlip/D/Motions.lean",
+      "sha256": "23d3428807602569dd647784a2a0bcab5bf6fa8f9eb9fc74d3c61080feca1a60",
+      "adapted_sha256": "40c1c07afea873933399ccb6d5f77b872706557126d37e4514b075be9543ac46"
+    },
+    "PDEControl.Domain.D.JacobianBounds": {
+      "source": "noslip-ns-lean/NoSlip/D/JacobianBounds.lean",
+      "sha256": "9d2c3e2fe3b99b15adb9f2e79a12133595942ff17183b1c48f84ea87eaca0560",
+      "adapted_sha256": "4316e5573383f7924a5fe8a8d48f91ce80e00a9f85f97b214640c2d69cad552b"
+    },
+    "PDEControl.Domain.D.SmallDiffeo": {
+      "source": "noslip-ns-lean/NoSlip/D/SmallDiffeo.lean",
+      "sha256": "bedb6c780d4bcd3bc22b1546841c1c2378182fbe6d9b89b17d790c9ce6c71bb5",
+      "adapted_sha256": "8e9ca4d111fd805092637c03f2401e0c5c4daff5ed037b7159830cb322f8ff59"
+    },
+    "PDEControl.Domain.D.SmallHomeomorphism": {
+      "source": "noslip-ns-lean/NoSlip/D/SmallHomeomorphism.lean",
+      "sha256": "b8ef86690302dd7acd210352251c255e4c379ee21cbdd546825fb35a8d80a551",
+      "adapted_sha256": "a9cc3d7a9402f91567967ae968f5d904de463e6d064041cadb9ecfcb644569f3"
+    },
+    "PDEControl.Domain.D.UniformPush": {
+      "source": "noslip-ns-lean/NoSlip/D/UniformPush.lean",
+      "sha256": "728b291b055757293e7d03690b619ce57f7ac550928ba2e13a05af89c4b3aa17",
+      "adapted_sha256": "896982764b49116bd7cce06aea5449ec4c92e932a8efb8ce7b37679f0498d1d6"
+    },
+    "PDEControl.Domain.D.InwardSegment": {
+      "source": "noslip-ns-lean/NoSlip/D/InwardSegment.lean",
+      "sha256": "93d7412e0f53d977b8cdd0b18747b739377b1ae7b702b1544d73f7058d388dba",
+      "adapted_sha256": "401b0316799fbdf5ba8a018f2f244cc5257c8cac703db9b00ac254b2c9d1bbc2"
+    },
+    "PDEControl.Domain.A.BoundaryCharts": {
+      "source": "noslip-ns-lean/NoSlip/A/BoundaryCharts.lean",
+      "sha256": "a403a158a7502c76972cbdcbacd3aa70307f4dd5dc3ba2b3f52fc39d7be955bd",
+      "adapted_sha256": "b9f0cb2fe6bc95d9f07cfeb4354d900250c68f2afa1f91e2d49ae31e44384d04"
+    },
+    "PDEControl.Domain.A.GlobalNormal": {
+      "source": "noslip-ns-lean/NoSlip/A/GlobalNormal.lean",
+      "sha256": "88919c326a1c9d940a0c270039421b9da589d7cb0505c0b216efb4b4995731c9",
+      "adapted_sha256": "30feb29aa128ef142c99ea76681890650749091d1c70eed447c6d230b4a7c514"
+    },
+    "PDEControl.Domain.A.BumpWeights": {
+      "source": "noslip-ns-lean/NoSlip/A/BumpWeights.lean",
+      "sha256": "df9e556c5abd32492c9dd418bacd5e6a5794fa3bd4eec84175060021941abbb7",
+      "adapted_sha256": "60dc9e3e349fa13a61c748541a35e10150e3bfc12f431933d1fd8d648ac832df"
+    },
+    "PDEControl.Domain.A.FiniteAtlas": {
+      "source": "noslip-ns-lean/NoSlip/A/FiniteAtlas.lean",
+      "sha256": "da9396cfd6b6c3fd9c7e70ce6ea283531d86c9677b8bad725fb8c1481ffce1dd",
+      "adapted_sha256": "f35626a4256ab559495653be073a3167cd150ea4dae5f3a6354f756fdc744aa3"
+    },
+    "PDEControl.Domain.A.BoundaryChart": {
+      "source": "noslip-ns-lean/NoSlip/A/BoundaryChart.lean",
+      "sha256": "6876219388ee1835ce7e1fd42daee1d91fececd1339f9321648bb39a6b1d0cca",
+      "adapted_sha256": "f5a071899cfa9a6aeb48b59c1451991659b05ac4564640c89c783d85c1afd89c"
+    },
+    "PDEControl.Domain.A.Flatten": {
+      "source": "noslip-ns-lean/NoSlip/A/Flatten.lean",
+      "sha256": "0e5857ddf243f21cdfe71f0fe2c6c298f267a9e18ef2f000f8076b32439f7821",
+      "adapted_sha256": "b86a0b24d0c64dd9830f36abdd5074d27dc9094d62d6166c7b7ab2e6f342e04f"
+    },
+    "PDEControl.Domain.A.InversePatch": {
+      "source": "noslip-ns-lean/NoSlip/A/InversePatch.lean",
+      "sha256": "b0f421eb09b9eb0ff2257dfa544dd9892f13a277bccb4543203f09208c68ed4a",
+      "adapted_sha256": "e7edb14b8f4f13f72fae5c1dd77631c476ff9808281e8eaf9e47344176d230d8"
+    },
+    "PDEControl.Domain.A.WallNormal": {
+      "source": "noslip-ns-lean/NoSlip/A/WallNormal.lean",
+      "sha256": "281f84c17b913d5e69b540ba1fc128b5ca8d77c6ba44df52fd9693124317d52f",
+      "adapted_sha256": "aca976d79bdc09beb1abbe8514b7d29b4ad7eeb17293e55863b84bc5c54397c8"
+    },
+    "PDEControl.Domain.A.LevelGeometry": {
+      "source": "noslip-ns-lean/NoSlip/A/LevelGeometry.lean",
+      "sha256": "cf374273397868ea36ee9e03fd74da1503ff490738b25d3a418722dd064d8633",
+      "adapted_sha256": "3d4bcf90ebcfe434b3f4468207a4fa25eb654072886618d53370d8ca31a00298"
+    },
+    "PDEControl.Domain.A.ConeOrder": {
+      "source": "noslip-ns-lean/NoSlip/A/ConeOrder.lean",
+      "sha256": "ae9c142203f17e0e81e9b15debe7052faf35ace1acf0cd2c4fddbd01c0bf0de1",
+      "adapted_sha256": "4de1c6742a4eb40c3ffa6859cefb6fcf567b15559c1dd24eea05d2b9ebb715a3"
+    },
+    "PDEControl.Domain.A.RaySign": {
+      "source": "noslip-ns-lean/NoSlip/A/RaySign.lean",
+      "sha256": "6fc8f96fae7f0464de7bb7cfcc3952f44e496298592bef485ab3c422e974c246",
+      "adapted_sha256": "2ad8bdd002b7bf30b0fc26b0ad9d8b714cc3517618e7de37b6ea655b165adaf3"
+    },
+    "PDEControl.Domain.D.MotionLimit": {
+      "source": "noslip-ns-lean/NoSlip/D/MotionLimit.lean",
+      "sha256": "e7d3675ead2628cb0191ef0984d3bae7e5f6d5c0639b6b13887703ec4fbdf43d",
+      "adapted_sha256": "56364fd6f1019bd3155dfd76d9659121b190135a9d017076299bea21e2eb6f9e"
+    },
+    "PDEControl.Domain.D.BoundedLp": {
+      "source": "noslip-ns-lean/NoSlip/D/BoundedLp.lean",
+      "sha256": "6855de8dbb733edacfa5deafcb544cec4450f6631c8993ba1bb31a8c3b1545fd",
+      "adapted_sha256": "c12b486523d9fc95bccceb114bd5fd6226d8977aaf5ab69f44e300904b6ef455"
+    },
+    "PDEControl.Domain.A.SamplingBounds": {
+      "source": "noslip-ns-lean/NoSlip/A/SamplingBounds.lean",
+      "sha256": "af2ac178628a9eed6758ad31731cfb6276dc11cdf151d9d97f395ea41a84120d",
+      "adapted_sha256": "971c1418db9dc2cf8487b1f04f377291e05f405a907912a8b99d2ab6a50ae922"
+    },
+    "PDEControl.Domain.A.Poincare": {
+      "source": "noslip-ns-lean/NoSlip/A/Poincare.lean",
+      "sha256": "c1c946f20b4e4f2604c40afb369363424f1b026c579e76a0b97bce99d15896e1",
+      "adapted_sha256": "e390196c57f3c4c59797f64ee31665968296d49cc07eee0b15e4ebfb02c4035d",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "Poincare inequality",
+        "Dirichlet energy"
+      ],
+      "summaries": {
+        "test_poincare": "Poincar\u00e9 bound for compactly supported solenoidal tests by a translation beyond the diameter.",
+        "continuous_diss": "The energy depends continuously on the gradient columns.",
+        "poincare": "Poincar\u00e9 inequality for solenoidal Dirichlet fields on regular bounded domains."
+      }
+    },
+    "PDEControl.Domain.D.Density": {
+      "source": "noslip-ns-lean/NoSlip/D/Density.lean",
+      "sha256": "56359c47a1ddf7161c6d4f23a0858dd6582c6457f64b807a6493524c4391bf57",
+      "adapted_sha256": "8ac49921ebc5d691a30cfb9595be7c61b098f85ae657a427291262b324625e57",
+      "namespace": "NoSlip.Analysis.D",
+      "keywords": [
+        "density",
+        "solenoidal",
+        "Sobolev",
+        "Piola"
+      ],
+      "summaries": {
+        "inward_pushforward": "Approximation of states by smooth solenoidal tests with simultaneous convergence of Dirichlet gradients.",
+        "dirichlet_density": "Approximate a finite energy solenoidal field in the graph norm."
+      }
+    },
+    "PDEControl.Domain.D.EnergyDensity": {
+      "source": "noslip-ns-lean/NoSlip/D/EnergyDensity.lean",
+      "sha256": "a788762f15f42e758670ee4f95e71420600caf08d51b24692401acd8b4547abc",
+      "adapted_sha256": "280445e4cae72a3124cec92b064f897722fe79d748001c1498f03a2b483c2d49"
+    },
+    "PDEControl.Domain.D.TrialLimit": {
+      "source": "noslip-ns-lean/NoSlip/D/TrialLimit.lean",
+      "sha256": "af2164108952dc767c14099b9acf96373a3e960f43a4b1e0dd8c64f819ead6c1",
+      "adapted_sha256": "8eac417eb2c3e7fca7deb4d1aecf6d8f3d3f2a0b96922a3fa107fd76f947d3e3"
+    },
+    "PDEControl.Domain.D.MovingLimit": {
+      "source": "noslip-ns-lean/NoSlip/D/MovingLimit.lean",
+      "sha256": "2b8ef4341e86d2d1c3a5a2070fc9d1e9eb6bfe312189a52e98f5b761acce517b",
+      "adapted_sha256": "5d88168920249f93de50aeb0bb506b69ff9bc62e5556a064b43f0962cac1dcd8"
+    },
+    "PDEControl.Domain.D.TestMotion": {
+      "source": "noslip-ns-lean/NoSlip/D/TestMotion.lean",
+      "sha256": "82c9510705070bcb3dea40e67b2be8318e998c08c67e0af6b16cef6a8d07b88d",
+      "adapted_sha256": "968a9e8c358abe2abe80aade23f2e2c3daa99e2193d50ebfd665f4fb38563882"
+    },
+    "PDEControl.Domain.D.PiolaWeight": {
+      "source": "noslip-ns-lean/NoSlip/D/PiolaWeight.lean",
+      "sha256": "863fded3c4980d9da41bd77895073218affc463e00480518c54dc4c4585fb4f9",
+      "adapted_sha256": "0320676d388eebcd80111c87049fab7ed48d7a5462a0f680cd47de078b871d8a"
+    },
+    "PDEControl.Domain.D.SmoothDet": {
+      "source": "noslip-ns-lean/NoSlip/D/SmoothDet.lean",
+      "sha256": "2a3411520e745b402d5f36ce5813db76abd04f0957a8df39e9c736fd0e4cc275",
+      "adapted_sha256": "ad5669ceb4f2a0d3b8706fb3474ed4b27de1232bb8b178d523aa66fab20fbb1c"
+    },
+    "PDEControl.Domain.D.Piola": {
+      "source": "noslip-ns-lean/NoSlip/D/Piola.lean",
+      "sha256": "6fc7db847cdccc7f9496991d7a9c6276ca09e680db9aec3dabcbd8c44ff8cef4",
+      "adapted_sha256": "d0fba81ca22c23211b5ac4656aff6500f92d59d0565ccfcd28c1b5c53c1e6fe2"
+    },
+    "PDEControl.Domain.D.PiolaSol": {
+      "source": "noslip-ns-lean/NoSlip/D/PiolaSol.lean",
+      "sha256": "1b99d1130bc7155d26d2d2141a5f3d741df73eac6004678cc8aea447fc5ac4ad",
+      "adapted_sha256": "d130cbe5acf42825a06e9a7b157db49c9984daccb6eec2a43c9e6d746d2d1109"
+    },
+    "PDEControl.Domain.D.ScaleChoice": {
+      "source": "noslip-ns-lean/NoSlip/D/ScaleChoice.lean",
+      "sha256": "39dc5acc29711350a1de827a904dc2ac70ed5242168af5b0292ccf68e30f98b7",
+      "adapted_sha256": "176f80e29aaad31f9df9f58dccf3a8716afbea9fa60903d1d23627e01cd9bd82"
+    },
+    "PDEControl.Domain.D.TrialGradient": {
+      "source": "noslip-ns-lean/NoSlip/D/TrialGradient.lean",
+      "sha256": "1b72e515a4c03d364928d2a9743c8186823d3aa270c0715521eee959129f7933",
+      "adapted_sha256": "083946b91c04db78892f44f15f723da887d2f24b7075cca3ad38c9b2fcec5d7b"
+    },
+    "PDEControl.Domain.D.PiolaGradient": {
+      "source": "noslip-ns-lean/NoSlip/D/PiolaGradient.lean",
+      "sha256": "dd496b241f9510fd3a7169b3970269f15f8bbb05ec6ce24fd61991c3bb2874c0",
+      "adapted_sha256": "3169a64aa9dbb27edf7c2078521d48ab2e80b16c1256e929ce45f282b59cb0f3"
+    },
+    "PDEControl.Domain.D.GradientWeights": {
+      "source": "noslip-ns-lean/NoSlip/D/GradientWeights.lean",
+      "sha256": "e8261e0f1c250793bdafd6c06aea1b0b3660a67070a568347e8eb09e0e272979",
+      "adapted_sha256": "24c3302b54a6c17b003d7b51d6aa757baae689d61be83a6fbaa9b69d80deb673"
+    },
+    "PDEControl.Domain.D.InverseDerivative": {
+      "source": "noslip-ns-lean/NoSlip/D/InverseDerivative.lean",
+      "sha256": "9646980d82d8529eb7b1612165f6b3aa658e99e208bead6ef24f01e6e5ca992f",
+      "adapted_sha256": "50ffb35e7139df213a5c5f565cbb2e7a0148b0ddbf78dea2e9f82eb9b2b2b8fa"
+    },
+    "PDEControl.Domain.D.RegularizeDerivative": {
+      "source": "noslip-ns-lean/NoSlip/D/RegularizeDerivative.lean",
+      "sha256": "cdd0dd2435a847d35e08def24902e9534ef007a5b7f14757658986af9303236f",
+      "adapted_sha256": "d76761177b5569f68f15a83b8144af62278ae9a2aeba9a7ba4c02eee5e1e40f4"
+    },
+    "PDEControl.Domain.A.FiniteSampling": {
+      "source": "noslip-ns-lean/NoSlip/A/FiniteSampling.lean",
+      "sha256": "2a8316f2d579afb4a1f6cdf6eede0482fe3608c23ff289be9d82b67266355d08",
+      "adapted_sha256": "bf9c9db50014c5e871e5c3a71bdc880347cb42cb491944882ddbe4df25c41f33"
+    },
+    "PDEControl.Domain.A.EnergySpace": {
+      "source": "noslip-ns-lean/NoSlip/A/EnergySpace.lean",
+      "sha256": "ac10f6737fb40acc155e8880d4459f5d15d9c1d973755be453b6a0fb2d8d4336",
+      "adapted_sha256": "727a8c6db6a0e6a1e6576fc70eaf7c58ad9b2520330da5f4f4d221378da19a11",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "Sobolev embedding",
+        "energy space",
+        "Dirichlet"
+      ],
+      "summaries": {
+        "Energy": "Solenoidal Dirichlet energy space realized through gradients.",
+        "norm_energy": "Squared energy space norm equals gradient energy.",
+        "primitive_graph": "The reconstructed velocity has the prescribed Dirichlet gradient.",
+        "primitive_unique": "A gradient determines its Dirichlet velocity uniquely.",
+        "primitive_bound": "Bounded reconstruction in the state norm.",
+        "inclusion": "Continuous embedding from the energy space to solenoidal L\u00b2.",
+        "inclusion_graph": "The embedded field retains its weak gradient.",
+        "inclusion_injective": "The energy space embedding is injective.",
+        "inclusion_range": "The range consists exactly of finite energy states.",
+        "inclusion_dense": "The energy space has dense image in the state space."
+      }
+    },
+    "PDEControl.Domain.A.HeatContinuity": {
+      "source": "noslip-ns-lean/NoSlip/A/HeatContinuity.lean",
+      "sha256": "324614830eebb643f9d33cd70274dd793fb25637913dd2f0f1751eb2a12a3a60",
+      "adapted_sha256": "f5c7c1dab211d872ae417e49f4d917f2e6d0eec587572b2d907e6e33fcc8f6d1",
+      "namespace": "NoSlip.Form.Spectrum",
+      "keywords": [
+        "Stokes semigroup",
+        "strong continuity"
+      ],
+      "summaries": {
+        "heat_continuous": "Strong continuity of the spectral evolution through time zero.",
+        "heat_joint": "Joint continuity in time and initial velocity."
+      }
+    },
+    "PDEControl.Domain.A.StokesHeat": {
+      "source": "noslip-ns-lean/NoSlip/A/StokesHeat.lean",
+      "sha256": "626a78d2c807fbc86221fba1acd387859d22f3bc71e7b1ebfdd7bde579dfe282",
+      "adapted_sha256": "11401fc3ff0117468f9fabf293655e7cc75730bdf6b4599f4f0e4e76f794634b",
+      "namespace": "NoSlip.Form.Spectrum",
+      "keywords": [
+        "Stokes semigroup",
+        "heat flow",
+        "contraction"
+      ],
+      "summaries": {
+        "heat_factor": "Bound the exponential symbol by one.",
+        "heat": "Stokes semigroup with the identity convention at negative parameters.",
+        "heat_coeff": "Heat evolution multiplies each mode by its exponential decay factor.",
+        "heat_norm": "The Stokes heat flow is contractive.",
+        "heat_zero": "The time zero map fixes every state.",
+        "heat_add": "Semigroup law for nonnegative times.",
+        "heat_symmetric": "Symmetry of the Stokes heat flow at nonnegative times."
+      }
+    },
+    "PDEControl.Domain.A.SpectralMultiplier": {
+      "source": "noslip-ns-lean/NoSlip/A/SpectralMultiplier.lean",
+      "sha256": "a109dcfa8b164d5e9517ea6ea611c1752f7ea10b620702d884a21869f9947d48",
+      "adapted_sha256": "11500429ef4e1b7cc2c3c535b76cc487b030505e53e9e648b2868373958309ef",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "spectral multiplier",
+        "Hilbert basis"
+      ],
+      "summaries": {
+        "multiplier_exists": "Realization of bounded diagonal multipliers between two Hilbert bases.",
+        "multiplier_norm": "The multiplier norm on a vector is bounded by the symbol bound times the input norm.",
+        "multiplier": "Continuous linear map associated to a bounded diagonal symbol.",
+        "multiplier_coeff": "Exact action of a diagonal multiplier on coordinates."
+      }
+    },
+    "PDEControl.Domain.A.Coordinates": {
+      "source": "noslip-ns-lean/NoSlip/A/Coordinates.lean",
+      "sha256": "49a931faf3c37cbc8ecd37ab855f88ae52ff50ff8df6b0382b881a93052e24e7",
+      "adapted_sha256": "d7ec99e226bec05c4f382ef24c0442332aea50b401a560a0b4c17c9690d244f5",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "Parseval",
+        "Hilbert basis"
+      ],
+      "summaries": {
+        "eq_of_coeff": "Uniqueness of vectors from their Hilbert coordinates.",
+        "parseval": "Sum of squared real coordinates equals the squared norm.",
+        "realize": "Realize any square summable family as Hilbert coordinates."
+      }
+    },
+    "PDEControl.Domain.A.SquareRoot": {
+      "source": "noslip-ns-lean/NoSlip/A/SquareRoot.lean",
+      "sha256": "3e25e801dc9d10e69f5abc732d3b79d81ea60935a992b3ac8f2aaf4651c8d0ff",
+      "adapted_sha256": "79bd540d669be5db6723ed624afbeeecbe9d13f7385705d83318f98bfb4cad36",
+      "namespace": "NoSlip.Form.Spectrum",
+      "keywords": [
+        "Stokes square root",
+        "form domain",
+        "energy space"
+      ],
+      "summaries": {
+        "Root": "Unbounded Stokes square root defined as a graph of spectral coefficients.",
+        "root_unique": "The square root graph is single valued.",
+        "root_sum": "Weighted squared coefficients sum to the squared norm of the square root.",
+        "root_exists": "Finite weighted energy gives a square root image.",
+        "energy_to_root": "Every energy vector belongs to the square root domain with matching norms.",
+        "root_to_energy": "Recover an energy space representative from the square root graph.",
+        "energy_graph": "Equivalence between the energy relation and the square root graph with a specified squared norm.",
+        "energy_series": "Exact characterization of finite energy by a weighted spectral sum."
+      }
+    },
+    "PDEControl.Domain.A.EnergyBasis": {
+      "source": "noslip-ns-lean/NoSlip/A/EnergyBasis.lean",
+      "sha256": "e8cb8372aae4e3ebde7f8d731b24d89c6af0ac47127dc6a39bcd1ecb29023147",
+      "adapted_sha256": "d8fc8a0e52c3a664cbe439c6692774c9eeb23dac4d90daa4d45bd90c8e519bb3",
+      "namespace": "NoSlip.Form.Spectrum",
+      "keywords": [
+        "Stokes basis",
+        "energy space"
+      ],
+      "summaries": {
+        "mode": "Normalized energy eigenmode associated with a velocity eigenvector.",
+        "mode_coeff": "Relation between energy and velocity coefficients.",
+        "mode_orthonormal": "Energy modes are orthonormal.",
+        "mode_total": "Energy modes have trivial orthogonal complement.",
+        "energyBasis": "Hilbert basis for the solenoidal energy space.",
+        "energy_coeff": "Energy coordinates are velocity coordinates scaled by the square root of the rate."
+      }
+    },
+    "PDEControl.Domain.A.StokesForm": {
+      "source": "noslip-ns-lean/NoSlip/A/StokesForm.lean",
+      "sha256": "706a0c5e7cd0064698e11851d6a4466d9bcc74f90111f83dd9d5ad21f8b3e0b1",
+      "adapted_sha256": "d2479a83acdf609bc75026cf0628fb9926a12ab4ecb947141256056d46891bc5",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "Stokes spectrum",
+        "compact inverse",
+        "Poincare",
+        "Rellich"
+      ],
+      "summaries": {
+        "Spectrum": "Countable Hilbert eigenbasis for the Stokes graph with finite rate sublevels.",
+        "inverse_compact": "The variational inverse is compact.",
+        "Spectrum.resolvent": "The inverse acts on each mode by the reciprocal Stokes rate.",
+        "spectrum_exists": "Existence of the Stokes spectrum on a regular bounded domain.",
+        "coercive_compact_inverse": "Poincar\u00e9 control, compact energy embedding, compact positive inverse and Stokes eigenbasis together."
+      },
+      "namespaces": {
+        "coercive_compact_inverse": "NoSlip.Analysis.A"
+      }
+    },
+    "PDEControl.Domain.A.StokesInverse": {
+      "source": "noslip-ns-lean/NoSlip/A/StokesInverse.lean",
+      "sha256": "22012b901e08a750dab6e7b45c5e994bfa0e35eb1bb80664a187e3ca65c07c64",
+      "adapted_sha256": "fc925438dc9d49ed730690c24091f80fe04eb3eeea915c786be6f331d794351c",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "Stokes inverse",
+        "Dirichlet",
+        "variational formulation"
+      ],
+      "summaries": {
+        "Stokes": "Solenoidal variational Stokes graph with zero boundary data.",
+        "inverse": "Bounded inverse of the variational Stokes operator on the velocity space.",
+        "inverse_pair": "Factorization of the inverse pairing through energy solutions.",
+        "inverse_symmetric": "The inverse is symmetric.",
+        "inverse_nonneg": "The inverse is nonnegative.",
+        "inverse_injective": "The inverse is injective.",
+        "Stokes.of_inverse": "Applying the inverse gives a solution of the Stokes graph.",
+        "stokes_iff": "Exact characterization of the Stokes graph by the inverse.",
+        "Stokes.single": "The Stokes graph is single valued.",
+        "Stokes.dissipation": "Pairing the Stokes output with the velocity gives its Dirichlet energy."
+      }
+    },
+    "PDEControl.Domain.A.EnergyComplete": {
+      "source": "noslip-ns-lean/NoSlip/A/EnergyComplete.lean",
+      "sha256": "52e4fc6f2be4725320796c5b88a73ac7e6a51b40959078a23ec60bf36a74ec3b",
+      "adapted_sha256": "cb4b41da007ebe34b5b54df130630900c45e752de10a0f027a51ab4cf0bb9209",
+      "namespace": "NoSlip.Form",
+      "keywords": [
+        "Stokes",
+        "energy space",
+        "variational problem"
+      ],
+      "summaries": {
+        "gradients_closed": "Closedness of the solenoidal Dirichlet gradient subspace.",
+        "energy_complete": "The gradient norm makes the energy space complete.",
+        "solve": "The solution operator is the adjoint of the energy embedding.",
+        "solve_test": "Variational identity of the energy solution.",
+        "solve_unique": "Uniqueness of the variational solution in the energy space.",
+        "solve_injective": "The solution operator has trivial kernel."
+      }
+    },
+    "PDEControl.Domain.A.StokesBasis": {
+      "source": "noslip-ns-lean/NoSlip/A/StokesBasis.lean",
+      "sha256": "7251ac75c67550abd3a2416c4c0422e14977ac788befd2d89ddd9b4eeb91cb21",
+      "adapted_sha256": "bb4ac37f22e8aa21c7aae45bf51d4e4c7bffe96057255e0906838be2ed1d438d",
+      "namespace": "NoSlip.Modes",
+      "keywords": [
+        "compact positive operator",
+        "spectral theorem",
+        "eigenvalues"
+      ],
+      "summaries": {
+        "orthonormal_positive": "Positivity of eigenvalues of an injective nonnegative operator on an orthonormal family.",
+        "finite_reciprocal": "Positive reciprocal eigenvalues have finite sublevel sets.",
+        "countable_of_finite_sublevels": "A real rate function with finite sublevel sets has countable domain.",
+        "compact_positive_basis": "A compact positive injective symmetric operator has a countable eigenbasis with positive reciprocal rates and finite sublevels."
+      },
+      "namespaces": {
+        "compact_positive_basis": "NoSlip.Analysis.A"
+      }
+    },
+    "PDEControl.Domain.A.Eigenfamily": {
+      "source": "noslip-ns-lean/NoSlip/A/Eigenfamily.lean",
+      "sha256": "61dac1e94479601516e8834dc821ddda189f57637156b3fd187af6d9031ab0ac",
+      "adapted_sha256": "232940064c1fe5e928b97433f50fda6af2e257fbc818bed6cffe57c12296f8e5",
+      "namespace": "NoSlip.Modes",
+      "keywords": [
+        "compact self-adjoint operator",
+        "eigenbasis"
+      ],
+      "summaries": {
+        "kernel_eigen": "The zero eigenspace of an injective operator is trivial.",
+        "finite_block": "Every eigenspace of a compact injective operator is finite dimensional.",
+        "eigenfamily": "A compact injective symmetric operator admits an orthonormal eigenbasis."
+      }
+    },
+    "PDEControl.Domain.A.SpectralPacking": {
+      "source": "noslip-ns-lean/NoSlip/A/SpectralPacking.lean",
+      "sha256": "315cdd9d46429c6d051886ee121a86ab0af905063687fedcc7685320832c75e2",
+      "adapted_sha256": "f22482d149b259b6fce1d0870be6babb5dc82200471a7ade663e06dfd75aca85",
+      "namespace": "NoSlip.Modes",
+      "keywords": [
+        "compact operator",
+        "spectral theorem"
+      ],
+      "summaries": {
+        "finite_separated": "A uniformly separated family in a totally bounded set is finite.",
+        "eigen_separation": "Separation estimate for images of distinct orthonormal eigenvectors.",
+        "finite_large": "Only finitely many orthonormal eigenvectors have eigenvalue above a fixed positive threshold."
+      }
+    },
+    "PDEControl.Domain.A.SeriesContinuity": {
+      "source": "noslip-ns-lean/NoSlip/A/SeriesContinuity.lean",
+      "sha256": "b638de43d4b4fa6357b162d4d1fc02a70805942f7bfeb44c62c578f194aef7c5",
+      "adapted_sha256": "3139e1c8916c3cb77f7415a5ff2d239ba121ced2bec2d73618a148c1b71bab70",
+      "namespace": "NoSlip.Series",
+      "keywords": [
+        "Hilbert series",
+        "strong continuity"
+      ],
+      "summaries": {
+        "continuous_series": "Continuity from coordinate continuity and summable domination.",
+        "reconstruct_continuous": "Continuity of a reconstructed Hilbert series."
+      }
+    },
+    "PDEControl.Domain.A.SeriesBundle": {
+      "source": "noslip-ns-lean/NoSlip/A/SeriesBundle.lean",
+      "sha256": "9ba5cc337e1d32be5a123db57a42b02798790edf3950463c1b84fdb7c3bc0d5f",
+      "adapted_sha256": "730f8f2687e5d4d62d10e5f78554ddc8a2ed05f29808f30abc5055e5ad51b1f2",
+      "namespace": "NoSlip.Series",
+      "keywords": [
+        "Bochner L2",
+        "Fourier reconstruction"
+      ],
+      "summaries": {
+        "reconstruct": "Reconstruct a time dependent vector from Hilbert coefficients.",
+        "sum_reconstruct": "Strong summation at each time with square summable coefficients.",
+        "coord_reconstruct": "The reconstructed vector has the prescribed coordinates.",
+        "mem_reconstruct": "Finite integrated coefficient energy gives a Bochner L\u00b2 path.",
+        "assemble": "Assemble a Bochner path with all coordinate equalities on one common full measure set."
+      }
+    },
+    "PDEControl.Domain.A.CoefficientEnergy": {
+      "source": "noslip-ns-lean/NoSlip/A/CoefficientEnergy.lean",
+      "sha256": "780664ef0355f71a8ef0362be5a621266183a482759f0afae6e68d03fbfd6198",
+      "adapted_sha256": "310bc014e6ff5095a6bdb4edd723c9f0fa9e5b7f14b23dfab24062de1c65b810",
+      "namespace": "NoSlip.Series",
+      "keywords": [
+        "Bochner L2",
+        "coefficient energy"
+      ],
+      "summaries": {
+        "summable_ae": "Summable integrated coordinate energies imply pointwise square summability almost everywhere.",
+        "cost_sum": "Interchange summation and integration for square integrable coordinates with finite total cost."
+      }
+    },
+    "PDEControl.Domain.D.Tonelli": {
+      "source": "noslip-ns-lean/NoSlip/D/Tonelli.lean",
+      "sha256": "acf22da6bbeac092ec2542dcf8e7d5413620a49b284309132e34a6f6fd5f50b4",
+      "adapted_sha256": "bd78e038184832a1de38167aa6b1079123de83fe783282827bf1a99f041e062e",
+      "namespace": "NoSlip.Kinematic",
+      "keywords": [
+        "spectral energy",
+        "Tonelli"
+      ],
+      "summaries": {
+        "spectralEnergy_tsum": "Decompose total spectral energy into mode energies.",
+        "spectral_modes_summable_ae": "Finite total energy yields simultaneous summability of the two component energies almost everywhere."
+      }
+    },
+    "PDEControl.Domain.D.ModeDensity": {
+      "source": "noslip-ns-lean/NoSlip/D/ModeDensity.lean",
+      "sha256": "b2a82e8e0759e4c011003c74ab8c517747a8d289d24a3daf80079bbf3582fad8",
+      "adapted_sha256": "b2a82e8e0759e4c011003c74ab8c517747a8d289d24a3daf80079bbf3582fad8",
+      "namespace": "NoSlip.Kinematic",
+      "keywords": [
+        "mode energy",
+        "unit interval"
+      ],
+      "summaries": {
+        "ScalarH1": "Absolutely continuous function with square integrable derivative on the unit interval.",
+        "modeEnergy": "Integrated derivative energy plus frequency weighted state energy."
+      }
+    }
+  }
+}

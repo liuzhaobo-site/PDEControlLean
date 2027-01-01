@@ -1,0 +1,56 @@
+# PDEControlLean
+
+[Weak equations and smooth controls](docs/transport.md) covers the interval Dirichlet Laplacian, conservative transport, characteristic measures and smooth control density.
+
+[Release notes](RELEASE.md) · [Citation](CITATION.cff) · [Agent instructions](AGENTS.md) · [Software metadata](codemeta.json)
+
+Use origin and source_context in theorem-index.jsonl for attribution. Consult [NOTICE](NOTICE.md) before reuse. Check lean_type for exact hypotheses.
+
+> Lean 4.37.1 library for real Hilbert space observability, control duality and bounded linear selection. Package PDEControlLean. Import PDEControl. Namespaces include PDEControl.Duality, PDEControl.NS and PDEControl.KdV.
+
+## Retrieval
+
+Start with [bilingual problem-to-theorem mappings](docs/questions.md). Run python3 search.py "热方程零能控性" --json -n 3 or supply an English question. Try compact English terms if the question has no match. Read lean_type before choosing a result. Verify the geometry, quantifiers and cost dependence. Prefer minimal_import and confirm the declaration with its check_command. Use --external separately for source pointers.
+
+- [Energy evolution and compactness](docs/gelfand.md) uses `PDEControl.Duality.EnergyEvolution` for scalar weak tests. Use `lions_magenes` for continuous representatives, `lions_magenes_pair` for integration by parts, `aubin_lions_L2` for strong subsequential convergence, and `stokes_aubin_lions` for solenoidal states. [External Sobolev and trace records](external-sobolev.json) are source pointers only. Do not count them as local formalizations.
+
+- [Finite observations and stability](docs/estimates.md) covers `NoSlip.D.d3_ehrling_L2` and `PDEControl.Duality.stokes_ehrling_L2`. Search `compact_rows` for compact operator families, `energy_time_slice` for all-time Dirichlet reconstruction, `complexH3_iff_components` for complex jets, `weakDeriv_iff_residual` for the closed derivative graph and `trial_gronwall` for integrable perturbations.
+
+- [Stokes spectrum and control](docs/stokes.md) covers `NoSlip.Analysis.A.compact_positive_basis`, `NoSlip.Form.Spectrum.energy_series` and `PDEControl.Duality.stokes_heat_eq`. For the generator, forcing and full-state control search `stokes_generator`, `stokes_duhamel` and `stokes_distributed_null`. This last theorem requires the identity actuator.
+
+- [Multidimensional domains](docs/domains.md) includes `NoSlip.NS.Sobolev`, `NoSlip.NS.Dirichlet`, `NoSlip.NS.weak_normal_iff` and `NoSlip.Analysis.D.dirichlet_density`. Use `NoSlip.Form.poincare` and `NoSlip.Form.compact_inclusion` for regular bounded domains and solenoidal zero-trace states. Use `PDEControl.Duality.green_trace_kernel` for the ambient Green pairing and `PDEControl.Duality.cylinder_trace` for an L² face bound with vertical Sobolev representatives.
+
+- [Sobolev spaces](docs/sobolev.md) uses `PDEControl.KdV.weakDeriv_iff_primitive` and `PDEControl.KdV.h3_representatives`. Search `interval_trace` for the endpoint estimate, `interval_compact` for uniform compactness and `compact_embedding_opNorm_zero` for the abstract NS argument.
+- [Evolution in dual spaces](docs/sobolev.md) uses `WeakEvolution`, `weak_evolution_iff` and `rod_weak_evolution`. For uniqueness the derivative must be the same for both trajectories.
+
+- [Weak solutions and cost](docs/moments.md) covers `RodGradient`, `RodWeak`, `heat_weak_iff`, `rod_time_derivative` and `interior_heat_weak_cost`. The cost is linear in the initial norm for each fixed time and region. Use `vector_moments_cost` for the series bound.
+
+- [Infinite-dimensional heat control](docs/moments.md) uses `interior_heat_null` on (0,π) for all L² states and positive times. Search `heat_null_iff_moments`, `heat_time_duals` or `vector_moments` for the proof components. See [adaptations](moment-sources.json).
+- [External references](external-references.json) include Yu Wang's continuous control limits on boxes and polyhedra. Use `python3 search.py --external "Yu Wang" --json`. These entries have no local verification or import command.
+
+- [Interval heat control](docs/interval.md) covers `interval_spectral`, `rectangle_heat_null` (finite cutoff only), `spatial_laplacian_carleman` (clamped endpoints) and `heat_conjugation_identity`.
+
+- [Parabolic control guide](docs/parabolic.md) distinguishes time Carleman estimates from spectral observability. Search `heat_carleman_sum`, `spectral_biorthogonal`, `heat_null_control` or `distributed_null`. For Lebeau–Robbiano iteration check the low frequency cost, high frequency gap and observation budget separately.
+
+- [Bochner forcing and energy spaces](docs/inputs.md) include mild stability, endpoint admissibility, extrapolation, strong continuity and energy estimates. Use `mild_restart` for general integrable sources and `forcedOrbit_graph` for a differentiable causal scalar profile. Search `admissible_iff_lift` for control maps defined on a dense core.
+
+- [Generator and control guide](docs/generators.md) covers Yosida approximation, unbounded generators with bounded inverse, Duhamel forcing, weak uniqueness, and the HUM Gramian. Search `generator_iff`, `forcedOrbit_graph`, `weak_unique` or `hum_invertible`. The catalog includes one structure with fields in the linked Lean source.
+
+- [Evolution and endpoint control](docs/evolution.md) covers bounded contraction semigroups, energy estimates, boundary traces, observability and quadratic reachability. Start with `PDEControl.Duality.quadratic_reachability` for K u + Q(u,u) = z.
+
+- [NS and KdV tools](docs/team.md) include flat cutoffs, Fourier inversion, jet extension, Laplace transforms, interval bounds, spectral gap propagation and obstructions to local null controllability.
+- [Source map](team-sources.json) lists original and adapted hashes. Match the full name and minimal_import because a namespace may differ from its module.
+
+- [Catalog](theorem-index.jsonl): UTF-8 JSON Lines, one declaration per line. Use name, lean_type, summary, keywords, source, axioms, check_command and import_command.
+- [Reference](API.md): Lean signatures with explicit information fields in conditional moment results. Use #print for hidden arguments.
+- [Examples](checks/Example.lean): type-checked uses of the main interfaces.
+- [Analysis estimates](docs/estimates.md): Volterra kernels, parametric fixed points, Gaussian moments and periodic smoothing. Use minimal_import to limit dependencies.
+- [Guide](docs/duality.md): quantifiers, negative sign, cost constant and terminal-state interpretation.
+- [Provenance](NOTICE.md): upstream sources and reuse terms.
+- [Citation](CITATION.cff): software attribution.
+
+## Selection
+
+For a control for one datum, use observability_implies_control. For a uniform bounded linear choice, use linear_observation. For the reverse direction without completeness of U, use control_implies_observability. For a scalar functional, use test_dual. Verify the exact type before applying any result. The abstract implication assumes a given observation estimate. For the interval heat equation use the independent moment proof above.
+
+For a terminal model S z + K u, use null_control_iff_observability, exact_control_iff_observability or approximate_iff_observation_injective according to the target. For a minimum-norm null control, use unique_minimal_null_control. These statements require bounded terminal maps on real Hilbert spaces. Cite PaperLib separately for entries whose origin is Google DeepMind PaperLib.

@@ -1,0 +1,2436 @@
+{
+  "PDEControl.NS.WeightedPole": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/A/WeightedPole.lean",
+    "sha256": "74d26a3500a46cb2ab944dea149073544c1e5e370761df4eab81f390e6994950",
+    "namespace": "PDEControl.NS.WeightedPole",
+    "original_namespace": "NoSlip.WeightedPole",
+    "keywords": [
+      "flat time cutoff",
+      "endpoint jets",
+      "pole weight",
+      "compact support"
+    ],
+    "adapted_sha256": "11c92ffebadcd9e32adb9384acd5c856647a36817cf9ede475f0992975d5e804",
+    "summaries": {
+      "gap": "Time gap t times the remaining time",
+      "profile": "Exponential profile with an inverse power",
+      "poleWeight": "Time weight with a polynomial pole",
+      "theta": "Flat exponential cutoff",
+      "logSlope": "Logarithmic slope of the cutoff",
+      "gap_pos_iff": "Positive gap characterizes the open interval",
+      "gap_le": "Upper bound on the gap",
+      "poleWeight_inside": "Interior formula for the pole weight",
+      "poleWeight_outside": "Exterior vanishing of the pole weight",
+      "theta_inside": "Interior cutoff formula",
+      "theta_indicator": "Indicator representation of the cutoff",
+      "theta_pos": "Interior positivity",
+      "theta_nonneg": "Nonnegativity",
+      "theta_le_one": "Upper bound by one",
+      "profile_factor": "Factorization of the profile",
+      "profile_smooth": "Smoothness at the singularity",
+      "poleWeight_smooth": "Smoothness of the time weight",
+      "theta_smooth": "Smoothness of the cutoff",
+      "exterior_jets": "Vanishing exterior derivatives",
+      "poleWeight_flat": "Flatness outside the open interval",
+      "poleWeight_endpoint_jets": "All endpoint derivatives vanish",
+      "poleWeight_tsupport": "Topological support of the weight",
+      "poleWeight_compact": "Compact support",
+      "poleWeight_add": "Product law for pole weights",
+      "theta_add": "Product law for cutoffs",
+      "theta_rpow": "Rescale the exponent by a positive power",
+      "theta_rpow_smooth": "Smoothness of positive real powers",
+      "theta_rpow_flat": "All exterior jets vanish for positive real powers"
+    }
+  },
+  "PDEControl.NS.SmoothSum": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/A/SmoothSum.lean",
+    "sha256": "f13d12a63ad03c62230782d5e00e42e3024d5e65e20ca0c56c2bc5b892b09595",
+    "namespace": "PDEControl.NS.FlatControl",
+    "original_namespace": "NoSlip.FlatControl",
+    "keywords": [
+      "smooth series",
+      "termwise differentiation",
+      "flat controls",
+      "uniform convergence"
+    ],
+    "adapted_sha256": "e7fd89a931ad8e6b55e3a5a7e67d8ce96c4213b1e7fe56b303ccf36c6e983a81",
+    "summaries": {
+      "derivative_summable": "Summability of each derivative series",
+      "value_summable": "Summability of the function values",
+      "smooth_tsum": "Smoothness under summable bounds at every order",
+      "derivative_tsum": "Differentiate a smooth infinite sum",
+      "derivative_tsum_at": "Pointwise formula for derivatives of a sum",
+      "derivative_uniform_convergence": "Uniform convergence of derivatives",
+      "derivative_norm_bound": "Norm bound for derivatives of the sum",
+      "derivative_zero_of_locally_zero": "Locally zero functions have zero derivatives",
+      "tsum_flat_at": "Flatness of a sum at a point",
+      "tsum_flat_of_flat_terms": "Flatness passes from terms to the sum",
+      "tsum_zero_outside": "Vanishing outside the common set",
+      "support_tsum_subset": "Support inclusion for a sum",
+      "tsupport_tsum_subset": "Topological support inclusion",
+      "tsum_hasCompactSupport": "Compact support of the sum",
+      "derivative_tsupport_subset": "Differentiation does not enlarge topological support",
+      "smooth_compact_flat_tsum": "Sum a smooth compactly supported flat series",
+      "summable_exp_poly_sub_geom": "Summability by geometric comparison",
+      "summable_paper_majorant": "Summability for a degree eighteen exponential majorant",
+      "summable_paper_majorant_mul": "Scaled exponential majorant"
+    }
+  },
+  "PDEControl.NS.FourierJet": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/B/FourierJet.lean",
+    "sha256": "13e3d1c77e6e0a4af3f91cdf4e05646f5edd1f4f7d88e2e96691fb25176aae3a",
+    "namespace": "PDEControl.NS.FourierJet",
+    "original_namespace": "NoSlip.FourierJet",
+    "keywords": [
+      "Fourier inversion",
+      "Schwartz functions",
+      "directional derivatives",
+      "integrable majorant"
+    ],
+    "adapted_sha256": "404b71f6f6924f2497b3c2f19959d9058cc2e66f860bed44ae06554384fd8bcc",
+    "summaries": {
+      "multiplier": "Fourier multiplier for one directional derivative",
+      "phase": "Fourier phase",
+      "multiMultiplier": "Product of directional multipliers",
+      "phase_norm": "The phase has unit norm",
+      "phase_continuous": "Continuity of the phase",
+      "multiMultiplier_zero": "Empty product of multipliers",
+      "multiMultiplier_succ": "Recursion for iterated multipliers",
+      "fourier_lineDeriv_apply": "Fourier transform of a directional derivative",
+      "fourier_iteratedLineDeriv_apply": "Iterated directional derivative formula",
+      "exists_schwartz_multiMultiplier": "Schwartz representative for the multiplier product",
+      "multiMultiplier_integrable": "Integrability after multiplication",
+      "phase_mul_integrable": "Integrability with the phase factor",
+      "schwartz_inverse_integral": "Inverse integral for Schwartz data",
+      "schwartz_fourier_inversion": "Fourier inversion on Schwartz space",
+      "inverseDerivativeIntegrand": "Integrand for the inverse derivative formula",
+      "inverseDerivativeIntegrand_integrable": "Integrability of the derivative integrand",
+      "inverseDerivativeIntegrand_norm_integrable": "Absolute integrability of the derivative integrand",
+      "iteratedLineDeriv_fourier_inversion": "Recover iterated directional derivatives by inversion",
+      "iteratedLineDeriv_eq_iteratedFDeriv": "Identify iterated directional and Fr\u00e9chet derivatives",
+      "iteratedFDeriv_fourier_inversion_aux": "Intermediate inversion formula for the Fr\u00e9chet derivative",
+      "fourier_derivative_integrable": "Integrability for Fourier differentiation",
+      "fourier_derivative_absolute_integrable": "Absolute integrability for Fourier differentiation",
+      "iteratedFDeriv_fourier_inversion": "Recover the iterated Fr\u00e9chet derivative by Fourier inversion",
+      "inverseDerivativeIntegrand_norm": "Norm of the derivative integrand",
+      "exists_uniform_integrable_majorant": "One integrable bound uniform in the evaluation point"
+    }
+  },
+  "PDEControl.NS.JetExtension": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/B/JetExtension.lean",
+    "sha256": "1239302450a42514560a3e931f5bbac66fc15139031868644f1b3e1c5a72e880",
+    "namespace": "PDEControl.NS.JetExtension",
+    "original_namespace": "NoSlip.JetExtension",
+    "keywords": [
+      "Hahn Banach extension",
+      "finite jet",
+      "continuous linear functional"
+    ],
+    "adapted_sha256": "53a904655fb553533cbec8bcb7eec41a9132ff4ca280883557cc123531f42152",
+    "summaries": {
+      "exists_factor_extension": "Extend a dominated functional through a linear map",
+      "coordinateFunctional": "Restriction to one coordinate",
+      "coordinateFunctional_apply": "Evaluate the coordinate functional",
+      "coordinateFunctional_norm_le": "Bound one coordinate norm",
+      "coordinate_sum": "Reconstruct a functional by summing coordinates",
+      "exists_unit_approx": "Approximate a functional norm on the unit ball",
+      "coordinate_sum_norm_le": "Control the sum of coordinate norms by the operator norm",
+      "jet_hahn_banach": "Hahn\u2013Banach representation on a finite family of jets",
+      "realPartLM": "Real part as a real linear map",
+      "realPart": "Continuous real part map",
+      "realPart_apply": "Evaluate the real part map",
+      "realPart_norm_le": "Operator bound for the real part",
+      "realEmbed": "Embed real functions into complex functions",
+      "realEmbed_apply": "Evaluate the real embedding",
+      "realPart_embed": "Real part recovers the embedded function",
+      "realPart_I_embed": "Imaginary multiples have zero real part",
+      "realEmbed_norm": "The embedding preserves the norm",
+      "complexify": "Complex extension of a real functional",
+      "complexify_real": "Recover the real functional on real inputs",
+      "complexify_norm": "Norm estimate for complexification",
+      "jet_hahn_banach_complex": "Complex functional representation for a real jet bound"
+    }
+  },
+  "PDEControl.NS.Interchange": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/B/Interchange.lean",
+    "sha256": "f370bc6a98d9b28ef41a2bd3ead7273477de6b34fc71357834b723a10d80af55",
+    "namespace": "PDEControl.NS.Interchange",
+    "original_namespace": "NoSlip.Interchange",
+    "keywords": [
+      "Bochner integral",
+      "continuous functions",
+      "integral interchange"
+    ],
+    "adapted_sha256": "e94e349adea5f157be28da73a482484ff6ea7efcc2aad553d43765ea9121e549",
+    "summaries": {
+      "CK": "Continuous complex functions on K",
+      "integrable_of_common_bound": "Integrability from a common majorant",
+      "integrable_eval": "Integrability after evaluation",
+      "integrable_functional": "Integrability after applying a functional",
+      "integral_eval": "Evaluation commutes with integration",
+      "integral_functional": "Move a continuous functional through the integral",
+      "existsUnique_integral_representation": "Unique continuous representative of the integral",
+      "integral_functional_of_representation": "Apply a functional to an integral representative",
+      "dominated_integral_interchange": "Interchange under domination",
+      "compactSupport_multiplier": "Compact support of the multiplier product",
+      "integrable_continuous_multiplier": "Integrability with a continuous multiplier",
+      "integrable_L1_multiplier": "Integrability with an L\u00b9 multiplier",
+      "multiplier_integral_interchange": "Interchange with a multiplier",
+      "compact_multiplier_integral_interchange": "Interchange for a compactly supported multiplier",
+      "curryKernel": "Kernel as a function with values in continuous functions",
+      "curryKernel_apply": "Evaluate a curried kernel",
+      "curryKernel_continuous": "Continuity of the curried kernel",
+      "jointKernel_integral_interchange": "Interchange for a jointly continuous kernel"
+    }
+  },
+  "PDEControl.NS.Laplace": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/B/Laplace.lean",
+    "sha256": "704b67c6e200303373f710841e03dbddcfdf742129feb48425ad35942867d5fc",
+    "namespace": "PDEControl.NS.SupportLaplace",
+    "original_namespace": "NoSlip.SupportLaplace",
+    "keywords": [
+      "Laplace transform",
+      "analyticity",
+      "exponential growth"
+    ],
+    "adapted_sha256": "0b166b462d6be52e51d998e90859e3c2d0b04f8f58834f8ef8895506f6254e09",
+    "summaries": {
+      "positiveMeasure": "Lebesgue measure restricted to positive times",
+      "polynomialExp_integrable": "Integrability of a polynomial times a decaying exponential",
+      "majorant": "Majorant for the Laplace integrand",
+      "majorant_integrable": "Integrability of the majorant",
+      "kernel": "Laplace integrand",
+      "kernelDeriv": "Derivative integrand",
+      "laplace": "One-sided Laplace transform",
+      "kernel_hasDerivAt": "Differentiate the kernel in its complex parameter",
+      "kernel_continuous": "Continuity of the kernel",
+      "kernelDeriv_continuous": "Continuity of the derivative kernel",
+      "kernel_norm": "Norm formula for the kernel",
+      "kernelDeriv_norm": "Norm formula for its derivative",
+      "kernel_bounds": "Common bounds for differentiation",
+      "laplace_differentiation": "Differentiate under the Laplace integral",
+      "laplace_hasDerivAt": "Derivative of the Laplace transform",
+      "laplace_analytic": "Analyticity to the right of the exponential growth rate",
+      "tiltConstant": "Growth constant for a tilt",
+      "tilted_growth": "Growth bound along a tilted path",
+      "tilted_laplace_analytic": "Analyticity of the tilted transform"
+    }
+  },
+  "PDEControl.NS.Moment": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/B/Moment.lean",
+    "sha256": "a4392179e554a75077d1ac3dcb6dd60934030ba0f3dcb9abe713fae53ed766fb",
+    "namespace": "PDEControl.NS.Moment",
+    "original_namespace": "NoSlip.Moment",
+    "keywords": [
+      "complex Laplace moments",
+      "Cauchy kernel",
+      "exponential weight"
+    ],
+    "adapted_sha256": "8d2c6ce563fa5c5402ae4760659e216d0eb389e41f6e14648247b4f5e0733f9b",
+    "summaries": {
+      "real_weight_integrable": "Integrability of a real exponential weight",
+      "laplaceMoment": "Polynomial moment integrand",
+      "laplaceMoment_norm": "Absolute value of the moment integrand",
+      "laplaceMoment_integrable": "Integrability of the moment",
+      "integrableOn_complex_laplace_moment": "Integrability on the positive half-line",
+      "laplaceMoment_succ_hasDerivAt": "Derivative for the next moment",
+      "laplaceMoment_succ_zero": "Positive-order moment vanishes at zero",
+      "laplaceMoment_succ_tendsto_zero": "Positive-order moment decays at infinity",
+      "laplaceMoment_recurrence": "Integration by parts recurrence",
+      "integral_laplaceMoment": "Evaluate the moment integral",
+      "integral_complex_laplace_moment": "Evaluate the complex exponential moment",
+      "complex_laplace_moment": "Complex Laplace moment formula",
+      "exp_absorb": "Absorb polynomial growth into exponential decay",
+      "laplaceMoment_shift": "Shift identity for the moment",
+      "complex_laplace_moment_shifted": "Shifted complex moment formula",
+      "real_shifted_laplace_moment": "Real shifted moment formula",
+      "cauchy_kernel_laplace": "Laplace representation of the Cauchy kernel"
+    }
+  },
+  "PDEControl.NS.Resolvent": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/B/Resolvent.lean",
+    "sha256": "37b2c4c6d84c86dfeb448aded2add246fbb6c307e8f3622399e64db5e2cacd8c",
+    "namespace": "PDEControl.NS.Resolvent",
+    "original_namespace": "NoSlip.Resolvent",
+    "keywords": [
+      "Cauchy transform",
+      "resolvent",
+      "holomorphic functions"
+    ],
+    "adapted_sha256": "4da55ff10948c2d25d17fe090a073a56ad83cc4935b81a040bfc6b2fb8d172d8",
+    "summaries": {
+      "complexify": "Embed a real continuous profile",
+      "complexify_apply": "Pointwise complexification",
+      "denom": "Resolvent denominator",
+      "denom_apply": "Evaluate the denominator",
+      "regularSet": "Regular parameters",
+      "denom_isUnit_iff": "Characterize invertibility of the denominator",
+      "resolvent": "Resolvent of the profile",
+      "resolvent_apply": "Pointwise resolvent formula",
+      "R": "Scalar reciprocal kernel",
+      "R_apply": "Evaluate the reciprocal kernel",
+      "R_eq_zero_of_pole": "Value under the zero convention at a pole",
+      "denom_hasDerivAt": "Differentiate the denominator",
+      "isOpen_regularSet": "The regular set is open",
+      "resolvent_hasDerivAt": "Differentiate the resolvent",
+      "R_hasDerivAt": "Differentiate the reciprocal kernel",
+      "R_analyticOnNhd": "Analyticity on the regular set",
+      "cauchy": "Cauchy transform",
+      "cauchy_hasDerivAt": "Derivative of the Cauchy transform",
+      "cauchy_deriv": "Formula for the Cauchy derivative",
+      "cauchy_analyticOnNhd": "Analyticity of the Cauchy transform",
+      "regular_of_im_ne_zero": "Nonreal parameters are regular",
+      "cauchy_analytic_upper": "Analyticity in the upper half-plane",
+      "cauchy_analytic_lower": "Analyticity in the lower half-plane",
+      "cauchy_realShift_hasDerivAt": "Differentiate a real shift",
+      "cauchy_realShift_deriv": "Real shift derivative formula"
+    }
+  },
+  "PDEControl.NS.Wave": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/B/Wave.lean",
+    "sha256": "02f7112e85b3810fc8222044783ac169ebe7ef2b2a7b51a5bb34387dd0febb7d",
+    "namespace": "PDEControl.NS.Wave",
+    "original_namespace": "NoSlip.Wave",
+    "keywords": [
+      "entire functions",
+      "exponential waves",
+      "analytic continuation"
+    ],
+    "adapted_sha256": "ba5d61d1e2cadb9288aad10b7571f588a5e3b29d2ed963d00aa3cf27e5be148f",
+    "summaries": {
+      "complexify": "Complexification of a real profile",
+      "complexify_apply": "Pointwise complexification",
+      "wave": "Exponential wave",
+      "wave_apply": "Pointwise wave formula",
+      "wave_zero": "Wave at parameter zero",
+      "wave_add": "Wave addition law",
+      "wave_add_profile": "Wave of a sum of profiles",
+      "wave_analyticAt": "Analyticity at a parameter",
+      "wave_entire": "The wave is entire",
+      "wave_continuous": "Continuity of the wave",
+      "weighted_wave_entire": "Entire dependence with a fixed weight",
+      "functional_wave_entire": "Entire scalar functional of a wave",
+      "functional_two_wave_entire_left": "Analytic dependence on the first parameter",
+      "functional_two_wave_entire_right": "Analytic dependence on the second parameter",
+      "norm_wave_apply": "Pointwise norm formula",
+      "wave_norm_le": "Uniform wave bound",
+      "wave_norm_le_real": "Bound on the real axis",
+      "wave_norm_apply_of_re_zero": "Unit modulus for imaginary parameters",
+      "wave_norm_le_of_re_zero": "Bound for zero real part",
+      "wave_norm_le_imag": "Bound on the imaginary axis",
+      "functional_wave_norm_le": "Exponential bound after applying a functional",
+      "entire_eq_zero_of_real": "Uniqueness of an entire function from real zeros",
+      "polynomialWaveSum": "Polynomial wave combination",
+      "polynomialWaveSum_entire": "Entire polynomial wave combination",
+      "polynomialWaveSum_eq_zero_of_real": "Uniqueness from real values for wave combinations",
+      "separately_entire_eq_zero_of_real": "Two-variable uniqueness by separate analyticity",
+      "functional_two_wave_eq_zero_of_real": "Two-wave functional vanishes by real-axis uniqueness"
+    }
+  },
+  "PDEControl.KdV.Initial": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Estimates/Initial.lean",
+    "sha256": "b0dbd543ae5f9ed203783902ac900d7663f61c9e3dd80dc955bf8780ed18dde4",
+    "namespace": "PDEControl.KdV.Estimates",
+    "original_namespace": "KdV.Estimates",
+    "keywords": [
+      "initial moment",
+      "quadratic loss"
+    ],
+    "adapted_sha256": "e16512b29a645ff573f1fa35c73d4785eccf51848dea323a364828970688532a",
+    "summaries": {
+      "young_square": "A square completion with an explicit loss constant.",
+      "affine_perturbation": "Coercivity on the affine subspace combined with an error estimate off it. H, E and Z are the three norms of h, z-h and z, respectively.",
+      "curvature_loss": "Substitute the spatial equation into the Taylor loss, with all constants explicit.",
+      "initial_moment": "The completed-square estimate for J(0), valid without any smallness of Z.",
+      "initial_five": "Convert a quadratic initial loss into a linear lower bound"
+    }
+  },
+  "PDEControl.KdV.TerminalBounds": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Estimates/Terminal.lean",
+    "sha256": "d0ad63f2510ccec7f52faea08446ddf61c8963e282054cd6c29d30b30e8f7d52",
+    "namespace": "PDEControl.KdV.Estimates",
+    "original_namespace": "KdV.Estimates",
+    "keywords": [
+      "terminal moment",
+      "lower bound"
+    ],
+    "adapted_sha256": "06e11ccb380e09e331c189efb19770914580f7834aba4d955803242373a13362",
+    "summaries": {
+      "absorb_terminal": "Absorb a terminal error",
+      "terminal_moment": "Upper bound on the terminal moment",
+      "terminal_lower_bound": "Lower bound from comparison of initial and terminal moments"
+    }
+  },
+  "PDEControl.KdV.Monotone": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Estimates/Monotone.lean",
+    "sha256": "7d4a3eed03c19701199e0a0f7ad1eddca89ab153f7b24dfdc49d4a80c550dc3f",
+    "namespace": "PDEControl.KdV.Estimates",
+    "original_namespace": "KdV.Estimates",
+    "keywords": [
+      "monotone moment",
+      "endpoint comparison"
+    ],
+    "adapted_sha256": "9b6c79ba648adcd7ee52143aebbbc76a1f882de50cdacdd3f68d1a662007f855",
+    "summaries": {
+      "moment_derivative_nonneg": "Nonnegativity of the moment derivative",
+      "moment_endpoint": "Endpoint comparison for a moment with nonnegative derivative"
+    }
+  },
+  "PDEControl.KdV.IntegralBounds": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Estimates/IntegralBounds.lean",
+    "sha256": "256d4e868b4321ebe5ff3e5785131d4fa294359be1ca9ab73f7ce0a662f7ca31",
+    "namespace": "PDEControl.KdV.Estimates",
+    "original_namespace": "KdV.Estimates",
+    "keywords": [
+      "integral inequality",
+      "Cauchy Schwarz",
+      "L2"
+    ],
+    "adapted_sha256": "64343b536b0766b714edfa2891df1460c44652600cf12e2fabb998dc15d2a468",
+    "summaries": {
+      "integral_product_square": "Integral Cauchy\u2013Schwarz inequality in squared form",
+      "L1_square_le_L2_square": "Squared L\u00b9 bound by length times squared L\u00b2 size"
+    }
+  },
+  "PDEControl.KdV.Sobolev": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Estimates/Sobolev.lean",
+    "sha256": "43348473af470ba1b1d027567fa86d3508bdbaa00c694165eb1ae722a41cebc2",
+    "namespace": "PDEControl.KdV.Estimates",
+    "original_namespace": "KdV.Estimates",
+    "keywords": [
+      "interval Sobolev inequality",
+      "H1 norm",
+      "cubic error"
+    ],
+    "adapted_sha256": "2b2d42920e4e96a55f8d2155bffc99c9df766f5cc332fb12dfefbdb3dce2dbac",
+    "summaries": {
+      "spatialL2": "Spatial L\u00b2 size",
+      "spatialH1": "Spatial H\u00b9 size from a function and derivative",
+      "spatialL2_sq": "Square of the spatial L\u00b2 size",
+      "integral_abs_product_bound": "Bound an integral of an absolute product",
+      "integral_abs_bound": "Bound an absolute integral by the L\u00b2 size",
+      "sobolev_interval": "Pointwise H\u00b9 estimate on an interval with explicit length dependence",
+      "cubic_error": "Cubic error estimate from spatial norms"
+    }
+  },
+  "PDEControl.KdV.Taylor": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Estimates/Taylor.lean",
+    "sha256": "5bf6d2e9e4a8291c5b673c98d33ae6f1bb47f431b20ce03509f00d16795c4332",
+    "namespace": "PDEControl.KdV.Estimates",
+    "original_namespace": "KdV.Estimates",
+    "keywords": [
+      "Taylor remainder",
+      "left endpoint"
+    ],
+    "adapted_sha256": "554cee30c643be156eca0b18a57dcdce31af775f506631d86867d808bbf3f576",
+    "summaries": {
+      "taylor_left": "Taylor's integral remainder at the left endpoint, for the actual spatial functions.",
+      "taylor_left_bound": "A pointwise bound uniform in x, by the spatial L\u00b9 norm of f''."
+    }
+  },
+  "PDEControl.KdV.Affine": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Positivity/Affine.lean",
+    "sha256": "5704a81377405a2b226747d7dd388440c9762bd1227f510012d9a25d5d4b1cad",
+    "namespace": "PDEControl.KdV.Positivity",
+    "original_namespace": "KdV.Positivity",
+    "keywords": [
+      "clamped integration by parts",
+      "affine coercivity"
+    ],
+    "adapted_sha256": "82dd04639dbec748d84f3ad685d4e08e4b9a967944d8d9adaa4d7ce0463fa1b6",
+    "summaries": {
+      "clamped_ibp_twice": "Double integration by parts with clamped data on the factor \u03b8. The differentiability hypotheses are restricted to the closed interval.",
+      "affine_weight_integral": "Evaluate the polynomial integral for the affine weight",
+      "affine_Q": "The exact diagonal formula for Q on affine functions."
+    }
+  },
+  "PDEControl.KdV.Nonlinear": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Lift/Nonlinear.lean",
+    "sha256": "9ad3e3800a7c8f6fe98e52c70fd2e63f9e1effbda35dd9c7d97cd0087592d73c",
+    "namespace": "PDEControl.KdV.Lift",
+    "original_namespace": "KdV.Lift",
+    "keywords": [
+      "Airy equation",
+      "nonlinear lift",
+      "Lax"
+    ],
+    "adapted_sha256": "e50433b90c80282bd19c572fad5dc146defe57198b91fee4bfd3eb1be444514b",
+    "summaries": {
+      "lifted": "Nonlinear lift",
+      "lifted_derivative": "First derivative of the lift",
+      "lifted_second": "Second derivative of the lift",
+      "lifted_third": "Third derivative of the lift",
+      "airylift_of_lax": "Deduce an Airy identity from two Lax relations",
+      "nonlinear_identity": "Algebraic nonlinear identity for the lift"
+    }
+  },
+  "PDEControl.KdV.EndpointLogic": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Control/EndpointLogic.lean",
+    "sha256": "373f204124be04666c9538e3795fa2a85b06f43e19dcbacf08f88d65a648d582",
+    "namespace": "PDEControl.KdV.Endpoint",
+    "original_namespace": "KdV",
+    "keywords": [
+      "local null controllability",
+      "endpoint obstruction",
+      "reachable set"
+    ],
+    "adapted_sha256": "0e3911abc9d24df5cecd9102c24d9c38d911ac68c4038a0a388c3be45482d6c6",
+    "summaries": {
+      "LocallyNull": "Small controls steer small data to zero",
+      "LocallyExact": "Small controls connect small initial and target states",
+      "null_of_exact": "Local exact control implies local null control",
+      "not_locallyNull_of_ray": "A positive terminal lower bound along a ray obstructs local null control",
+      "control_pullback": "Transfer a control through a map between control spaces",
+      "least_nonnegative_order": "Least order for failure at every nonnegative order"
+    }
+  },
+  "PDEControl.KdV.Absorption": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/KdVFull/Rotating/Absorption.lean",
+    "sha256": "314b9182979852f586890e64cbaa1a18db99ac3065b060cef1cd99be45ad5768",
+    "namespace": "PDEControl.KdV.Rotating",
+    "original_namespace": "KdVFull.Rotating",
+    "keywords": [
+      "moment absorption",
+      "coercivity",
+      "small parameters"
+    ],
+    "adapted_sha256": "28054039e82617688f2ffd72c1fd877ef166ae225330f35b888557a857a9bbe4",
+    "summaries": {
+      "density_comparison": "3/8 \u2264 b/h\u00b2 \u2264 5/8 whenever |h| \u2264 1/5 (the inequalities also hold at h=0).",
+      "gradient_boundary_nonnegative": "Nonnegative boundary gradient contribution",
+      "moment_absorption": "The paper's remainder budget implies its two-sided coercive estimate. E=\u222bh\u00b2, A=h(0)\u00b2, B=h(L)\u00b2, W=\u222bwP\u00b2, U=\u222bb, G is the gradient boundary trace.",
+      "absorption_scales": "Quantified choice of a second small parameter after fixing T."
+    }
+  },
+  "PDEControl.KdV.Remainder": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/KdVFull/Rotating/Remainder.lean",
+    "sha256": "e6176da23c106276626a76632de28b85af7a14732e54ab607b954c03097a38b8",
+    "namespace": "PDEControl.KdV.Rotating",
+    "original_namespace": "KdVFull.Rotating",
+    "keywords": [
+      "remainder estimates",
+      "boundary absorption"
+    ],
+    "adapted_sha256": "dc1d77376a6c2a4517e30524079cc917515cbba18ae579c3df364ee08c18d4f2",
+    "summaries": {
+      "integral_majorant": "Integral comparison used for both bulk remainders.",
+      "mode_bulk_bound": "The contribution of H\u2093\u2093(Pq(1+b)+3hb\u2093)\u2212H\u2093h(L)b is O(\u03b5\u2225h\u2225\u2082\u00b2). The q input is an L\u00b9 bound; there is no pointwise smallness assumption on q.",
+      "right_source_absorption": "The boundary Young inequality used for the primitive source h(L).",
+      "boundary_remainder_bound": "A single endpoint value of H\u2093\u2093\u2093Pb\u2212H\u2093\u2093(Pb)\u2093. The estimate also applies at the right endpoint, where the primitive itself vanishes.",
+      "weight_bulk_bound": "The cubic-weight bulk remainder, including the right-endpoint source, is controlled by O(\u03ba r\u00b2)+\u03ba h(L)\u00b2/8. Here r\u00b2 is the actual integral of h\u00b2."
+    }
+  },
+  "PDEControl.KdV.Propagation": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/KdVFull/Static/Propagation.lean",
+    "sha256": "48347d86b56fefebd6e9101960bf52bb707d8ce2b94ac07642ceb67657803668",
+    "namespace": "PDEControl.KdV.Static",
+    "original_namespace": "KdVFull.Static",
+    "keywords": [
+      "spectral gap",
+      "integrating factor",
+      "threshold invariance"
+    ],
+    "adapted_sha256": "58ba355767f09e0eb46979c49a9fbc504404cdbb12d4c891641f29d6da830017",
+    "summaries": {
+      "forcedBalanceIntegral": "Integrated forced spectral balance. Its right-hand side vanishes for loops whose two endpoint eigenvalues both equal 1/4.",
+      "propagateGap": "Propagation of the gap at 1/4 on a closed time interval from the unforced scalar balance with coefficient `B`. Only continuity at the two endpoints is used.",
+      "thresholdIff": "The threshold is reached at one endpoint exactly when reached at the other.",
+      "terminalGapLower": "If `|B| \u2264 K`, the terminal absolute gap decays by at most exp(-4KT).",
+      "terminalStateNormFromSpectralEstimates": "Assembly of the quantitative endpoint estimate from the initial min--max shift, the uniform flux coefficient bound and the terminal spectral Lipschitz bound. The analytic estimates remain explicit inputs."
+    }
+  },
+  "PDEControl.KdV.Cubic": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/KdVFull/Static/Cubic.lean",
+    "sha256": "f0978bdd59b5ad32dcd80375bcb4e7f60a09e6a91a89d89629621c478579c742",
+    "namespace": "PDEControl.KdV.Static",
+    "original_namespace": "KdVFull.Static",
+    "keywords": [
+      "Wronskian",
+      "cubic cancellation",
+      "KdV"
+    ],
+    "adapted_sha256": "67a745420d36819ede0854801ca54a13d5aa7673590fa3ddb11b556face86901",
+    "summaries": {
+      "cubicForcing": "Replacing the state by \u03c3\u03b1+\u03c3\u00b2\u03b2 in the scaled quadratic KdV term, after canceling the second-order forcing, produces the cubic and quartic fluxes.",
+      "wr": "Wronskian of two first-order jets",
+      "wrDerivative": "First derivative of the Wronskian on the real spatial axis, allowing complex profiles.",
+      "wrKdV": "Algebraic fourth-order jet form of the Wronskian commutator for `L = \u2202 + \u2202\u00b3`.",
+      "wrEndpoint": "The derivative of the Wronskian vanishes at a common Dirichlet endpoint; the derivative values of the two profiles there are unrestricted.",
+      "cubicWrCancellation": "The two product Wronskians in the comparison calculation form one total derivative."
+    }
+  },
+  "PDEControl.NS.ContractionBall": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/A/ContractionBall.lean",
+    "sha256": "f94f29b5fdc515f0da97834f553d358ae4b6e983be2ecbe5d499020aae46aa9e",
+    "namespace": "PDEControl.NS.ContractionBall",
+    "original_namespace": "NoSlip.Local",
+    "keywords": [
+      "contraction mapping",
+      "nonlinear control"
+    ],
+    "summaries": {
+      "unit_fixed": "Fixed point of a half-contraction on the closed unit ball",
+      "short_length": "Choose a short interval to absorb a fourth-root factor"
+    },
+    "adapted_sha256": "36c629890c5dedd51e01d123b85564cb2d241ac2200b99ab5334cc5e35c086b0"
+  },
+  "PDEControl.NS.HilbertExtension": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/B/HilbertExtension.lean",
+    "sha256": "fbacecaa593124d2532dda71b0f70f37bd48a5a28b966d9b4bf2316beca333d8",
+    "namespace": "PDEControl.NS.HilbertExtension",
+    "original_namespace": "NoSlip.Trace",
+    "keywords": [
+      "Hilbert extension",
+      "bilinear map"
+    ],
+    "summaries": {
+      "hilbert_extension": "Extend a bounded linear map from a Hilbert subspace",
+      "hilbert_bilinear": "Extend a bounded bilinear form from a Hilbert subspace"
+    },
+    "adapted_sha256": "6277103e5222c18763dc896506083e3576d259f2f003eb902e15e11bd6a5210a"
+  },
+  "PDEControl.NS.EnergyChain": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/C/EnergyChain.lean",
+    "sha256": "0e028c84c593e31d1bce26a356deab3f6cabaee132306bb6427efdca3f80daed",
+    "namespace": "PDEControl.NS.EnergyChain",
+    "original_namespace": "NoSlip.Compensated",
+    "keywords": [
+      "energy identity",
+      "absolute continuity",
+      "chain rule"
+    ],
+    "summaries": {
+      "ac_bilinear": "Absolute continuity under bilinear maps",
+      "ac_clm_apply": "Absolute continuity under operator evaluation",
+      "ac_inner": "Absolute continuity of inner products",
+      "quadratic": "Quadratic energy",
+      "quadratic_ac": "Absolute continuity of quadratic energy",
+      "quadratic_ac_of_contDiffOn": "Absolute continuity under smooth coefficients",
+      "quadratic_hasDerivAt": "Differentiate a quadratic form",
+      "ac_ftc_of_ae_hasDerivAt": "Fundamental theorem for an almost everywhere derivative",
+      "quadraticRate": "Quadratic energy rate",
+      "quadratic_chain_rule": "Integral chain rule for quadratic energy",
+      "correctedEnergy": "Corrected energy functional",
+      "correctedRate": "Rate of the corrected energy",
+      "correctedEnergy_hasDerivAt": "Derivative of the corrected energy",
+      "correctedEnergy_chain_rule": "Integral identity for corrected energy"
+    },
+    "adapted_sha256": "97fc56484d141248def2127a92c57059f85358c93365977ab36ac8f031c27b0d"
+  },
+  "PDEControl.NS.StokesModes": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/A/StokesModes.lean",
+    "sha256": "0557742996bd3241b8e3aea03c35334f6edd07665346e277e5740bf30de1599c",
+    "namespace": "PDEControl.NS.StokesModes",
+    "original_namespace": "NoSlip.LinearModes",
+    "keywords": [
+      "Stokes modes",
+      "energy estimate",
+      "maximal regularity"
+    ],
+    "summaries": {
+      "square_integrable_of_L2": "Integrability of a square from L\u00b2 membership",
+      "scalar_energy_split": "Split scalar energy terms",
+      "derivative_memLp_two": "Square integrability of the derivative",
+      "scalar_energy_identity": "Integrated scalar energy identity",
+      "stokes_mode_identity": "Energy identity for a Stokes mode",
+      "derivEnergy": "Time derivative energy",
+      "operatorEnergy": "Operator energy",
+      "endpointEnergy": "Endpoint energy",
+      "forceEnergy": "Forcing energy",
+      "forceEnergy_mono": "Monotonicity of forcing energy",
+      "spectral_maximal_regularity": "Spectral maximal regularity under positive modal rates",
+      "scalarSolution": "Scalar forced orbit",
+      "scalarSolution_spec": "Verify the scalar solution formula",
+      "scalar_exists": "Solve a scalar evolution with square integrable forcing"
+    },
+    "adapted_sha256": "faf5f2dd8f540694a1224999f0c6d274ea4e7f5a31cce9b71b213bbe2a70e5a1"
+  },
+  "PDEControl.NS.D47_GronwallAC": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/D/D47_GronwallAC.lean",
+    "sha256": "3d903a1d05b35cf538968c1f715a63b0ede49de396b2d36687c908946673d90a",
+    "namespace": "PDEControl.NS.D47_GronwallAC",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "Gronwall",
+      "energy estimate"
+    ],
+    "summaries": {
+      "d3_primitive_nonneg": "Nonnegativity of a primitive",
+      "d3_gronwall_AC": "Gronwall inequality for absolutely continuous functions",
+      "d3_energy_gronwall": "Gronwall bound with dissipation and forcing"
+    },
+    "adapted_sha256": "13b2d24c74c0e52bae183d6ef7c2b38562ceaa6a18e08eb01b9964247d96f799"
+  },
+  "PDEControl.NS.ObserveAverage": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/DuoA/ObserveAverage.lean",
+    "sha256": "8ca855fafbb2934a6d181e4146eaa810abd89bef993ab29703c5f5d47670e286",
+    "namespace": "PDEControl.NS.ObserveAverage",
+    "original_namespace": "NoSlip.DuoA.A3",
+    "keywords": [
+      "observability",
+      "time averaging"
+    ],
+    "summaries": {
+      "duration_cost": "Absorb reciprocal duration into the observation cost",
+      "average_third": "Average an observation estimate over a time window"
+    },
+    "adapted_sha256": "5d53323aa84987935eb7b7c33effa9adb6ef9875d0c93bb5d67b4bdc18008266"
+  },
+  "PDEControl.NS.ObserveReversePoint": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/DuoA/ObserveReversePoint.lean",
+    "sha256": "117292b325e3beda8179cb6eedd88f1e38a175e2e5609e831c2fbad9ba5ba635",
+    "namespace": "PDEControl.NS.ObserveReversePoint",
+    "original_namespace": "NoSlip.DuoA.A3",
+    "keywords": [
+      "observability",
+      "reverse inequality"
+    ],
+    "summaries": {
+      "reverse_pair": "Pair opposite exponential weights",
+      "reverse_algebra": "Combine reverse pointwise estimates"
+    },
+    "adapted_sha256": "6e65b46637ee68c929eb23219669b44bf803c867d414cfc548103d12257241c2"
+  },
+  "PDEControl.NS.ObserveTime": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/DuoA/ObserveTime.lean",
+    "sha256": "eb6c54aef4421b6b46a1843142391cba5a27c3a0b466dacf5f7f9b8e8b5bf34d",
+    "namespace": "PDEControl.NS.ObserveTime",
+    "original_namespace": "NoSlip.DuoA.A3",
+    "keywords": [
+      "observability",
+      "integration by parts"
+    ],
+    "summaries": {
+      "time_cross": "Weighted cross term bound",
+      "time_elimination": "Eliminate an interior time derivative by integration by parts"
+    },
+    "adapted_sha256": "1a078754c4b1756ea15264de6540f05df4ac5af5e6ff47aaddd12411356fe74e"
+  },
+  "PDEControl.NS.TimeDilationTrace": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/D/TimeDilationTrace.lean",
+    "sha256": "e717e0615b1f1628f2cf27466402d9d50de093a073a103d60b87ef6f6185a646",
+    "namespace": "PDEControl.NS.TimeDilationTrace",
+    "original_namespace": "NoSlip.TimeDilation",
+    "keywords": [
+      "boundary trace",
+      "time dilation"
+    ],
+    "summaries": {
+      "scalarDilation": "Scalar time dilation as a linear equivalence",
+      "iteratedDerivWithin_comp_mul_right": "Transport iterated derivatives under dilation",
+      "timeDilationTrace": "Recover one-sided trace derivatives by time scaling"
+    },
+    "adapted_sha256": "2487862fed441ca290ffd579f0084f2448749b71a7b8860c5de164db31522f05"
+  },
+  "PDEControl.NS.TraceRank": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Scalar/TraceRank.lean",
+    "sha256": "0344b3d7de1154986a1263cfbec0a7062361e2358202e79fe6f2a188c044d16c",
+    "namespace": "PDEControl.NS.TraceRank",
+    "original_namespace": "NoSlip.Scalar",
+    "keywords": [
+      "trace rank",
+      "finite codimension"
+    ],
+    "summaries": {
+      "traceKernel": "Closure of traces satisfying moment constraints",
+      "trace_codimension": "Finite codimension bound for constrained traces",
+      "four_trace_combination": "Combine four traces subject to three constraints"
+    },
+    "adapted_sha256": "ae1107c21af12d3ce499fe46349d0352dcf0be74d50fef215178c8d80dbf0814"
+  },
+  "PDEControl.KdV.QuadraticFlow": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Control/QuadraticFlow.lean",
+    "sha256": "ed52a75eb67b2f0c4533543c17d3fefe7b8dc912f6d77b42cca833761fd91c5d",
+    "namespace": "PDEControl.KdV.QuadraticFlow",
+    "original_namespace": "KdV",
+    "keywords": [
+      "nonlinear controllability",
+      "quadratic fixed point"
+    ],
+    "summaries": {
+      "quadratic_difference": "Lipschitz difference estimate for a quadratic map",
+      "exists_quadratic_solution": "Solve a quadratic fixed point equation in a closed ball",
+      "stable_quadratic_solution": "Stability of small quadratic solutions"
+    },
+    "adapted_sha256": "5cced1e3051449dbb32606a3dc593ec4bf4b4b5e3c56faba42320f30d3cbed66"
+  },
+  "PDEControl.KdV.SmallData": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Control/SmallData.lean",
+    "sha256": "a59a38db58e68cece063862d605ac183a0adff3e47d37e71cb338aacb041ef52",
+    "namespace": "PDEControl.KdV.SmallData",
+    "original_namespace": "KdV",
+    "keywords": [
+      "small data",
+      "Lipschitz stability"
+    ],
+    "summaries": {
+      "uniform_small_radii": "Uniform radii for small data",
+      "absorb_lipschitz": "Absorb a Lipschitz error"
+    },
+    "adapted_sha256": "dc2f6836271c427ddf33b8ac35a675e452d3f717415916a420841d35eb636d3a"
+  },
+  "PDEControl.KdV.Variation": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/KdVFull/Static/Variation.lean",
+    "sha256": "097c07253218688bec79b9c1122f80353769f12517a551c3a19c6b509df4bb7a",
+    "namespace": "PDEControl.KdV.Variation",
+    "original_namespace": "KdVFull.Static",
+    "keywords": [
+      "two time identity",
+      "variation"
+    ],
+    "summaries": {
+      "derivativeOfTwoTimeIdentity": "Differentiate a two-time identity",
+      "twoTimeLipschitz": "Lipschitz estimate from nonvanishing overlap"
+    },
+    "adapted_sha256": "54c01eca0c53ed8223eb2f9bedad31510de3f13ab65774c9bd659d50b2966221"
+  },
+  "PDEControl.KdV.Green": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Moment/Green.lean",
+    "sha256": "00b48f9792b01a96d3f5f4271c9db1584c5a39c235f8b4da95d63bb66f8ee7e6",
+    "namespace": "PDEControl.KdV.Green",
+    "original_namespace": "KdV.Moment",
+    "keywords": [
+      "Airy equation",
+      "boundary trace",
+      "Green identity"
+    ],
+    "summaries": {
+      "greenFlux": "Airy boundary flux",
+      "greenFlux_derivative": "Spatial derivative of the Green flux",
+      "greenFlux_endpoint": "Reduce endpoint flux to a squared boundary derivative",
+      "airy_green_integral": "Integrated Airy Green identity"
+    },
+    "adapted_sha256": "7431b832478cfc957d7400b88b35e4455096b593567c10249c08d2e814c8ace0"
+  },
+  "PDEControl.KdV.BackwardGronwall": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/KdVFull/Lift/BackwardGronwall.lean",
+    "sha256": "0109b6789026e8676e2f7c97c3e9b8c56366bf3d0000a5df745349af6147aa70",
+    "namespace": "PDEControl.KdV.BackwardGronwall",
+    "original_namespace": "KdVFull.Lift",
+    "keywords": [
+      "backward Gronwall"
+    ],
+    "summaries": {
+      "backward_gronwall": "Backward Gronwall inequality"
+    },
+    "adapted_sha256": "eda4091cfe7359db178b12adb522ba1a1e33a6b69090a2d0f9cefa9294012040"
+  },
+  "PDEControl.KdV.Weight": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Moment/Weight.lean",
+    "sha256": "57adb66197911fb1b74522d16db067d48253fd9b9890ecde4d18f0ed56e4661d",
+    "namespace": "PDEControl.KdV.Weight",
+    "original_namespace": "KdV.Moment",
+    "keywords": [
+      "boundary flux",
+      "weighted energy"
+    ],
+    "summaries": {
+      "weight": "Weight for the balance law",
+      "weight_x": "Spatial derivative of the weight",
+      "weight_t": "Time derivative of the weight",
+      "weightedFlux": "Weighted boundary flux",
+      "weightedFlux_derivative": "Differentiate the flux",
+      "weightedFlux_endpoint": "Evaluate the flux at a vanishing second derivative",
+      "weighted_density_derivative": "Differentiate the weighted density",
+      "weighted_balance": "Local weighted balance law",
+      "weighted_flux_integral": "Integrate the weighted flux"
+    },
+    "adapted_sha256": "8d67cb92518f8da6d4e94a0ced7341edcdfe800faf262ab48b5bc9ecd9f4be4a"
+  },
+  "PDEControl.KdV.Balance": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Moment/Balance.lean",
+    "sha256": "3bd3b551ac6803650dcac0961c6256514aca311150342d9d548b5c442bb84749",
+    "namespace": "PDEControl.KdV.Balance",
+    "original_namespace": "KdV.Moment",
+    "keywords": [
+      "integral balance",
+      "moment"
+    ],
+    "summaries": {
+      "integral_time_derivative": "Differentiate a spatial integral in time",
+      "integral_balance": "Integrate a local balance law",
+      "moment_rate": "Moment derivative formula"
+    },
+    "adapted_sha256": "36dffc32c8b529bdb63574e8ac14b10ac7fe1d2f49c48ef79632cbf30de14b1d"
+  },
+  "PDEControl.KdV.Boundary": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Positivity/Boundary.lean",
+    "sha256": "29040ba4bad16d79bd7c59e21d1953bc9d3a8ead8b79163aac81c3ac6fce146e",
+    "namespace": "PDEControl.KdV.Boundary",
+    "original_namespace": "KdV.Positivity",
+    "keywords": [
+      "boundary form",
+      "positivity"
+    ],
+    "summaries": {
+      "boundaryForm": "Binary quadratic boundary form",
+      "boundaryForm_pos": "Positive definiteness of the boundary form",
+      "exists_common_scale": "Choose a common scale",
+      "boundary_short_time": "Preserve boundary positivity on a short interval"
+    },
+    "adapted_sha256": "f70ba77e3337fa89b18db47a085bcd513e178d3aa01cabb6ba49bdfd63586715"
+  },
+  "PDEControl.NS.IntegralBound": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/C/IntegralBound.lean",
+    "sha256": "c1ff0776c0d6a0bc88fbd2d170f75fe79762f14273b56f7babb4f0eaefe2cd38",
+    "namespace": "PDEControl.NS.IntegralBound",
+    "original_namespace": "NoSlip.Averaged",
+    "keywords": [
+      "integral Gronwall",
+      "stability"
+    ],
+    "summaries": {
+      "integral_gronwall": "Integral Gronwall estimate",
+      "first_hit": "First hitting time of a continuous function",
+      "primitive_mono": "Monotonicity of the primitive",
+      "stopped_gronwall": "Stopped Gronwall estimate",
+      "choose_error_margin": "Select a positive error margin"
+    },
+    "adapted_sha256": "bb9f6385fc5bd2a8921a05b035bd3942454eb078f0273940b31e71f5e6e9496f"
+  },
+  "PDEControl.NS.VerticalIteration": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/DuoB/VerticalIteration.lean",
+    "sha256": "fb36f50e6965b6d955165d712191c3952aa9bac8e9eb612d14b98c563908033b",
+    "namespace": "PDEControl.NS.VerticalIteration",
+    "original_namespace": "NoSlip.DuoB.Vertical",
+    "keywords": [
+      "wall estimate",
+      "observability"
+    ],
+    "summaries": {
+      "same_weight": "Compare matching weights",
+      "raise_weight": "Increase the weight",
+      "wall_iteration": "Eliminate terms in the wall estimate"
+    },
+    "adapted_sha256": "008b49712ef737be45e63e9947fd4b8e24c62341e8eb6cc4be91380031586e2f"
+  },
+  "PDEControl.NS.F21Resolvent": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/DuoB/F21Resolvent.lean",
+    "sha256": "0b84d46a2095e7565fc33d4d99d5aa9105c1a2080c4c3ab9e2153a43b06eecfa",
+    "namespace": "PDEControl.NS.F21Resolvent",
+    "original_namespace": "NoSlip.DuoB.F21",
+    "keywords": [
+      "Gram operator",
+      "least cost",
+      "observability"
+    ],
+    "summaries": {
+      "gram": "Regularized Gram operator",
+      "minimizer": "Regularized least-squares minimizer",
+      "gram_pair": "Pairing for the regularized Gram operator",
+      "gram_inverse": "Invertibility at positive regularization",
+      "minimizer_smooth": "Smooth dependence of the minimizer",
+      "minimizer_eq": "Normal equation for the minimizer",
+      "variation": "First variation identity",
+      "least_cost": "Minimal regularized cost",
+      "slope_identity": "Energy identity for the parameter derivative"
+    },
+    "adapted_sha256": "bcbde5296a6abf4497559015cc773683a71c76bd88f3c4b2b2b9e7fffef0d28a"
+  },
+  "PDEControl.NS.HeatLocal": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/DuoA/HeatLocal.lean",
+    "sha256": "7fcec7640d0df969ace84cb5a7dd0abd646cfc852953bc82067a71842148f18d",
+    "namespace": "PDEControl.NS.HeatLocal",
+    "original_namespace": "NoSlip.DuoA.Heat",
+    "keywords": [
+      "heat equation",
+      "local energy"
+    ],
+    "summaries": {
+      "local_slope": "Local heat slope estimate",
+      "local_energy": "Local heat energy estimate"
+    },
+    "adapted_sha256": "2875306b90dd082b634d0d17bfdae0fde3e86a7a25e61ca4c1d4dbeb0e4b9b7a"
+  },
+  "PDEControl.KdV.TwoTimeGreen": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/KdVFull/Static/Green.lean",
+    "sha256": "5647ab76465e639477a53c4cf07b462ec3b584abc639e326ccfa31f86b9f7e98",
+    "namespace": "PDEControl.KdV.TwoTimeGreen",
+    "original_namespace": "KdVFull.Static",
+    "keywords": [
+      "two time Green identity"
+    ],
+    "summaries": {
+      "twoTimeGreen": "Two-time Green formula for absolutely continuous Dirichlet profiles"
+    },
+    "adapted_sha256": "5d47a90657f8d8ca601c1edaa32c92caff1fe45fb60d2fcb987ec4a81d8900a5"
+  },
+  "PDEControl.NS.DenseTests": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/C/C360_DenseTests.lean",
+    "sha256": "9d484b703166b2031633d8f324e978d93e771dc468fc7a05178892c30b832174",
+    "namespace": "PDEControl.NS.DenseTests",
+    "original_namespace": "NoSlip.C",
+    "keywords": [
+      "weak solution",
+      "dense test family"
+    ],
+    "summaries": {
+      "c15_exists_dense_test_sequence": "Choose a sequence dense in the closure of the test range"
+    },
+    "adapted_sha256": "a1482085f41f181158095c76e95ca83e42662342f88824346cbce3127911edb3"
+  },
+  "PDEControl.NS.PrimitiveDerivative": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/C/C361_PrimitiveDerivative.lean",
+    "sha256": "9e32557c0647bd5b383e9eeefef0742c8fce67f61008d56092830209925fd6d2",
+    "namespace": "PDEControl.NS.PrimitiveDerivative",
+    "original_namespace": "NoSlip.C",
+    "keywords": [
+      "weak solution",
+      "primitive",
+      "Lebesgue differentiation"
+    ],
+    "summaries": {
+      "c15_ae_hasDerivAt_setIntegral": "Differentiate an indefinite integral almost everywhere",
+      "c15_ae_deriv_setIntegral": "Identify the derivative of the primitive almost everywhere"
+    },
+    "adapted_sha256": "43cb916717906e4ff7125493a0323b59cbf60a69a4366d76fc35579f47f8b1b3"
+  },
+  "PDEControl.NS.ScalarTraces": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/C/C362_CountableScalarTraces.lean",
+    "sha256": "6250737333ca6400d3c165eb311a9db6bb22afb86c8fd87ada4caf256408e109",
+    "namespace": "PDEControl.NS.ScalarTraces",
+    "original_namespace": "NoSlip.C",
+    "keywords": [
+      "weak solution",
+      "scalar traces",
+      "countable tests"
+    ],
+    "summaries": {
+      "c15_ae_hasDerivAt_of_integral_identity": "Recover a scalar derivative from an integral identity",
+      "c15_ae_countable_integral_identities": "Choose one full measure set for countably many weak identities"
+    },
+    "adapted_sha256": "17fca58909b21d5d7790c9da86a6b218e05f91447fd6fa805983c86c03eefd5d"
+  },
+  "PDEControl.KdV.WeakFlux": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/KdVFull/Static/WeakFlux.lean",
+    "sha256": "e69731b7fd87a3928f25ed7060c5985014cba02c630b1fb448de4937b8a4af5c",
+    "namespace": "PDEControl.KdV.WeakFlux",
+    "original_namespace": "KdVFull.Static",
+    "keywords": [
+      "weak flux",
+      "Green identity"
+    ],
+    "summaries": {
+      "integratedSpectralFlux": "Integrated spectral flux under absolute continuity assumptions"
+    },
+    "adapted_sha256": "6768f9fc87622676ba42c4ad048182d6dae5c58988236a2c1c179dc2ad34b391"
+  },
+  "PDEControl.NS.AdjointCalculus": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/A/A493_AdjointCalculus.lean",
+    "sha256": "7072772c13b1280d54b68a599f244aabafc4432ece2d11c9b67995b635139cf7",
+    "namespace": "PDEControl.NS.AdjointCalculus",
+    "original_namespace": "NoSlip.Sweep",
+    "keywords": [
+      "adjoint",
+      "operator derivative"
+    ],
+    "summaries": {
+      "a19AdjointCLM": "Adjoint operation as a continuous linear map",
+      "a19_adjointCLM_apply": "Evaluate the adjoint operation",
+      "a19_adjointCLM_norm_le": "Norm bound on the adjoint operation",
+      "a19_adjoint_hasDerivAt": "Differentiate an operator adjoint"
+    },
+    "adapted_sha256": "15f3983e95fb158687ce1f3017109b42a2aef6c5d641cf28e8169ff8c54b0afe"
+  },
+  "PDEControl.NS.TestFunctions": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D490_TestFunctions.lean",
+    "sha256": "39fe0c378ac5cc0b0dad10986c384a0e4d9d06c29c25d681c96a4baa0eef2d1b",
+    "namespace": "PDEControl.NS.TestFunctions",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "weak formulation",
+      "test function"
+    ],
+    "summaries": {
+      "d20Test": "Time test function",
+      "d20_test_zero_outside": "Vanishing outside the time window",
+      "d20_test_endpoints": "Zero endpoint values",
+      "d20_test_integrable": "Integrability of the test function",
+      "d20_test_pair_integrable": "Integrability of the tested pairing",
+      "d20_test_pair_interval_eq_global": "Replace an interval integral by the global pairing"
+    },
+    "adapted_sha256": "cff9474361f5eacc5879424990dcb3a77d43a0c17950320cb480b005c390941c"
+  },
+  "PDEControl.NS.Energy.D200_WindowIntegral": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D200_WindowIntegral.lean",
+    "sha256": "d5adfaf7cc0fa8fc771b823792be513f6a686be875c820b67b27ffe82970c7fc",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11WindowIntegral": "The integral over a window, with the original half-open interval convention.",
+      "d11_integrableOn_subinterval": "Restrict integrability to an arbitrary subinterval of the original interval.",
+      "d11_intervalIntegrable_subinterval": "Restrict interval integrability",
+      "d11_window_eq_intervalIntegral": "For nonnegative window length the oriented and half-open integrals agree.",
+      "d11_window_integral_lower": "Integrate a pointwise constant lower bound. In particular, this does not invoke any default value of a nonintegrable Bochner integral."
+    },
+    "adapted_sha256": "8fe9a15c77a1cc284dcdf5c8000f0e69b0333cb1082e4f587d5ae68a79159acd"
+  },
+  "PDEControl.NS.Energy.D201_EqualGrid": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D201_EqualGrid.lean",
+    "sha256": "888cf04a8dc3765ff29310079c8ce679b61552d061cc77ffb65ed004bad54d94",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11Grid": "Equally spaced grid, without any division by the number of cells.",
+      "d11_grid_zero": "Equally spaced grid, without any division by the number of cells.",
+      "d11_grid_succ": "Successor formula for the grid",
+      "d11_grid_monotone": "Monotonicity of grid nodes",
+      "d11_grid_last": "Last grid point",
+      "d11_grid_cell_bounds": "Each cell of a finite exact partition lies inside the original interval."
+    },
+    "adapted_sha256": "76ae0704c48d46414257dc15268f6db072012d4a7008cd12a70bed8d6e4d966e"
+  },
+  "PDEControl.NS.Energy.D202_GridIntegralSum": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D202_GridIntegralSum.lean",
+    "sha256": "fde0ccd510859abe02a59990ebc80937701bdf6b10ef239058cdef56d445c8d4",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11_sum_grid_integrals": "Exact sum of integrals over all n adjacent cells. Every cell's interval integrability follows from the given L\u00b9 input."
+    },
+    "adapted_sha256": "43c204b73670f220fa06add0910249d67070b388004a627832eb49f98bba598b"
+  },
+  "PDEControl.NS.Energy.D203_WindowOscillation": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D203_WindowOscillation.lean",
+    "sha256": "7725c6924afde836fada909c281911a0747956506b767d104586a578ef30f958",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11WindowOscillation": "The hypothesis comparing integrals of two windows of equal positive length.",
+      "d11_window_lower_from_comparison": "The first window minus h*M is a lower bound for the second window."
+    },
+    "adapted_sha256": "5ebf7133cf7db2209bc3c7969dbe4f5bdc42f7214c695b5ee5440faa494511ed"
+  },
+  "PDEControl.NS.Energy.D204_WindowAverageBound": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D204_WindowAverageBound.lean",
+    "sha256": "e16c964c869b04d6b2543835b32e51f1ccd53813fead4701ef79b20166b9078c",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11_equal_window_bound": "Sum the equal-window comparisons over the exact n-cell partition. The resulting upper bound holds for ANY admissible window of that length, not just the grid cells."
+    },
+    "adapted_sha256": "69e019ce506e6f520c15929dad003f5a64629e0201e6a3175de5ac200ac80ac5"
+  },
+  "PDEControl.NS.Energy.D205_ArbitrarilyFineGrid": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D205_ArbitrarilyFineGrid.lean",
+    "sha256": "d6e0c512ff57650079e4b4a6953de571d7bc4849e397248ac4a9e8d7f826ef83",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11_choose_equal_step": "Given a prescribed positive neighborhood radius, produce a positive exact step (b-a)/n strictly smaller than that radius. The extra length bound is convenient for the endpoint windows."
+    },
+    "adapted_sha256": "c6d54400b4b0abbc968d12340a596cc3df256726c67645ec69f8276ac99e2e1a"
+  },
+  "PDEControl.NS.Energy.D206_EndpointWindow": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D206_EndpointWindow.lean",
+    "sha256": "4d99454f07fdb458d711b858c6da94f055bc36bb94d0779e3bc02913e0923abb",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11_window_near_point": "A full window of length h can always be placed in [a,b] around x. This construction includes x=a and x=b without an interior assumption."
+    },
+    "adapted_sha256": "db6dfe6eb3ffe69378a7ba7e64a9e73b3b3a5a1d6b5f2560a860a679b06425b7"
+  },
+  "PDEControl.NS.Energy.D207_LowerSemicontinuousLocal": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D207_LowerSemicontinuousLocal.lean",
+    "sha256": "52dacd440494846a8b8db37889c788da8e681ca4ee671108c0b36fc21db20da7",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11_lsc_local_lower": "Relative lower semicontinuity yields a uniform strict lower bound on a small relative neighborhood, even at endpoints of a closed interval."
+    },
+    "adapted_sha256": "1a8d375e8ff2d09c26b3c1526ad4180f594677adf1294d156b92e90a38283359"
+  },
+  "PDEControl.NS.Energy.D208_PointwiseFromWindows": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D208_PointwiseFromWindows.lean",
+    "sha256": "5a2c9de272a2e72ba6c97f4421d996c016d4aebd8fbf497e6fafa50702c49e7c",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11_pointwise_le_of_small_windows": "An arbitrarily fine family of uniform window upper bounds, together with relative lower semicontinuity, controls every point, including endpoints. This lemma is a pure real-analysis bridge, not a pointwise assumption."
+    },
+    "adapted_sha256": "636d0b9af57d9be28b5accb50db659032c6b6ebff6ac17d9e319f7abc787a32d"
+  },
+  "PDEControl.NS.Energy.D209_EnergyBound": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D209_EnergyBound.lean",
+    "sha256": "0fb8848b5517630cc82b4d949757ab38da1164b18b544cdb089c7996a7d14b65",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d11_energy_pointwise_bound_core": "Core version. Nonnegativity of E and M is not needed for this implication. All window estimates used below are derived from the two integral hypotheses.",
+      "d11_energy_pointwise_bound": "The requested statement, in the original Ioc-integral notation. The redundant sign assumptions are retained for the energy application."
+    },
+    "adapted_sha256": "69bfc867f24b5d4b4edfdc4925ed879197c7d2cf7470537720dcde86e1da914c"
+  },
+  "PDEControl.NS.Energy.D220_IntervalRestriction": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D220_IntervalRestriction.lean",
+    "sha256": "1d13af146708dd13b575322e14637ee791e8dbe6c6870632a16722cdc13e023d",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_interval_integrable_sub": "Restrict a genuine integrable function on `(a,b]` to an ordered interval.",
+      "d12_integral_nonneg": "Nonnegativity of the integral",
+      "d12_integral_subinterval_le": "Monotonicity under interval inclusion for a nonnegative integrand."
+    },
+    "adapted_sha256": "03286a1ba48852837c71446a7f43b2a4787e2f30d96a8772c078b5ecc9be1084"
+  },
+  "PDEControl.NS.Energy.D221_Translate": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D221_Translate.lean",
+    "sha256": "01b024a5b155ca5b7bcdd0bbba0479b882dd0927ab6294f5b6d0130149753559",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_translate_integrable": "Translation preserves interval integrability on the translated interval. The statement concerns arbitrary representatives, not only measurable ones.",
+      "d12_integral_translate": "Lebesgue change of variables, with no smoothness requirement on f.",
+      "d12_translate_integrable_local": "Local integrability after translation"
+    },
+    "adapted_sha256": "64a2f38ac22361a226c3e4689b0ba2d79a4568aead41c2e4a8f9cf3353298eb8"
+  },
+  "PDEControl.NS.Energy.D222_AETranslate": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D222_AETranslate.lean",
+    "sha256": "a9deeece4f094b8aa4901b8db1d81ba2eb0644b0eca687052df993c195d4d41a",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_ae_good_pair": "Both endpoints of a sliding interval are good a.e. No measurability assumption on P is needed. The global implication is transported by translation invariance of the Lebesgue a.e. filter."
+    },
+    "adapted_sha256": "df5394faa41e675561ad53eec8356fa9f6cdbaa6483e29f13c02b6861c976d5a"
+  },
+  "PDEControl.NS.Energy.D223_WindowIdentity": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D223_WindowIdentity.lean",
+    "sha256": "eafdc320cc995165899d503212dce0141889f01b4805788a88efcc9ffb09252b",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_window_difference": "The difference of the two equal-length windows. This remains valid when the windows overlap, and when s=t."
+    },
+    "adapted_sha256": "4e581d30a471d9d55ad724f506636b3f4f9692766588673b42b016bf7d074511"
+  },
+  "PDEControl.NS.Energy.D224_YoungWindow": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D224_YoungWindow.lean",
+    "sha256": "7cd482f3a859061bc56152926bbbb760e39559c227a56ac54325fc547ea0d395",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_young_two": "Pointwise Young. The slightly wasteful coefficient 1 in front of g\u00b2 avoids any division by a norm.",
+      "d12_young_window": "Integrate the pointwise Young inequality on a real window."
+    },
+    "adapted_sha256": "7821676c987f939d95fb5c84cee9b91037fd900c9c26bd4fdd2673f4dfe4c2e2"
+  },
+  "PDEControl.NS.Energy.D225_Primitive": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D225_Primitive.lean",
+    "sha256": "82692d34b0770fbdd69cc46eb336922ee455ad2915d25a32f25c8b19de822106",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12Primitive": "Primitive of a scalar function",
+      "d12_primitive_increment": "Primitive increment, including degenerate intervals.",
+      "d12_primitive_monotone": "The primitive is monotone on the closed time interval.",
+      "d12_primitive_integrable": "Actual integrability of the primitive; this follows from monotonicity on the compact interval, and does not require a primitive to be postulated."
+    },
+    "adapted_sha256": "d1b440c95c617a36e4c4bdec24ef2138fd2e80f59a9c56e3f1971e8fbe5b9698"
+  },
+  "PDEControl.NS.Energy.D226_SlidingPrimitive": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D226_SlidingPrimitive.lean",
+    "sha256": "4f5cd115b9d14664afcafb72a71873b026540a8b3d30ba6ee6c8dba569bdbf84",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_sliding_primitive_bound": "The integrated sliding increment of a nonnegative primitive is at most h times its total increment over (s,t+h]. This proof uses the window identity, not an unproved Fubini or differentiation step."
+    },
+    "adapted_sha256": "d5b4a6cff90a0e13d9af8bbcefe07db51b7d3126480128ecf04c1331c23cb208"
+  },
+  "PDEControl.NS.Energy.D227_AEPointEstimate": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D227_AEPointEstimate.lean",
+    "sha256": "97adf2d88a87847eede3682c174d07a8e5fba381d80b4c26dbcff672240a414d",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_ae_point_estimate": "Use the original two-time estimate at the actual two translated good times. All local integral bounds are derived from the stated integrability."
+    },
+    "adapted_sha256": "b5fc17d6c4da2ff2034a914e4999c3ab0753e308e51afe0515841682b8c4430e"
+  },
+  "PDEControl.NS.Energy.D228_SquareWindows": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D228_SquareWindows.lean",
+    "sha256": "32c3bfe001baa96d21b8ba21bdee5b1b528d71805c5a476254663dec2b3eb02d",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_two_square_windows": "The original and shifted F\u00b2 windows are both included in (s,t+h]. The two integrals need not be over disjoint sets."
+    },
+    "adapted_sha256": "5b4d1ea5eb630c653c8856b129fd7538176b103621ec15784f2acf676f682111"
+  },
+  "PDEControl.NS.Energy.D229_IntegrateDifference": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D229_IntegrateDifference.lean",
+    "sha256": "8a90547b86e21b926194c0eab8123b6457871310232efbe03f82766de0271795",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_integrated_amplitude": "Integrated amplitude estimate in oriented-integral notation. The hypotheses are exactly the local integrability and two-time estimate; no sliding-window inequality is assumed."
+    },
+    "adapted_sha256": "f151591d609c0e25a404c2c3f1b0e7fd3803b6b0c8fc9bfbbac652104dd8b5e8"
+  },
+  "PDEControl.NS.Energy.D231_UniformAmplitude": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D231_UniformAmplitude.lean",
+    "sha256": "10340e20949bc0928d8e955fb6ca73fa94c8d7c28d976af3751216c69448bc46",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d12_uniform_window_amplitude": "A useful directly D11-compatible consequence: all equally long windows in (a,b] have oscillation at most h times the total squared-energy budget. The window starts can be given in either order."
+    },
+    "adapted_sha256": "bcacb09e8281837300956e1326a4822f31346602c36732cfdbb0958b06079c58"
+  },
+  "PDEControl.NS.Energy.D245_WeakTest": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D245_WeakTest.lean",
+    "sha256": "57d6da04f10dce2ea7f93f95deaa3839741e16008ce94ddf06b26f9674d6ffbe",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13WeakContinuousOn": "Weak continuity on a time interval",
+      "d13TestEstimate": "Test estimate for increments against the trajectory",
+      "d13DistanceSq": "Squared distance to a reference state",
+      "d13_test_inner_continuousOn": "Continuity of a scalar pairing under weak continuity"
+    },
+    "adapted_sha256": "4ebed8c657a69d49cd98e923473daec2a2e5df4e84a297cc4ddaa742afc1fdfa"
+  },
+  "PDEControl.NS.Energy.D246_HilbertAlgebra": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D246_HilbertAlgebra.lean",
+    "sha256": "fe853131a0a95ed84f51cf5205214ec9bf7cb59dca0dbe0ced279d17c19e01b0",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_affine_support": "Affine supporting functional for the square of the Hilbert norm.",
+      "d13_affine_support_eq": "Equality at the supporting point",
+      "d13_distanceSq_sub": "Test-vector expansion of the difference of two squared distances.",
+      "d13_distanceSq_pair_bound": "Bound a pairing by squared distances"
+    },
+    "adapted_sha256": "49e5501a5278cafcca3a69aa7827ff3e3e771ce3d55e853bb1e42039345b5fd2"
+  },
+  "PDEControl.NS.Energy.D247_LowerSemicontinuity": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D247_LowerSemicontinuity.lean",
+    "sha256": "39a3140a493f296986572a983c737f130cda5a83ef9d89d0baa1d7b1a88c3133",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_distanceSq_lsc": "Weak continuity, without separability of H, implies relative lower semicontinuity of the squared distance to every fixed vector."
+    },
+    "adapted_sha256": "817e5ef4601f10db1f4b3a6305bf32f9e0ee6d022bc7bf4612e06432bb24934c"
+  },
+  "PDEControl.NS.Energy.D248_IntervalMeasure": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D248_IntervalMeasure.lean",
+    "sha256": "f588433c747444978afd69b44fa3a7cfb8e14ea339c96e11f23558813588433b",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_Ioc_const_integrable": "Integrability of constants on a half-open interval",
+      "d13_Ioc_const_integral": "Integral of a constant over a half-open interval",
+      "d13_Ioc_ae_mem_Icc": "Almost every point lies in the closed interval",
+      "d13_Ioc_not_ae_false": "A nondegenerate interval has positive measure",
+      "d13_Ioc_integral_mono": "Genuine monotonicity of the set integral for a nonnegative integrand."
+    },
+    "adapted_sha256": "eb7777066d6ce500859375de54317b30d5535f78095f8e78a5ae53b7e71c5fbf"
+  },
+  "PDEControl.NS.Energy.D249_EnergyIntegrable": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D249_EnergyIntegrable.lean",
+    "sha256": "fa670e1c2f9babe5e3a0139d0941c8ecdeb510e156a3d42d0cf82907b69ee4fe",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_lsc_indicator_measurable": "A relative LSC function on a measurable closed interval is measurable after extension by zero. No strong measurability of the original Hilbert-valued curve is used.",
+      "d13_lsc_aeStronglyMeasurable_Ioc": "Almost everywhere strong measurability from lower semicontinuity",
+      "d13_distanceSq_integrable": "Integrability of squared distance"
+    },
+    "adapted_sha256": "6e783ad6bf73433bd57dc12f29b75204015a5cb6feb04894adc6171de5e26194"
+  },
+  "PDEControl.NS.Energy.D250_GoodTime": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D250_GoodTime.lean",
+    "sha256": "35ed3f03936205ed83370a78c2cd1748d109f725bf762c5575f94b128eb430dd",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_exists_good_time": "A good representative of a time function can be selected at or below its exact mean square. The zero-integral case needs no division by A: equality in the integral monotonicity theorem handles it."
+    },
+    "adapted_sha256": "909ecb3e719e5ea28e5c28b1d9f15240ee451a94447ac6396966eb8dfe7e28a6"
+  },
+  "PDEControl.NS.Energy.D251_TestToDistance": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D251_TestToDistance.lean",
+    "sha256": "0989eabc60c63f02cdc966679fb174ab3b376b3032338c7735b169b4d77f72c7",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_test_full_interval": "Order the two times before estimating, then bound the shorter integral by the full interval integral. Only the TEST time must be good.",
+      "d13_distanceSq_good_time": "The mean estimate starts with a pointwise estimate at good times.",
+      "d13_distanceSq_oscillation": "Squared-distance oscillation in exactly the form required by D12. All three test vectors are actual values of u."
+    },
+    "adapted_sha256": "df0dc0add8b9e1e5a2892e2cabddaf5ca751825698ced743b88b136ced8cb927"
+  },
+  "PDEControl.NS.Energy.D252_MeanBound": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D252_MeanBound.lean",
+    "sha256": "9bca241e74fd0d0e6e85cf408434bdada63ed0f244845ade2d91bc4bc6f6b293",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_young_Ioc": "Apply D12's integrated Young inequality to the *whole* time interval.",
+      "d13_integrate_mean_bound": "Integrate the pointwise Young bound with a fixed anchor c. The factors (b-a) come from the actual integral of constants.",
+      "d13_distanceSq_mean_bound": "Mean bound for squared distances"
+    },
+    "adapted_sha256": "daa513f2ae06e23be49b8dd8696753f8d331c761ecb451b8890f7943488c426d"
+  },
+  "PDEControl.NS.Energy.D253_ShiftedSquares": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D253_ShiftedSquares.lean",
+    "sha256": "3b6ee234e78ca46f22e7b321c2a246bdcdacad97e1b824d8a74e9ec3252b93dc",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_shifted_square_integrable": "Integrability is established before applying any integral comparison.",
+      "d13_shifted_budget_bound": "Bound a shifted square budget"
+    },
+    "adapted_sha256": "b4c2a4d6f1f8b687516fc1f86e2d32ee320fa4734c77fdbcd74f6570c021b03b"
+  },
+  "PDEControl.NS.Energy.D254_AnchoredAmplitude": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D254_AnchoredAmplitude.lean",
+    "sha256": "1275dd3eb0eeae40859b5b7928588bca2fa4eb44e29062659585ea55a518a8dd",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_anchored_amplitude": "D11 + D12 applied to the actual energy z \u21a6 \u2016u z - u r\u2016\u00b2. The anchor is any good time whose square lies below the mean square."
+    },
+    "adapted_sha256": "a103ff6a75a9e86be5db3a9135af10e0ee3fcb53dac647e51a5c02057c1aaf4e"
+  },
+  "PDEControl.NS.Energy.D255_Amplitude": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D255_Amplitude.lean",
+    "sha256": "9b8234530b94b9d5c0b010058fdf752ae6adc201f3fffd6f882ad372fa3581c3",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_hilbert_amplitude_64": "Abstract Hilbert-valued amplitude estimate, constant 64. The norm bound M is used solely to establish scalar integrability; no dependence on M remains in the estimate.",
+      "d13_hilbert_amplitude": "Direct interface with the hypotheses and constant requested in D13."
+    },
+    "adapted_sha256": "8f3b9a6cfb09ee50c9916f1bbbce8a636eeef3b8ad8634c889eea7401cb412cb"
+  },
+  "PDEControl.NS.Energy.D256_LocalAmplitude": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D256_LocalAmplitude.lean",
+    "sha256": "c8debcf183d9d56705081d8bf0ffa889ea820fe4683a7e58ad50aeb080acc79d",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "time window",
+      "Hilbert space"
+    ],
+    "summaries": {
+      "d13_local_amplitude_64": "The full-interval bound localizes to every nontrivial ordered subinterval, without changing the good-time predicate."
+    },
+    "adapted_sha256": "8a592988369d6ce77b8376dbce90e5853d1078f4daee7c78f1404c0bd823acdd"
+  },
+  "PDEControl.NS.Energy.D280_Primitive": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D280_Primitive.lean",
+    "sha256": "6eb0b2680d43b39fea62086063cd2ea79ada7252b5efdb3bd4addc7c87ae55ac",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "weak continuity",
+      "strong continuity"
+    ],
+    "summaries": {
+      "d14Primitive": "The oriented primitive. Only integrability on the original interval is needed for its continuity on that interval.",
+      "d14_primitive_continuousOn": "Continuity of the primitive",
+      "d14_primitive_eq_setIntegral": "Express a primitive as a set integral"
+    },
+    "adapted_sha256": "bbb4fa1ee495f83af76eb6ee10bca0396016804ef7d0932341ccc25ed62e0605"
+  },
+  "PDEControl.NS.Energy.D281_PrimitiveDifference": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D281_PrimitiveDifference.lean",
+    "sha256": "dd1f9d8dd6d10dbad257f4d10e00b690faa5b41c249ff53fd45ad0e46774dff1",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "weak continuity",
+      "strong continuity"
+    ],
+    "summaries": {
+      "d14_primitive_sub": "The identity holds also when s=t, with no endpoint regularity of q."
+    },
+    "adapted_sha256": "58a71d580d2de0c86568a69e5919cf9191e261a9c6e6cf2e3a020abe87aee67c"
+  },
+  "PDEControl.NS.Energy.D282_UnorderedAmplitude": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D282_UnorderedAmplitude.lean",
+    "sha256": "287b54f248ef883a072dab9a93bb802854ad1cbc795b4062ecddfe90a5adcc10",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "weak continuity",
+      "strong continuity"
+    ],
+    "summaries": {
+      "d14_primitive_control_of_ordered": "An ordered interval budget gives a symmetric scalar modulus, for any metric-valued curve. No continuity of that curve is assumed."
+    },
+    "adapted_sha256": "c8c0a867ffba5e83ba3e012e1a2e45a21d6034ddac6f9addbbefb0de9ef287fb"
+  },
+  "PDEControl.NS.Energy.D283_MetricContinuity": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D283_MetricContinuity.lean",
+    "sha256": "de260938aec872d754667249628e106b943ed0b53e9079ff48e691bd6568995a",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "weak continuity",
+      "strong continuity"
+    ],
+    "summaries": {
+      "d14_continuousOn_of_sq_dist_control": "The epsilon-delta step, independent of integration and Hilbert spaces. The bound controls the square of the metric distance."
+    },
+    "adapted_sha256": "d4a24e0706fd3887a6443cf245f301f569306e16a634b9ec07279ed21f5dae9e"
+  },
+  "PDEControl.NS.Energy.D284_D13PrimitiveControl": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D284_D13PrimitiveControl.lean",
+    "sha256": "af739466ff70167b6d75498c130c662ae405e355829b0290ade55d18b70be5a7",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "weak continuity",
+      "strong continuity"
+    ],
+    "summaries": {
+      "d14_hilbert_primitive_control": "The symmetric modulus is obtained by invoking the actual D13 theorem with its original hypotheses, including at either endpoint."
+    },
+    "adapted_sha256": "c1198a2e081d5caef484c39a10559f34fc4a9abb9ea132c762c0568e1445942c"
+  },
+  "PDEControl.NS.Energy.D285_StrongContinuity": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D285_StrongContinuity.lean",
+    "sha256": "b44c0e87c11c119af71ae7440225604a14c71ffad155d2fa9815455495046bb4",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "weak continuity",
+      "strong continuity"
+    ],
+    "summaries": {
+      "d14_hilbert_strong_continuousOn": "Main D14 result: strong continuity on the entire closed interval. The assumptions are exactly those of D13. In particular no strong measurability, continuity, or norm continuity of u is assumed.",
+      "d14_strong_continuousOn": "Interface with the original weak-test hypotheses written explicitly."
+    },
+    "adapted_sha256": "cd7a32cfbd7c782735bfc2b715f4124257e38452a9c6bb4b339e8371942a241b"
+  },
+  "PDEControl.NS.Energy.D450_EnergyAlgebra": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D450_EnergyAlgebra.lean",
+    "sha256": "0e00f254b8e1e0b395e056300fceda792bd7f30a4497f96df310015fe3368353",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "absolute continuity",
+      "energy increment"
+    ],
+    "summaries": {
+      "d19_sq_norm_increment": "Expand the increment of the square of the norm about a single arbitrary anchor. In the application the anchor is an actual u(r).",
+      "d19_sq_norm_increment_bound": "Absolute increment controlled by one pairing and two squared distances. No continuity or measurability is needed here."
+    },
+    "adapted_sha256": "c7ef2f86e868944b4e08550e81d004df25be0316ef4c8b397a7b42a869349350"
+  },
+  "PDEControl.NS.Energy.D451_IntegralYoung": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D451_IntegralYoung.lean",
+    "sha256": "f7885f47db5d9985d5023540fa19e620acabc374c9703c0f998b5bc756cf22be",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "absolute continuity",
+      "energy increment"
+    ],
+    "summaries": {
+      "d19_twice_mul_integral_le": "Integrated scalar Young inequality. Neither the constant c nor G needs to be nonnegative for this lemma."
+    },
+    "adapted_sha256": "647174677cc2710c030a4cf40fc1d6a25adf3ffdcdc60580d69aafbae93e2019"
+  },
+  "PDEControl.NS.Energy.D452_Average": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D452_Average.lean",
+    "sha256": "3ec17df1074bd7556788eed3ca564ec60eafccadd6e90b62444b4e9d63dc6d72",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "absolute continuity",
+      "energy increment"
+    ],
+    "summaries": {
+      "d19_average_constant_le": "Average a constant upper bound valid almost everywhere on a nondegenerate interval. Only the right-hand scalar function is required to be integrable; no measurable choice of test vector."
+    },
+    "adapted_sha256": "480653a092d4d5ae7e6661a9d266eeb2526cd44503f6ce5eaf28ca964c15c169"
+  },
+  "PDEControl.NS.Energy.D453_ACDomination": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D453_ACDomination.lean",
+    "sha256": "399d8572313f198ea3d2cfb92f3977101e77264892a84be6d9e9e530137edeff",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "absolute continuity",
+      "energy increment"
+    ],
+    "summaries": {
+      "d19_ac_of_dist_domination": "The actual mathlib absolute-continuity predicate is stable under domination of all two-point distances. The proof uses its finite, disjoint-interval epsilon-delta characterization.",
+      "d19_ac_of_monotone_control": "An ordered increment bound by a monotone absolutely continuous real primitive implies absolute continuity. Covers K=0 as well."
+    },
+    "adapted_sha256": "2915d35254e43b52f49b448e699001ad1446c867d9335126020083da5a68f159"
+  },
+  "PDEControl.NS.Energy.D454_PrimitiveAC": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D454_PrimitiveAC.lean",
+    "sha256": "b0313d688be84727f6c551d403c14a0ea39bb8b85458824212bb43ce216e488a",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "absolute continuity",
+      "energy increment"
+    ],
+    "summaries": {
+      "d19_primitive_absolutelyContinuous": "The oriented primitive is absolutely continuous on the entire closed interval.",
+      "d19_primitive_monotoneOn": "Nonnegative integrands give a monotone primitive.",
+      "d19_ac_of_integral_increments": "Direct interface for an ordered integral increment bound. The function f itself need not be assumed continuous or measurable."
+    },
+    "adapted_sha256": "64fa5cd6a8950a398405a23f48a84e09c53923950fec4b7c44c3bcd0fe6ff2d8"
+  },
+  "PDEControl.NS.Energy.D455_AnchorBudget": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D455_AnchorBudget.lean",
+    "sha256": "02a0d64d8668d6bbfdf451d6fc6e377bb8f74ca84a1009f6077ef3cbc183f560",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "absolute continuity",
+      "energy increment"
+    ],
+    "summaries": {
+      "d19_two_anchor_distances": "An intermediate anchor splits the primitive budget exactly into two pieces. The estimate does not spend the full budget twice."
+    },
+    "adapted_sha256": "b17d4eb8e9d4603b49aba0d422db7983df3a02e7c1aeee01b2f546937dae0e2a"
+  },
+  "PDEControl.NS.Energy.D456_EnergyIncrement": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D456_EnergyIncrement.lean",
+    "sha256": "9e4302d0f269df3acab6ddfc2b5c0d078fe8f1a07d72239a232021c8cc81c024",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "absolute continuity",
+      "energy increment"
+    ],
+    "summaries": {
+      "d19_hilbert_energy_increment_65": "The D284 assumptions yield a scalar norm-square increment estimate, stronger than the requested constant 130. For almost every r in Ioc s t, use u(r) as the test vector. Integrated Young bounds the pairing, while the two distances use disjoint pieces of the D14 primitive budget. Average over r."
+    },
+    "adapted_sha256": "81a624f4d9a3faff79b8b04fb7405ff4cd0a5257c382614ccdb29fa2289e5bd0"
+  },
+  "PDEControl.NS.Energy.D458_EnergyAC": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/Leray/D/D458_EnergyAC.lean",
+    "sha256": "d6928b1fcabba77c8683a0ec3f97faf56b84c14f1f8cb6d6e179debc472d894c",
+    "namespace": "PDEControl.NS.Energy",
+    "original_namespace": "NoSlip.D",
+    "keywords": [
+      "energy space",
+      "weak solution",
+      "absolute continuity",
+      "energy increment"
+    ],
+    "summaries": {
+      "d19_hilbert_energy_absolutelyContinuousOnInterval": "Main result for the scalar energy of a weakly continuous Hilbert trajectory. The hypotheses are exactly those of d14_hilbert_primitive_control; no additional regularity of u."
+    },
+    "adapted_sha256": "ee8653187245d1ee6965d06f6a5be2887ab46863a5083c002e055a4887327e88"
+  },
+  "PDEControl.NS.WeightedSeries": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/C/WeightedSeries.lean",
+    "sha256": "a6d69c002dd3587d5807a1cafbe0c49b6d934577edb3389704908dc3700aa50b",
+    "namespace": "PDEControl.NS.Cutoff",
+    "original_namespace": "NoSlip.Cutoff",
+    "keywords": [
+      "spectral cutoff",
+      "Hilbert basis",
+      "frequency splitting"
+    ],
+    "summaries": {
+      "highWeight": "High frequency indicator",
+      "lowWeight": "Scaled low frequency weight",
+      "highWeight_bounds": "High frequency weight lies in the unit interval",
+      "lowWeight_bounds": "Bounds for the low frequency weight",
+      "highWeight_tendsto_zero": "High frequency cutoff vanishes pointwise",
+      "lowWeight_tendsto_zero": "Low frequency weight vanishes pointwise",
+      "weighted_energy_summable": "Summability with bounded weights",
+      "weighted_energy_tsum_le": "Weighted series comparison",
+      "weighted_energy_tsum_zero": "Dominated convergence of weighted series",
+      "infinite_high_energy_zero": "High frequency energy vanishes",
+      "infinite_low_energy_zero": "Weighted low frequency energy vanishes",
+      "real_le_of_sq_le": "Compare nonnegative quantities through squares",
+      "tendsto_zero_of_norm_sq_zero": "Norm convergence from squared norms"
+    },
+    "adapted_sha256": "82ae98db500b92e692306ed8464bb5114be4cd1bd7c0edc960708b4cf04d03ae"
+  },
+  "PDEControl.NS.HilbertCut": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/C/HilbertCut.lean",
+    "sha256": "b31694b6902e0584f230e236d3e963969068a8ab74a3c02688b1c18b189879ea",
+    "namespace": "PDEControl.NS.Cutoff",
+    "original_namespace": "NoSlip.Cutoff",
+    "keywords": [
+      "spectral cutoff",
+      "Hilbert basis",
+      "frequency splitting"
+    ],
+    "summaries": {
+      "spectralEnergy": "Squared basis coefficient",
+      "spectralEnergy_hasSum": "Parseval identity as a series",
+      "spectralEnergy_summable": "Summability of spectral energy",
+      "spectralEnergy_tsum": "Total spectral energy",
+      "finiteCut": "Finite spectral projection",
+      "finiteCut_apply": "Evaluate the finite projection",
+      "finiteCut_coeff": "Basis coefficient of a cutoff",
+      "finiteCut_high_norm_sq": "Squared norm of the complementary projection",
+      "weighted_orthogonal_sum_norm_sq": "Pythagoras for a weighted orthogonal sum",
+      "finiteCut_high_weight_formula": "High frequency energy formula",
+      "finiteCut_low_weight_formula": "Weighted low frequency energy formula"
+    },
+    "adapted_sha256": "9360b000bfe3b8f5d9969af90c9a4a1bafcbc3e4e7fb21d9273531c767400317"
+  },
+  "PDEControl.NS.SpectralOperators": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/C/SpectralOperators.lean",
+    "sha256": "53c8e64bba3a1667ea6c716ee2edcf785a96a88af0b0c87c4a510602d2ab04ca",
+    "namespace": "PDEControl.NS.Cutoff",
+    "original_namespace": "NoSlip.Cutoff",
+    "keywords": [
+      "spectral cutoff",
+      "Hilbert basis",
+      "frequency splitting"
+    ],
+    "summaries": {
+      "highCut": "Complementary projection",
+      "weightedLowCut": "Weighted low frequency operator",
+      "highCut_norm_sq": "Squared norm of the high frequency part",
+      "weightedLowCut_norm_sq": "Weighted low frequency energy identity",
+      "highCut_contraction": "High frequency contraction",
+      "weightedLowCut_contraction": "Weighted low frequency contraction",
+      "lowCut_unweighted_bound": "Unscaled low frequency estimate",
+      "highCut_strong_zero": "Strong convergence of the high frequency tail",
+      "weightedLowCut_strong_zero": "Strong convergence of the weighted low frequency part"
+    },
+    "adapted_sha256": "51fc59dbb68c7520d71524e11d6392d9d41fa1345a76661fc03bcbcc90780778"
+  },
+  "PDEControl.NS.WeightedPoleBounds": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/A/WeightedPoleBounds.lean",
+    "sha256": "1c60fd09d8814e4e59e402057a5251ab677b027ef50a399e5f6a0b148a22adaa",
+    "namespace": "PDEControl.NS.WeightedPole",
+    "original_namespace": "NoSlip.WeightedPole",
+    "keywords": [
+      "Carleman weights",
+      "Oseen",
+      "exponential absorption"
+    ],
+    "summaries": {
+      "poleConstant": "Explicit pole constant",
+      "poleConstant_nonneg": "Nonnegative pole constant",
+      "scalar_pole_bound": "Scalar pole bound",
+      "poleWeight_abs_le": "Absolute bound on the pole weight",
+      "poleWeight_absorb": "Absorb a polynomial pole",
+      "poleWeight_eq_inv_pow": "Interior formula for the weighted inverse power",
+      "inv_pow_theta_absorb": "Absorb an inverse power with exponential slack",
+      "gap_hasDerivAt": "Differentiate the time gap",
+      "phase_hasDerivAt": "Differentiate the phase",
+      "log_theta_hasDerivAt": "Derivative of the log cutoff",
+      "log_theta_deriv": "Logarithmic derivative formula",
+      "theta_hasDerivAt_inside": "Interior derivative of the cutoff",
+      "theta_deriv_eq": "Derivative formula for the cutoff",
+      "theta_hasDerivAt": "Derivative with endpoint branches",
+      "theta_inv_hasDerivAt_inside": "Interior derivative of the reciprocal",
+      "theta_inv_pow_hasDerivAt_inside": "Interior derivative of an inverse power",
+      "theta_logSlope_eq": "Logarithmic slope identity",
+      "theta_logSlope_smooth": "Smooth weighted slope",
+      "theta_logSlope_flat": "Flatness of the weighted slope",
+      "slopeConstant": "Slope constant",
+      "slopeConstant_nonneg": "Nonnegative slope constant",
+      "theta_logSlope_bound": "Weighted slope bound",
+      "theta_deriv_absorb": "Absorb the cutoff derivative",
+      "rpow_logSlope_smooth": "Smoothness of the power weighted slope",
+      "rpow_logSlope_flat": "Flatness of the power weighted slope"
+    },
+    "adapted_sha256": "31216d2c47c81afe4d203ec62d311daddfccd95afc12f836484f569f1657e84e"
+  },
+  "PDEControl.NS.OseenParameters": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/A/OseenParameters.lean",
+    "sha256": "38ec76bb72fc263ee3988e600f4b99c11421b4832cb6a5001222b58bc8563ebb",
+    "namespace": "PDEControl.NS.Oseen",
+    "original_namespace": "NoSlip.Oseen",
+    "keywords": [
+      "Carleman weights",
+      "Oseen",
+      "exponential absorption"
+    ],
+    "summaries": {
+      "alphaMax": "Upper phase coefficient",
+      "alphaMin": "Lower phase coefficient",
+      "choose_frequency": "Choose the spatial frequency",
+      "choose_parameters": "Choose admissible weight parameters",
+      "margins": "Strict margins between phase coefficients",
+      "viscosity_scale": "Viscosity scaling"
+    },
+    "adapted_sha256": "11d76666c81220a265f5a6af761187c4b8b074e2ae315269ca4322d3c7106fd2"
+  },
+  "PDEControl.NS.CarlemanWeights": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/A/CarlemanWeights.lean",
+    "sha256": "25545e3876db708efd662431e6bae824153346ab61064ae4d6d4b1c7e6b34f16",
+    "namespace": "PDEControl.NS.Oseen",
+    "original_namespace": "NoSlip.Oseen",
+    "keywords": [
+      "Carleman weights",
+      "Oseen",
+      "exponential absorption"
+    ],
+    "summaries": {
+      "alpha": "Carleman phase",
+      "xi": "Carleman amplitude",
+      "cost": "Weight comparison constant",
+      "power_absorption": "Absorb a power in the exponential",
+      "lower_comparison": "Lower weight comparison",
+      "compare_weights": "Uniform comparison of the two observation weights"
+    },
+    "adapted_sha256": "38f4213483fca8b554e3bcadd3de0a15c48a6520b6e2e5d585c8d9b7f819ac7c"
+  },
+  "PDEControl.NS.HeatConjugation": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/A/HeatConjugation.lean",
+    "sha256": "8a6cb8989a47550048d429c6d36c1374f45e98d2301c79b7342f0a3b0fb54a18",
+    "namespace": "PDEControl.NS.HeatConjugation",
+    "original_namespace": "NoSlip.HeatConjugation",
+    "keywords": [
+      "spatial Carleman",
+      "heat conjugation"
+    ],
+    "summaries": {
+      "Space": "Euclidean space",
+      "axis": "Standard coordinate vector",
+      "ST": "Space-time coordinates",
+      "along": "Directional derivative",
+      "along2": "Second directional derivative",
+      "timeDirection": "Time direction",
+      "spaceDirection": "Spatial coordinate direction",
+      "timeDerivative": "Time derivative",
+      "spatialGradient": "Spatial gradient",
+      "spatialLaplacian": "Spatial Laplacian",
+      "heatOperator": "Backward heat operator",
+      "exponentialWeight": "Exponential weight",
+      "weightedUnknown": "Weighted unknown",
+      "along_contDiff": "Smoothness of the directional derivative",
+      "along_add": "Derivative of a sum",
+      "along_mul": "Product rule",
+      "along_const_mul": "Constant factors",
+      "along2_mul": "Second product rule",
+      "exponentialWeight_contDiff": "Smooth exponential weight",
+      "along_exponentialWeight": "Derivative of the weight",
+      "along2_exponentialWeight": "Second derivative of the weight",
+      "along_weightedUnknown": "First derivative of the weighted unknown",
+      "along2_weightedUnknown": "Second derivative of the weighted unknown",
+      "spatialGradient_inner": "Gradient pairing",
+      "spatialGradient_norm_sq": "Squared gradient norm",
+      "spatialLaplacian_weightedUnknown": "Laplacian of the weighted unknown",
+      "inverseWeight_mul_weight": "Inverse weight cancellation",
+      "heat_conjugation_identity": "Exact heat operator conjugation"
+    },
+    "adapted_sha256": "c6993ec21ed301285132bc96d83c8615e630eaf9fbb97148764efb3f7630977b"
+  },
+  "PDEControl.NS.HeatModes": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/B/HeatModes.lean",
+    "sha256": "ff1ebae98f1c5b80e27a5a577ade5e66254a893f95d5e2766bf82262038b1987",
+    "namespace": "PDEControl.NS.WindowB",
+    "original_namespace": "NoSlip.WindowB",
+    "keywords": [
+      "half-line heat equation",
+      "boundary modes"
+    ],
+    "summaries": {
+      "modeC": "Cosine heat profile",
+      "modeS": "Sine heat profile",
+      "positive_heat_rate": "Positive decay rate",
+      "expNeg_dx": "Exponential decay derivative",
+      "phase_dx": "Spatial phase derivative",
+      "phase_ds": "Temporal phase derivative",
+      "modeC_dx": "Cosine spatial derivative",
+      "modeS_dx": "Sine spatial derivative",
+      "modeC_ds": "Cosine time derivative",
+      "modeS_ds": "Sine time derivative",
+      "modeC_dxx": "Cosine second spatial derivative",
+      "modeS_dxx": "Sine second spatial derivative",
+      "modeC_heat": "Cosine heat equation",
+      "modeS_heat": "Sine heat equation",
+      "mode_boundary": "Boundary values of both heat modes"
+    },
+    "adapted_sha256": "12830bb3a0151dbbf8e77ba1ca040f46aa6c7941f5d70c06b890258c12fe7a6f"
+  },
+  "PDEControl.NS.UniformCompact": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/C/UniformCompact.lean",
+    "sha256": "f462b590fa61e12fa99625393692928bd1010e7316fad2df3cb2bad2068da86e",
+    "namespace": "PDEControl.NS.Cutoff",
+    "original_namespace": "NoSlip.Cutoff",
+    "keywords": [
+      "uniform convergence",
+      "compact sets",
+      "dense subspace"
+    ],
+    "adapted_sha256": "1448eb2a62db409753cabadbd4e6e75294b8f7dd69fcd2664a01c19164d6361a",
+    "summaries": {
+      "uniform_zero_on_compact_of_dense": "Uniform convergence on a compact set from dense convergence and a common pointwise bound.",
+      "uniform_zero_on_compact_of_opNorm": "Uniform convergence on compact sets under a uniform operator norm bound.",
+      "strong_zero_of_dense": "Strong convergence on the entire space from a dense subset."
+    }
+  },
+  "PDEControl.NS.CompactEmbedding": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+    "source": "noslip-ns-lean/NoSlip/C/CompactEmbedding.lean",
+    "sha256": "abd54e47198b1091b3f5f9cb4a5a3f998fb1bace54083a8fe7a509872928a7bf",
+    "namespace": "PDEControl.NS.Cutoff",
+    "original_namespace": "NoSlip.Cutoff",
+    "keywords": [
+      "compact embedding",
+      "operator norm"
+    ],
+    "adapted_sha256": "b4b82d5e28c4e657ef5f4cbefaabeb0f24f1d51fefd170b2d0d86d43f40d0133",
+    "summaries": {
+      "compact_embedding_two_maps": "Uniform decay of two families after composition with a compact embedding.",
+      "compact_embedding_opNorm_zero": "Operator norm convergence after a compact embedding.",
+      "compactcut_explicit_modulus": "Explicit two-operator error modulus after an embedding."
+    }
+  },
+  "PDEControl.KdV.Spaces": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Control/Spaces.lean",
+    "sha256": "ece8c526e5f6ac82c7316abc6a0f5f5e1575476fa6fd560362793f3347625288",
+    "namespace": "PDEControl.KdV",
+    "original_namespace": "KdV",
+    "keywords": [
+      "Sobolev",
+      "test functions"
+    ],
+    "adapted_sha256": "7cb3ad0d98308d682355f0be600656c1af901594f880639826b916f8544d10ac",
+    "summaries": {
+      "intervalOpen": "Open spatial interval.",
+      "intervalMeasure": "Lebesgue measure restricted to the interval.",
+      "IntervalL2": "Real square integrable states.",
+      "SmoothInput": "Smooth compactly supported tests.",
+      "smooth_memLp": "Smooth tests are square integrable.",
+      "smoothSubspace": "Smooth test classes in the state space."
+    }
+  },
+  "PDEControl.KdV.TestOperator": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Control/TestOperator.lean",
+    "sha256": "74af4a19ff5edf477eb492ca8a11d0f1288daaff4a9cd33315c036ae7d0eca93",
+    "namespace": "PDEControl.KdV",
+    "original_namespace": "KdV",
+    "keywords": [
+      "test functions",
+      "boundary traces"
+    ],
+    "adapted_sha256": "ddc743ccaab1bcfb86478ef66d214fdc9a8fa2a5667d8a72b445a597babcc4e2",
+    "summaries": {
+      "testDerivative": "Derivative of a test function.",
+      "testKdV": "Third order dispersive test operator.",
+      "testKdV_apply": "Pointwise expression of the test operator.",
+      "test_iterate_boundary": "Vanishing boundary data for every test iterate."
+    }
+  },
+  "PDEControl.KdV.Direction": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Spectrum/Direction.lean",
+    "sha256": "a8a94af71e8c5034810fd32a9b6b9c07f5bb99170d34cdd0963a8b70d63f2b2f",
+    "namespace": "PDEControl.KdV.Spectrum",
+    "original_namespace": "KdV.Spectrum",
+    "keywords": [
+      "compact support",
+      "normalization"
+    ],
+    "adapted_sha256": "345635044541b1b74c6a56f83206f2e97906cfa5b7dd677c19d887efb4de9c4e",
+    "summaries": {
+      "normalized_direction": "A smooth interior test with prescribed unit pairing."
+    }
+  },
+  "PDEControl.KdV.WeakDerivative": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Operator/WeakDerivative.lean",
+    "sha256": "461e212edea70bf13eb303512762b99cb3116bb43b2a25e7908a58fa4bac16fe",
+    "namespace": "PDEControl.KdV",
+    "original_namespace": "KdV",
+    "keywords": [
+      "Sobolev",
+      "weak derivative",
+      "absolute continuity"
+    ],
+    "adapted_sha256": "111439285a9d15b0abd029f26eae7735f7604d287a8e790986f9e9f39643c99e",
+    "summaries": {
+      "HasIntervalWeakDeriv": "Distributional derivative on an interval.",
+      "continuousOn_interval_memLp": "Continuous representatives are square integrable.",
+      "weak_zero_is_constant": "Functions with zero weak derivative are almost everywhere constant.",
+      "weakDeriv_congr_ae": "Weak differentiation respects almost everywhere equality.",
+      "weakPrimitive": "Primitive with specified left trace.",
+      "weakPrimitive_ac": "Absolute continuity of the primitive.",
+      "weakPrimitive_hasWeakDeriv": "The primitive has the prescribed weak derivative.",
+      "weakDeriv_iff_primitive": "Characterization of interval weak derivatives by primitives."
+    }
+  },
+  "PDEControl.KdV.SobolevDomain": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027",
+    "source": "kdv-all-critical-lean/deps/kdv_base/KdV/Operator/SobolevDomain.lean",
+    "sha256": "bfee7f5ab2b271751a891206a17d8c5c5eb71cb7c2d075d7ec7ca58b202bf3d8",
+    "namespace": "PDEControl.KdV",
+    "original_namespace": "KdV",
+    "keywords": [
+      "H3",
+      "Sobolev",
+      "boundary traces",
+      "weak derivatives"
+    ],
+    "adapted_sha256": "921299842bef2813a6492d2a5601b697f02022dd8e4ff06e6abdb07a42626d82",
+    "summaries": {
+      "HasH3WeakJet": "Three distributional derivatives in L\u00b2.",
+      "weakDeriv_unique": "Almost everywhere uniqueness of square integrable distributional derivatives.",
+      "h3_representatives": "Absolutely continuous representatives through order two with simultaneous integral identities."
+    },
+    "source_lines": [
+      [
+        1,
+        16
+      ],
+      [
+        25,
+        40
+      ],
+      [
+        68,
+        90
+      ]
+    ]
+  }
+}

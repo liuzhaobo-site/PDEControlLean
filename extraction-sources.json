@@ -1,0 +1,482 @@
+{
+  "PDEControl.Duality.CompactRows": {
+    "archive": "noslip-ns-lean-v1.0.0.zip",
+    "source_files": {
+      "noslip-ns-lean/NoSlip/Final/Energy/AdjointCompact.lean": "c074ebd0a6c004061f9f64f50148215c0a30603a828b4e1d0187b2e88c12d254",
+      "noslip-ns-lean/NoSlip/Final/Energy/MetricRanges.lean": "cfbac2d9e8f559cbdb79fc2e2716fb513a589b3d75cdee09aa22ab1a601b3826",
+      "noslip-ns-lean/NoSlip/Final/Energy/MetricSmall.lean": "90b439eaded292beb78223899e88475e49547ed0135d2ba8df9db5870c55fc3c"
+    },
+    "adapted_sha256": "13f64dffa377756595305b0989df000d7002beb450566030b4a6c716a5e59295",
+    "keywords": [
+      "compact adjoint",
+      "Hilbert space",
+      "operator families"
+    ],
+    "summaries": {
+      "compact_ball": "The image of a closed ball under a compact operator has compact closure.",
+      "adjoint_distance": "Compare squared distances in the adjoint image of the unit ball with distances after applying the operator.",
+      "compact_adjoint": "The Hilbert adjoint of a compact real linear operator is compact.",
+      "dualCoeff": "The symmetric sum of the two compositions with adjoints.",
+      "dualCoeff_pair": "Express the pairing of the symmetric coefficient by two cross terms.",
+      "compact_rows": "Find common compact sets for state and adjoint rows over compact operator families and unit inputs.",
+      "homogeneous_bound": "Extend a unit ball bound for a positively homogeneous function to every vector."
+    },
+    "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6"
+  },
+  "PDEControl.Duality.TrajectoryComparison": {
+    "archive": "PDEControlLean",
+    "source_files": {},
+    "adapted_sha256": "05ecd30d67b3113f55bfcf8c6600a5cfa704f3e8afda5afe4e2fa0d7fc80532b",
+    "keywords": [
+      "Gronwall",
+      "stability",
+      "absolutely continuous trajectories"
+    ],
+    "summaries": {
+      "spatial_gronwall": "Continuous scalar integral inequality with a nonnegative variable coefficient.",
+      "trial_increment": "Bound the endpoint norm of an absolutely continuous curve using an integrable majorant of its derivative norm.",
+      "trial_gronwall": "Compare absolutely continuous trajectories with an integrable mismatch along the second curve and a uniform Lipschitz bound on the first vector field."
+    }
+  },
+  "PDEControl.Duality.StokesEhrling": {
+    "archive": "PDEControlLean",
+    "source_files": {},
+    "adapted_sha256": "5da820e7f1ee06939696bd76770fa7ebf9cf26a6bcad6120edfec11a23304f9e",
+    "keywords": [
+      "Stokes",
+      "Ehrling",
+      "finite spectral observations"
+    ],
+    "summaries": {
+      "stokes_ehrling": "Bound the squared state norm by a small energy term and finitely many weighted Stokes coefficients.",
+      "stokes_ehrling_L2": "Lift the finite Stokes observation bound to Bochner L² over an arbitrary measure."
+    }
+  },
+  "PDEControl.Duality.IntervalProfiles": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "source_files": {
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Control/ZeroExtension.lean": "44445dcc77eb31e6201fa5ff34ff67be45e7c79b4513e43fc1a280ebd1fecc87",
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Control/WeakEquation.lean": "e46fdc3c551700642555aa1c82d0ad9130dc59bd33ab75cf18ee25e8850ccda4",
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Control/WeakProduct.lean": "d75605789780436994387c0be57fe3e32bcc3222f56d83a16f080c435adc13d6",
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Control/Primitive.lean": "469c438e84be3713031ae6c6e0023f3c36e39e5c37b5adaa1b25018057cbb49b",
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Control/SobolevRepresentative.lean": "868288cbb8a8b4930269f9c18eac621271c810254c1bb147419e0053a00694e5",
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Control/WeakDerivativeGraph.lean": "ba9f79a441c1a874b63a8df4883f8fa25eb446cbb1627e6194fea605305a7b0a"
+    },
+    "adapted_sha256": "f401ccb9b936062d2433145c7ac6a82c6fc745574cef83d32d0536119c41bb79",
+    "keywords": [
+      "interval Sobolev",
+      "zero extension",
+      "primitive",
+      "weak derivative"
+    ],
+    "summaries": {
+      "nested_interval_measure": "Restrict the larger interval measure to the smaller open interval.",
+      "zeroExtend_mem": "The indicator extension is square integrable on the longer interval.",
+      "zeroExtend": "Extend real L² data by zero to a larger interval.",
+      "norm_zeroExtend": "Zero extension is isometric in L².",
+      "zeroExtend_agrees": "Recover the input almost everywhere on the shorter interval.",
+      "DirichletSlice": "A value is the primitive of its gradient with zero right endpoint.",
+      "primitive_l2_bound": "Bound a primitive by the square root of the interval length times the L² norm.",
+      "dirichlet_linf_bound": "Bound a Dirichlet slice almost everywhere by its gradient norm times the square root of the length.",
+      "OnSegment": "Continuous profiles on a closed segment.",
+      "flattenProfile": "Extend a continuous profile by clamping its argument to the segment.",
+      "segmentProfile_memLp": "A continuous segment profile defines square integrable data.",
+      "profileToLp": "Bounded linear map from continuous profiles to L².",
+      "integralAt": "Linear functional integrating from zero to a segment point.",
+      "integralAt_eq": "Evaluate the integral functional on L² data.",
+      "primitiveProfileCLM": "Bounded linear primitive with continuous values.",
+      "primitiveCLM": "Primitive as a bounded linear operator on L².",
+      "rightTraceCLM": "Evaluate the primitive at the right endpoint.",
+      "profileToLp_ae": "The L² image agrees almost everywhere with the clamped profile.",
+      "primitiveCLM_ae": "Represent the L² primitive almost everywhere by interval integration.",
+      "dirichletSlice_iff": "Characterize the Dirichlet constraint by a primitive equality and vanishing right trace.",
+      "sobolevProfile": "Reconstruct a continuous profile from a value and derivative using a mean correction.",
+      "sobolevProfile_ae": "On the weak derivative graph the reconstructed profile agrees with the value almost everywhere.",
+      "sobolevProfile_joint": "Continuous parameter curves for the value and gradient yield a jointly continuous reconstruction.",
+      "sobolevProfile_time": "Differentiate the reconstructed profile at a fixed spatial point along differentiable data.",
+      "sobolevResidual": "Bounded linear residual measuring agreement with Sobolev reconstruction.",
+      "weakDeriv_iff_residual": "Identify the weak derivative graph with the kernel of the residual on a positive length interval.",
+      "weakDeriv_curve_derivative": "Differentiate a curve in the weak derivative graph within a closed time interval.",
+      "bounded_weakDerivative": "Recover a bounded linear gradient from a bounded map of a Banach space into L² whose values all admit L² weak derivatives."
+    },
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027"
+  },
+  "PDEControl.Duality.EnergySlices": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "source_files": {
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Control/EnergySpace.lean": "3b7b4d3d5228af68e4404165b2522a7143626f137a0b91b847f5ab2510a31f8d",
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Control/EnergyTimeRegularity.lean": "0a4f5b84d9a3e8cf2e5dbe15b87239493e534bf25c7a7c2e334e6a3b9b5a60c9"
+    },
+    "adapted_sha256": "e20be7e705c114f32e73f942fd84064c9651afd52beeb668347993dcf2947826",
+    "keywords": [
+      "Dirichlet",
+      "energy space",
+      "Bochner L2",
+      "time regularity"
+    ],
+    "summaries": {
+      "MixedL2": "Bochner L² in time with spatial L² values.",
+      "EnergyPair": "Continuous state trajectory paired with a square integrable gradient.",
+      "energyConstraints": "Linear residual for spatial reconstruction and the right boundary condition.",
+      "EnergyBanach": "Closed subspace of energy pairs satisfying the Dirichlet constraints.",
+      "energyPair_iff": "Characterize the energy kernel by Dirichlet slices at almost every time.",
+      "evalEnergy": "Bounded evaluation of the state at a given time.",
+      "energyPaperNorm": "Sum of the continuous state norm and the combined space-time norm.",
+      "energy_norm_compare": "Compare the product norm with the energy sum norm.",
+      "dirichletSlice_weak": "A Dirichlet slice on a positive length interval has the prescribed weak gradient.",
+      "interval_integral_congr_from_ae": "Almost everywhere equality on the time interval implies equality of integrals up to any intermediate time.",
+      "energyCurve": "Extend the continuous state component by constant endpoint values.",
+      "timeIntegratedGradient": "Add the time integral of the derivative gradient to an initial gradient.",
+      "timeIntegratedGradient_cont": "The integrated gradient is continuous on the time interval.",
+      "energyCurve_continuous": "The extended state trajectory is continuous.",
+      "energy_time_slice": "Given an energy class time derivative and compatible initial data, reconstruct every Dirichlet slice and identify the gradient almost everywhere.",
+      "integratedGradient_derivative": "A continuous representative of the gradient integrand differentiates the time primitive within the interval.",
+      "energy_slice_h1": "Every energy pair satisfies the library interval H¹ condition almost everywhere in time on a positive length spatial interval."
+    },
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027"
+  },
+  "PDEControl.Duality.ComplexJets": {
+    "archive": "kdv-all-critical-lean-v1.0.1.zip",
+    "source_files": {
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Operator/ComplexGraph.lean": "5101b73820e0f854b1f47e2054fd9a41409830db9cd93e995e8ebd9340b58505",
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Operator/ComplexSobolev.lean": "6004b7913663db8f5d2c7cb494f8f642711056f1195a14b136d80028e91604b8",
+      "kdv-all-critical-lean/deps/kdv_base/KdV/Operator/SobolevDomain.lean": "bfee7f5ab2b271751a891206a17d8c5c5eb71cb7c2d075d7ec7ca58b202bf3d8"
+    },
+    "adapted_sha256": "44d71575e8ac3e172109c0f0cd947dbfd032bdb839920e8a898baba5e8110eee",
+    "keywords": [
+      "complex Sobolev",
+      "H3",
+      "weak derivative",
+      "KdV boundary"
+    ],
+    "summaries": {
+      "complexPair": "Pair a complex function with a real smooth test.",
+      "HasIntervalComplexWeakDeriv": "Distributional derivative tested against real smooth compactly supported functions.",
+      "complexWeakDeriv_iff_components": "Characterize the complex L² weak derivative by real and imaginary weak derivatives.",
+      "HasComplexH3WeakJet": "Square integrability and three successive complex weak derivatives.",
+      "complexH3_iff_components": "Characterize a complex H³ jet by two real H³ jets.",
+      "IntervalCL2": "Complex L² on the open interval.",
+      "rePart": "Real part as a bounded real linear operator.",
+      "imPart": "Imaginary part as a bounded real linear operator.",
+      "SobolevKdVGraph": "Real H³ graph of the sum of first and third derivatives with both values and the right first derivative zero.",
+      "ComplexSobolevKdVGraph": "Complex H³ differential graph with both endpoint values and the right derivative zero.",
+      "complexSobolevGraph_iff_components": "Equivalence of the real and imaginary Sobolev graph conditions with the complex graph including all three traces."
+    },
+    "archive_sha256": "15d8e09904d642feb60447cc3144f97e1be2d1d7f5587b7fd90b445774b17027"
+  },
+  "PDEControl.Duality.RankOpen": {
+    "archive": "NoSlip, 14 December 2026",
+    "adapted_sha256": "9a3f493f6a85bdff4585460fd49ebab82f8b378f7eae765216cf5c1649df8768",
+    "keywords": [
+      "matrix surjectivity",
+      "full row rank",
+      "open set",
+      "right inverse"
+    ],
+    "summaries": {
+      "matrix_surjective_iff_right_minor": "Surjectivity is equivalent to an invertible square product with a right factor.",
+      "isOpen_surjective_mulVec": "Surjectivity of a continuous finite matrix family is open. A right inverse at a full-rank parameter gives a square determinant that stays nonzero nearby."
+    },
+    "source_files": {
+      "Feedback/RankOpen.lean": "9d8f4a024831a650125bc7994c5387e6b2cf28aee4803354c0a05d18f4f5f78a"
+    }
+  },
+  "PDEControl.Duality.TimeCutoff": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "f595c2c7c97bc1efa0f871fabe20f67a05ec56c8448a17a67ce8d317f3c61e22",
+    "keywords": [
+      "smooth time cutoff",
+      "switching cost",
+      "transition window",
+      "derivative mass"
+    ],
+    "summaries": {
+      "timeCutoff": "A smooth switch from one to zero on an arbitrary time window with a < b.",
+      "timeCutoff_smooth": "Smoothness of the time cutoff.",
+      "timeCutoff_range": "The cutoff is a convex weight.",
+      "timeCutoff_antitone": "Later times have smaller cutoff weight.",
+      "timeCutoff_left": "The input is unchanged before the switch.",
+      "timeCutoff_right": "The input vanishes after the switch.",
+      "switch_mass": "Exact L1 derivative mass for any decreasing C1 switch on a covering interval.",
+      "switch_cost": "Switching a bounded forcing costs at most its uniform bound in L1.",
+      "timeCutoff_cost": "The cost estimate is independent of the position and width of the transition."
+    },
+    "source": "NOTICE.md#time-cutoffs-weighted-traces-and-bv-sampling"
+  },
+  "PDEControl.Duality.WeightedEndpoint": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "9ced200698f96ecb5e59ca1b0493b6818dceabd4c3c08b4088d330c130d967d3",
+    "keywords": [
+      "weighted terminal trace",
+      "zero endpoint",
+      "diverging weight",
+      "terminal vanishing"
+    ],
+    "summaries": {
+      "weighted_norm_diverges": "A nonzero left trace forces the weighted norm to diverge. The weight may change sign.",
+      "weighted_trace_zero": "An essential bound on the open time window forces a zero terminal trace.",
+      "terminal_zero_of_weighted_memLp": "A diverging positive weight and weighted L-infinity control imply a zero endpoint."
+    },
+    "source": "NOTICE.md#time-cutoffs-weighted-traces-and-bv-sampling"
+  },
+  "PDEControl.Duality.BVSampling": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "58aa8569076a11a9bfa3e17c07fdefffe5161f8c43e0f2053b999159da6c1e44",
+    "keywords": [
+      "bounded variation",
+      "BV",
+      "sampling",
+      "L1 convergence"
+    ],
+    "summaries": {
+      "bv_samples_ae": "Consistent sampling inside an open interval recovers BV data almost everywhere.",
+      "bv_samples_L1": "L1 convergence for arbitrary consistent samplers with measurable sampled values.",
+      "bv_cell_approximation": "Countably indexed measurable cells suffice even without a global measurability hypothesis on f."
+    },
+    "source": "NOTICE.md#time-cutoffs-weighted-traces-and-bv-sampling"
+  },
+  "PDEControl.Duality.MidpointSampling": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "c9caf5c05d0d3c44efac348b50b3c677f2785b9b2d4e8e214d77bf038fa24b59",
+    "keywords": [
+      "bounded variation",
+      "BV",
+      "midpoint reconstruction",
+      "uniform mesh"
+    ],
+    "summaries": {
+      "cellMidpoint": "Midpoint of cell k in a uniform partition of the unit interval into n+1 cells.",
+      "midpoint_mesh": "A sample lies strictly inside the unit interval and has error at most half a cell.",
+      "bv_midpoint_L1": "Uniform midpoint reconstructions of finite-dimensional BV data converge in L1."
+    },
+    "source": "NOTICE.md#time-cutoffs-weighted-traces-and-bv-sampling"
+  },
+  "PDEControl.Duality.ConditionalTests": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "3150067bd6421752ca79dc17dad3c28211e41476410fa9ac5d60b8a81324e1bb",
+    "source": "NOTICE.md#conditional-moments",
+    "keywords": [
+      "conditional expectation",
+      "conditional mean",
+      "past events",
+      "information"
+    ],
+    "summaries": {
+      "conditional_mean_iff_events": "A past-measurable candidate is the conditional mean exactly when it passes all finite past event tests.",
+      "conditional_equal_iff_events": "Two integrable signals have the same conditional mean iff their past event integrals agree.",
+      "conditional_restrict": "Conditional equality descends to a smaller information set.",
+      "conditional_observation": "A bounded linear observation preserves conditional equality.",
+      "conditional_superposition": "Finite superpositions preserve the conditional equality of integrable signals."
+    }
+  },
+  "PDEControl.Duality.IndependentMoments": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "11041b38ad41466bb4c6e59afbe7482924477f96c278368cb64ac3b30ca15b44",
+    "source": "NOTICE.md#conditional-moments",
+    "keywords": [
+      "independent noise",
+      "conditional moments",
+      "past gain",
+      "random input"
+    ],
+    "summaries": {
+      "independent_gain_mean": "A past scalar gain acting on independent Banach-valued noise factors out of the conditional mean.",
+      "independent_gain_centered": "Centered independent noise has zero conditional mean after multiplication by a past gain.",
+      "independent_update_mean": "A centered innovation leaves the conditional mean of an adapted state unchanged.",
+      "independent_gain_cross": "Scalar mixed second moments with two past gains. The two future variables may be correlated.",
+      "independent_gain_second": "The conditional second moment of a scaled scalar innovation uses its raw second moment.",
+      "independent_gain_orthogonal": "Orthogonality of future scalar inputs persists after predictable scaling."
+    }
+  },
+  "PDEControl.Duality.ConditionalPolarization": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "58dcc71335f11637f1f1abc97e981dd6fa811de73a25b0e3fa2861905f4aeda9",
+    "source": "NOTICE.md#conditional-moments",
+    "keywords": [
+      "real Hilbert space",
+      "conditional moments",
+      "conditional energy",
+      "inner product"
+    ],
+    "summaries": {
+      "conditionalEnergy": "The conditional second moment of a real inner product space valued signal.",
+      "conditionalPairing": "Conditional cross moment for two real inner product space valued signals.",
+      "conditional_polarization": "Recover the conditional inner product from the three conditional energies.",
+      "conditional_pairing_from_moments": "A prescribed triple of conditional square moments determines the conditional cross moment.",
+      "conditional_energy_add": "The energy of a sum splits into two diagonal terms and the conditional interaction.",
+      "conditional_pythagoras_iff": "Conditional Pythagoras is equivalent to vanishing of the conditional inner product.",
+      "conditional_energy_iff_events": "Conditional energy can be tested by integration over finite past events.",
+      "conditional_cross_transfer": "Matching three conditional energies in two spaces transfers their cross moment.",
+      "conditional_adjoint": "A deterministic control map moves across the conditional pairing by its Hilbert adjoint.",
+      "conditional_orthogonal_restrict": "Conditional orthogonality is preserved when the available information is reduced."
+    }
+  },
+  "PDEControl.Duality.Innovation": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "8345ceac0a2183130bd2263ad4aac0d3d74aad0ed4b2a13744a4a026fd51f41e",
+    "source": "NOTICE.md#conditional-moments",
+    "keywords": [
+      "conditional energy",
+      "Hilbert space",
+      "innovation",
+      "random update"
+    ],
+    "summaries": {
+      "innovation_orthogonal": "Conditional centering implies orthogonality to every square-integrable past state.",
+      "innovation_energy": "The conditional energy of a state plus a centered increment splits without an independence assumption.",
+      "independent_gain_energy": "A past scalar gain scales the conditional energy of independent noise by its square.",
+      "independent_update_energy": "One-step conditional energy balance for an adapted Hilbert state driven by centered independent noise."
+    }
+  },
+  "PDEControl.Duality.SmoothControls": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "c166ce07a1de5c098057b53441fb189dc32c763734ca6808a413ed053e67d4ae",
+    "source": "NOTICE.md#weak-equations-and-smooth-controls",
+    "keywords": [
+      "smooth controls",
+      "density",
+      "compact support",
+      "time interval",
+      "L2"
+    ],
+    "summaries": {
+      "smoothControl": "The L² class of a smooth compactly supported control on the open time interval.",
+      "smooth_control_pair": "Evaluation of a smooth test against an L² signal.",
+      "smooth_control_separates": "Smooth compactly supported time tests separate real L² signals.",
+      "smooth_controls_dense": "Smooth controls supported away from both endpoints are dense in real L².",
+      "smooth_control_approx": "Every L² input can be approximated to any positive tolerance by a smooth control.",
+      "smooth_reachable_closure": "Smooth controls and L² controls give the same closed reachable set.",
+      "smooth_approximate_iff": "Approximate controllability by smooth controls is equivalent to adjoint injectivity."
+    }
+  },
+  "PDEControl.Duality.WeakLaplacian": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "e2ada6a3b4a47ec3f828a5800c417acb28cac2296cdef1b4f2aa2138abdb8d1a",
+    "source": "NOTICE.md#weak-equations-and-smooth-controls",
+    "keywords": [
+      "weak Laplacian",
+      "Dirichlet",
+      "interval",
+      "weak derivative",
+      "energy space"
+    ],
+    "summaries": {
+      "DirichletGradient": "H₀¹ as the L² product closure of smooth compactly supported value and derivative pairs.",
+      "WeakDirichletLaplace": "Positive weak Dirichlet Laplacian, using every energy test and no boundary condition on g.",
+      "dirichlet_test": "Compactly supported test functions belong to the Dirichlet graph.",
+      "dirichlet_test_extension": "A continuous linear identity on test pairs extends to the energy graph.",
+      "weak_derivative_iff_pairings": "Distributional differentiation of L² classes expressed through test pairings.",
+      "smooth_control_weak_derivative": "Every smooth test pair has the indicated distributional derivative.",
+      "dirichlet_first_derivative": "The closure definition of H₀¹ gives the usual first weak derivative.",
+      "weak_laplacian_iff_second_derivative": "The positive Dirichlet operator equals minus the second weak derivative on its energy domain.",
+      "weak_laplacian_energy": "The Laplacian quadratic form is the squared derivative norm.",
+      "weak_laplacian_symmetric": "Symmetry of the positive weak Dirichlet Laplacian.",
+      "dirichlet_gradient_unique": "The gradient is uniquely determined by the Dirichlet state.",
+      "weak_laplacian_unique": "The variational Laplacian is single valued."
+    }
+  },
+  "PDEControl.Duality.RodDirichlet": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "93307579b313f218b2bf9ee1c451b3f570a159e3bde9964d95bede232c6b5f35",
+    "source": "NOTICE.md#weak-equations-and-smooth-controls",
+    "keywords": [
+      "heat rod",
+      "Dirichlet",
+      "gradient",
+      "interval"
+    ],
+    "summaries": {
+      "smooth_control_rod": "On the heat rod, compactly supported controls and continuous restrictions represent the same L² class.",
+      "dirichlet_to_rod": "The interval closure graph embeds into the heat rod graph with zero wall traces.",
+      "weak_laplacian_rod_series": "The gradient in the variational Laplacian has the cosine expansion used in the heat equation."
+    }
+  },
+  "PDEControl.Duality.WeakTransport": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "e443f3eadb3f09d3250e103851a5af1aa7ac5af0568530374bcab9fc82259777",
+    "source": "NOTICE.md#weak-equations-and-smooth-controls",
+    "keywords": [
+      "conservative transport equation",
+      "weak solution",
+      "material derivative"
+    ],
+    "summaries": {
+      "materialDerivative": "Derivative of a space-time test along the velocity field, with time in the last coordinate.",
+      "material_product": "Product rule along the space-time velocity.",
+      "material_time": "Spatial motion does not contribute to the derivative of a time weight.",
+      "WeakTransport": "Conservative transport with source relative to a space-time measure. Each tested residual must be integrable.",
+      "transport_restrict": "Weak transport is local in the test region.",
+      "transport_weight": "Multiplication by a C¹ weight adds the material derivative times the transported density.",
+      "transport_cutoff": "A time cutoff gives an explicit source term on the switching window.",
+      "transport_add": "Superposition of two weak solutions at the same velocity."
+    }
+  },
+  "PDEControl.Duality.Characteristic": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "8666486017acae9d9a0c6e70d030edf2d010f29b52157d384a652b24c9881464",
+    "source": "NOTICE.md#weak-equations-and-smooth-controls",
+    "keywords": [
+      "transport equation",
+      "characteristic",
+      "occupation measure"
+    ],
+    "summaries": {
+      "material_continuous": "Continuity of the material derivative for continuous velocity and C¹ tests.",
+      "characteristic_balance": "The material derivative integrates to the endpoint difference along a characteristic.",
+      "characteristic_transport": "The occupation measure of a characteristic solves homogeneous conservative transport away from its endpoints."
+    }
+  },
+  "PDEControl.Duality.TransportFlux": {
+    "archive": "PDEControlLean",
+    "adapted_sha256": "616f430fd8e8805f03c49aa25e0dc6f91a4f547677545f6f4fb4b3d349fff6cf",
+    "source": "NOTICE.md#weak-equations-and-smooth-controls",
+    "keywords": [
+      "transport equation",
+      "conservative",
+      "flux",
+      "Lebesgue measure",
+      "weak solution"
+    ],
+    "summaries": {
+      "flux_test_balance": "A compactly supported test absorbs both terms of the directional integration by parts identity.",
+      "transport_of_flux": "A C¹ density and C¹ flux solving the conservative balance law in a region give a Lebesgue weak solution there."
+    }
+  },
+  "PDEControl.Duality.TransportDensity": {
+    "archive": "PDEControlLean",
+    "source": "NOTICE.md#weak-equations-and-smooth-controls",
+    "keywords": [
+      "transport equation",
+      "locally integrable",
+      "weak solution",
+      "Fubini"
+    ],
+    "summaries": {
+      "TransportData": "Local L¹ assumptions for the state, its conservative flux and the source on an open region.",
+      "TransportDensity": "Function-valued conservative transport on an open region, tested by iterated Lebesgue integrals.",
+      "transport_residual_zero": "A tested residual vanishes off the test support, including the derivative term.",
+      "transport_residual_integrable": "Separate local integrability of the three coefficients implies integrability of every tested residual.",
+      "transport_density_iff": "The iterated formulation is exactly the Lebesgue weak balance together with local L¹ data.",
+      "transport_density_of_flux": "Classical flux balance gives a locally integrable weak solution for a continuous source."
+    },
+    "adapted_sha256": "9ee713173dfcb4581b4184b705a7b7fb18670694ea037f9214a5224053e4d984"
+  },
+  "PDEControl.Duality.ProbabilityMoments": {
+    "archive": "PDEControlLean",
+    "source": "NOTICE.md#conditional-moments",
+    "keywords": [
+      "probability space",
+      "conditional moment",
+      "sub-sigma-algebra"
+    ],
+    "summaries": {
+      "probability_polarization": "Conditional polarization on a probability space with a subordinate information field.",
+      "probability_pythagoras_iff": "Conditional Pythagoras for square-integrable random vectors given a sub-sigma-algebra.",
+      "probability_energy_event": "Conditional energy integrates to the unconditional second moment on each past event.",
+      "probability_pairing_event": "The conditional pairing represents the inner product on every past event.",
+      "probability_orthogonal_iff_events": "Conditional orthogonality is equivalent to zero integrated inner product on all past events.",
+      "probability_mean_iff_events": "An adapted Banach-valued candidate equals the conditional mean iff it agrees on every past event."
+    },
+    "adapted_sha256": "d20503a37b755c48468d618c4294cd621d8b51b0a7e443b4a677ddd79db1d77b"
+  }
+}

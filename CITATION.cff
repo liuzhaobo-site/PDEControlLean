@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use PDEControlLean, please cite the software and identify the commit you used. Cite the original mathematics separately."
+title: "PDEControlLean: Observability and Control Duality in Lean 4"
+type: software
+authors:
+  - name: "PDEControlLean contributors"
+version: "1.0.0"
+license: Apache-2.0
+abstract: "Lean 4 library for PDE control, observability, null controllability of the one-dimensional heat equation, Stokes operators, evolution equations, weak transport, smooth controls and conditional moments. Includes offline theorem search in English and Chinese."
+keywords:
+  - lean4
+  - mathlib
+  - formal-verification
+  - theorem-proving
+  - pde
+  - control-theory
+  - controllability
+  - observability
+  - conditional-expectation
+  - heat-equation
+  - navier-stokes
+  - sobolev-spaces
+  - semigroup-theory
+  - functional-analysis
+references:
+  - type: software
+    title: "LeanTransferDiscreteCarleman"
+    authors:
+      - family-names: "Wang"
+        given-names: "Yu"
+    commit: "617dbd4cc8a13b9a5026644b51088d721b9bddf6"
+    repository-code: "https://github.com/MrGodfrey/LeanTransferDiscreteCarleman"
+  - type: article
+    status: preprint
+    title: "From Continuous to Fully Discrete Carleman Estimates: A Transfer Principle for Parabolic Schemes"
+    authors:
+      - family-names: "Lü"
+        given-names: "Qi"
+      - family-names: "Wang"
+        given-names: "Yu"
+    url: "https://arxiv.org/abs/2610.02983v2"
+  - type: software
+    title: "Formal Papers"
+    authors:
+      - name: "Google DeepMind"
+    repository-code: "https://github.com/google-deepmind/formal-papers"
+  - type: software
+    title: "TauCeti"
+    authors:
+      - name: "The Tau Ceti contributors"
+    repository-code: "https://github.com/TauCetiProject/TauCeti"

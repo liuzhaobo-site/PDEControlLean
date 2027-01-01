@@ -1,0 +1,10 @@
+.lake/
+reports/
+.index/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.zip
+*.sqlite*

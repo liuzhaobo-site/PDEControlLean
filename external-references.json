@@ -1,0 +1,26 @@
+{
+  "title": "From Continuous to Fully Discrete Carleman Estimates: A Transfer Principle for Parabolic Schemes",
+  "authors": ["Qi Lü", "Yu Wang"],
+  "formalization_author": "Yu Wang",
+  "paper": "https://arxiv.org/abs/2610.02983v2",
+  "code": "https://github.com/MrGodfrey/LeanTransferDiscreteCarleman/tree/617dbd4cc8a13b9a5026644b51088d721b9bddf6",
+  "port": "https://github.com/google-deepmind/formal-papers-2026/tree/f9d1bd914e884d4f49573abc7aa3f2ba82fec413/arxiv/2610.02983",
+  "verification": "External reference only. Not imported or audited by PDEControlLean.",
+  "entries": [
+    {
+      "name": "Carleman.Physical.box_cartesian_controls_null_limits",
+      "file": "CartesianNullControlLimits.lean",
+      "summary": "Corollary 7.9. Heat equation internal null control on boxes via weak limits under independent Cartesian space and time refinement. Requires nested observation regions and admissible grids."
+    },
+    {
+      "name": "Carleman.Physical.finite_halfspace_p1_controls_null_limits",
+      "file": "FiniteHalfspaceP1NullControlLimits.lean",
+      "summary": "Heat equation null controllability via conforming P1 finite elements on bounded intersections of open halfspaces in dimensions at most three, under mesh and grading hypotheses."
+    },
+    {
+      "name": "Carleman.DirichletNullControlState",
+      "file": "DirichletNullControlState.lean",
+      "summary": "Definition of a continuous L² trace with the prescribed initial value, zero terminal state and the dual evolution equation for a Dirichlet energy solution."
+    }
+  ]
+}

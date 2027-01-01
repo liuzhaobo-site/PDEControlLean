@@ -1,0 +1,35 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "PDEControlLean: Observability and Control Duality in Lean 4",
+  "version": "1.0.0",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "PDEControlLean contributors"
+    }
+  ],
+  "license": "https://spdx.org/licenses/Apache-2.0.html",
+  "description": "Lean 4 library for PDE control, observability, null controllability of the one-dimensional heat equation, Stokes operators, evolution equations, weak transport, smooth controls and conditional moments. Includes offline theorem search in English and Chinese.",
+  "keywords": [
+    "lean4",
+    "mathlib",
+    "formal-verification",
+    "theorem-proving",
+    "pde",
+    "control-theory",
+    "controllability",
+    "observability",
+    "conditional-expectation",
+    "heat-equation",
+    "navier-stokes",
+    "sobolev-spaces",
+    "semigroup-theory",
+    "functional-analysis"
+  ],
+  "programmingLanguage": [
+    "Lean 4",
+    "Python"
+  ],
+  "runtimePlatform": "Lean 4.37.1"
+}

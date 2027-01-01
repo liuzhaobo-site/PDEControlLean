@@ -1,0 +1,148 @@
+{
+  "PDEControl.Duality.RankOpen": {
+    "category": "adaptation",
+    "reference": "NoSlip, 14 December 2026, Apache-2.0",
+    "reference_sha256": {
+      "Feedback/RankOpen.lean": "9d8f4a024831a650125bc7994c5387e6b2cf28aee4803354c0a05d18f4f5f78a"
+    },
+    "distributed_sha256": "9a3f493f6a85bdff4585460fd49ebab82f8b378f7eae765216cf5c1649df8768"
+  },
+  "PDEControl.Duality.TimeCutoff": {
+    "category": "new-proof",
+    "reference": "Scalar NS, Lemma 2.2 and terminal tracking",
+    "reference_sha256": {
+      "Shared/Taper.lean": "d542afdd8d49ee33072d18260865d4a4e29319e24c773c7fc320e1255b7d3745",
+      "Shared/TrackingTerminal.lean": "c496b8b0da433d291857b0b7b84c1d554830c02ecd9f47aae291190e77aaa5ca"
+    },
+    "distributed_sha256": "f595c2c7c97bc1efa0f871fabe20f67a05ec56c8448a17a67ce8d317f3c61e22"
+  },
+  "PDEControl.Duality.WeightedEndpoint": {
+    "category": "new-proof",
+    "reference": "Scalar NS, Lemma 2.2 and terminal tracking",
+    "reference_sha256": {
+      "Shared/Taper.lean": "d542afdd8d49ee33072d18260865d4a4e29319e24c773c7fc320e1255b7d3745",
+      "Shared/TrackingTerminal.lean": "c496b8b0da433d291857b0b7b84c1d554830c02ecd9f47aae291190e77aaa5ca"
+    },
+    "distributed_sha256": "9ced200698f96ecb5e59ca1b0493b6818dceabd4c3c08b4088d330c130d967d3"
+  },
+  "PDEControl.Duality.BVSampling": {
+    "category": "new-proof",
+    "reference": "Glass Euler",
+    "reference_sha256": {
+      "Next/SampleStep.lean": "dedfcba1861e606c0fae27c894fe200ecea11843ca854be2c823f78ef12de7d7",
+      "Next/SampleLimit.lean": "04e06971e47656c2cef7b42309608495149adadb4d51a90dc8d06258ba26e3dd"
+    },
+    "distributed_sha256": "58aa8569076a11a9bfa3e17c07fdefffe5161f8c43e0f2053b999159da6c1e44"
+  },
+  "PDEControl.Duality.MidpointSampling": {
+    "category": "new-proof",
+    "reference": "Glass Euler",
+    "reference_sha256": {
+      "Next/SampleStep.lean": "dedfcba1861e606c0fae27c894fe200ecea11843ca854be2c823f78ef12de7d7",
+      "Next/SampleLimit.lean": "04e06971e47656c2cef7b42309608495149adadb4d51a90dc8d06258ba26e3dd"
+    },
+    "distributed_sha256": "c9caf5c05d0d3c44efac348b50b3c677f2785b9b2d4e8e214d77bf038fa24b59"
+  },
+  "PDEControl.Duality.ConditionalTests": {
+    "category": "new-proof",
+    "reference": "A Counterexample to Single-Control Null Controllability of Stochastic Heat Equations",
+    "reference_sha256": {
+      "Paper/ConditionalDuality.lean": "3c0051e50792aa4c94b78cc3e049aa13cdc98ebb286da7f84c7f1fd17d41c8ec"
+    },
+    "distributed_sha256": "3150067bd6421752ca79dc17dad3c28211e41476410fa9ac5d60b8a81324e1bb"
+  },
+  "PDEControl.Duality.IndependentMoments": {
+    "category": "new-proof",
+    "reference": "A Counterexample to Single-Control Null Controllability of Stochastic Heat Equations",
+    "reference_sha256": {
+      "Paper/ConditionalMoments.lean": "2c01aabcc2ec4670d8c1a25fe7d2c4edd57a9a1b9422b86fedd315c02f14d7c7",
+      "lean435/HeatConditionalCross.lean.txt": "e6818007cf2f29d5b6d4038296e61b3836d725e642471304a75f562fccbe5827"
+    },
+    "distributed_sha256": "11041b38ad41466bb4c6e59afbe7482924477f96c278368cb64ac3b30ca15b44"
+  },
+  "PDEControl.Duality.Innovation": {
+    "category": "new-proof",
+    "reference": "A Counterexample to Single-Control Null Controllability of Stochastic Heat Equations",
+    "reference_sha256": {
+      "Paper/ConditionalMoments.lean": "2c01aabcc2ec4670d8c1a25fe7d2c4edd57a9a1b9422b86fedd315c02f14d7c7",
+      "lean435/HeatConditionalCross.lean.txt": "e6818007cf2f29d5b6d4038296e61b3836d725e642471304a75f562fccbe5827"
+    },
+    "distributed_sha256": "8345ceac0a2183130bd2263ad4aac0d3d74aad0ed4b2a13744a4a026fd51f41e"
+  },
+  "PDEControl.Duality.ConditionalPolarization": {
+    "category": "new-proof",
+    "reference": "A Counterexample to Single-Control Null Controllability of Stochastic Heat Equations",
+    "reference_sha256": {
+      "lean435/HeatHilbertCross.lean.txt": "ba950cb6f9fcbdeb63734345a8f4bb7af455bd2538cc016d94ae30b0f9321072"
+    },
+    "distributed_sha256": "58dcc71335f11637f1f1abc97e981dd6fa811de73a25b0e3fa2861905f4aeda9"
+  },
+  "PDEControl.Duality.WeakLaplacian": {
+    "category": "new-proof",
+    "reference": "A Counterexample to Single-Control Null Controllability of Stochastic Heat Equations",
+    "reference_sha256": {
+      "lean435/HeatWeakSecondDerivative.lean.txt": "c6492836410995cf1f73643f38de43b2965651d1fddd0690602368452a1fdf25",
+      "lean435/HeatWeakDirichlet.lean.txt": "b4857052da062cf9471dcd18fc15343907a178b955c899cc13ecdb80b88e3796"
+    },
+    "distributed_sha256": "e2ada6a3b4a47ec3f828a5800c417acb28cac2296cdef1b4f2aa2138abdb8d1a"
+  },
+  "PDEControl.Duality.RodDirichlet": {
+    "category": "new-proof",
+    "reference": "A Counterexample to Single-Control Null Controllability of Stochastic Heat Equations",
+    "reference_sha256": {
+      "lean435/HeatWeakSecondDerivative.lean.txt": "c6492836410995cf1f73643f38de43b2965651d1fddd0690602368452a1fdf25",
+      "lean435/HeatWeakDirichlet.lean.txt": "b4857052da062cf9471dcd18fc15343907a178b955c899cc13ecdb80b88e3796"
+    },
+    "distributed_sha256": "93307579b313f218b2bf9ee1c451b3f570a159e3bde9964d95bede232c6b5f35"
+  },
+  "PDEControl.Duality.SmoothControls": {
+    "category": "new-proof",
+    "reference": "KdV, 6 December 2026",
+    "reference_sha256": {
+      "KdV/Control/Density.lean": "3710eb5d8bd7d9aa3a878d67c43c58b8e6e007302b9bf185543115b231b73fc1"
+    },
+    "distributed_sha256": "c166ce07a1de5c098057b53441fb189dc32c763734ca6808a413ed053e67d4ae"
+  },
+  "PDEControl.Duality.WeakTransport": {
+    "category": "new-proof",
+    "reference": "Coron problem 7.1, 22 November 2026",
+    "reference_sha256": {
+      "CoronCritical/ClosedLipschitzWeakTransport.lean": "aa67a27f60ebf5691e7a21593ac558cf50a9d7432fec300f85a10cdfb409749b"
+    },
+    "distributed_sha256": "e443f3eadb3f09d3250e103851a5af1aa7ac5af0568530374bcab9fc82259777"
+  },
+  "PDEControl.Duality.Characteristic": {
+    "category": "new-proof",
+    "reference": "Coron problem 7.1, 22 November 2026",
+    "reference_sha256": {
+      "CoronCritical/ClosedLipschitzWeakTransport.lean": "aa67a27f60ebf5691e7a21593ac558cf50a9d7432fec300f85a10cdfb409749b"
+    },
+    "distributed_sha256": "8666486017acae9d9a0c6e70d030edf2d010f29b52157d384a652b24c9881464"
+  },
+  "PDEControl.Duality.TransportFlux": {
+    "category": "new-proof",
+    "reference": "Coron problem 7.1, 22 November 2026",
+    "reference_sha256": {
+      "CoronCritical/ClosedLipschitzWeakTransport.lean": "aa67a27f60ebf5691e7a21593ac558cf50a9d7432fec300f85a10cdfb409749b"
+    },
+    "distributed_sha256": "616f430fd8e8805f03c49aa25e0dc6f91a4f547677545f6f4fb4b3d349fff6cf"
+  },
+  "PDEControl.Duality.ProbabilityMoments": {
+    "category": "original-interface",
+    "reference": "PDEControlLean",
+    "reference_sha256": {
+      "PDEControl/Duality/Innovation.lean": "8345ceac0a2183130bd2263ad4aac0d3d74aad0ed4b2a13744a4a026fd51f41e",
+      "PDEControl/Duality/ConditionalPolarization.lean": "58dcc71335f11637f1f1abc97e981dd6fa811de73a25b0e3fa2861905f4aeda9"
+    },
+    "distributed_sha256": "d20503a37b755c48468d618c4294cd621d8b51b0a7e443b4a677ddd79db1d77b"
+  },
+  "PDEControl.Duality.TransportDensity": {
+    "category": "original-interface",
+    "reference": "PDEControlLean",
+    "reference_sha256": {
+      "PDEControl/Duality/TransportFlux.lean": "616f430fd8e8805f03c49aa25e0dc6f91a4f547677545f6f4fb4b3d349fff6cf",
+      "PDEControl/Duality/WeakTransport.lean": "e443f3eadb3f09d3250e103851a5af1aa7ac5af0568530374bcab9fc82259777"
+    },
+    "distributed_sha256": "9ee713173dfcb4581b4184b705a7b7fb18670694ea037f9214a5224053e4d984"
+  }
+}

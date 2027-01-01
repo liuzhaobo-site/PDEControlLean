@@ -1,0 +1,11 @@
+{
+  "archive": "noslip-ns-lean-v1.0.0.zip",
+  "archive_sha256": "60df7dcc2895852d0ad90d3352743335d0ddd04571e8526fdd365752f8f7e7f6",
+  "source_files": {
+    "noslip-ns-lean/NoSlip/A/RangeFactor.lean": "ef634f963e7faf80b6546afd3397d70a30f967b1f0851c73471b121f5830147b",
+    "noslip-ns-lean/NoSlip/A/ObservationFunctional.lean": "adfaeb37adfcf2c22d75e174ae50e8c1d1544cf81a1fe78d5369c841adafb1bc",
+    "noslip-ns-lean/NoSlip/A/Duality.lean": "022529c41ec978b6828f5c469635379677c581181bb44d5eac00f74bb22ca497",
+    "noslip-ns-lean/NoSlip/A/TestDual.lean": "272f22834b4bae2c9ad5973af158cc0b7b6d78eaafff528b2af176887fd13caa",
+    "noslip-ns-lean/NoSlip/A/FlowBoundedLinear.lean": "16a062f0b5934d2851acf1555c797d6b83cadddca940f7b8e97fedbc917f33dd"
+  }
+}
