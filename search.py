@@ -92,7 +92,7 @@ PHRASES = {
     r"\bdriven to (?:zero|rest)\b": "null control",
     r"\b(?:drive|steer|bring) (?:the )?(.+?) to (?:zero|rest)\b": r"\1 null control",
     r"\b(?:null|zero)[ -]controll?ability\b": "null control",
-    r"\bhilbert uniqueness method\b": "HUM",
+    r"\b(?:hilbert uniqueness method|hum(?: method| approach))\b": "HUM",
     r"\bvariation of constants\b": "Duhamel",
     r"\b1[ -]?d\b": "one dimensional",
     r"\bl\^?2\b": "L2",
@@ -332,6 +332,7 @@ def concepts(text, *, query=False):
     if query and operators:
         raise UnsupportedCondition("unrecognized relation " + " ".join(sorted(operators)))
     text = notation(text)
+    text = re.sub(r"(?i)\bhum\s*方法", " HUM ", text)
     text = CHINESE.sub(lambda m: " " + ZH[m[0]] + " ", text)
     for pattern, replacement in PHRASES.items():
         text = re.sub(pattern, replacement, text, flags=re.I)
@@ -385,11 +386,56 @@ def catalog():
     return records
 
 
+# Match whole questions only. Extra conditions must reach the condition parser.
+_OBS = r"observability(?: inequality| estimate)?|可观测性(?:不等式|估计)?|能观性(?:不等式)?"
+_CONTROL = r"(?:(?:null|zero|exact)[ -])?control(?:lability)?|(?:零|精确)?(?:能控性|可控性|控制)"
+_SIDE = rf"(?:the )?(?:{_OBS}|{_CONTROL})"
+_FORWARD = re.compile(
+    rf"(?:由|从)?\s*({_SIDE})\s*(?:implies|imply|yields|gives|leads to|⇒|→|->|=>|推出|蕴含|得到|推导出|证明)\s*({_SIDE})")
+_BACKWARD = re.compile(rf"({_SIDE}) (?:from|follows from|is implied by) ({_SIDE})")
+
+
+def directed_application(query):
+    text = " ".join(query.lower().split()).rstrip("?.？。")
+    text = re.sub(r"^(?:please |how (?:can i |do we |to )?|does |can |prove |show |"
+                  r"derive |deduce |that |请问|请|如何|证明|怎么)+", "", text)
+    text = re.sub(r"^(?:hum(?: method)?|hilbert uniqueness method|希尔伯特唯一性方法)[:： ]+", "", text)
+    match = _FORWARD.fullmatch(text)
+    if match:
+        premise, goal = match.groups()
+    elif (match := _BACKWARD.fullmatch(text)):
+        goal, premise = match.groups()
+    else:
+        return None
+    forward = bool(re.fullmatch(_OBS, premise.removeprefix("the ")))
+    if forward == bool(re.fullmatch(_OBS, goal.removeprefix("the "))):
+        return None
+    control = goal if forward else premise
+    if re.search("null|zero|零|exact|精确", control):
+        kind = "exact" if re.search("exact|精确", control) else "null"
+        return kind + "_control_iff_observability", ".mpr" if forward else ".mp"
+    return ("observability_implies_control" if forward else "control_implies_observability"), ""
+
+
 def search(query):
     query = query.strip()
     entries = catalog()
     if query in entries:
         return [entries[query][0]]
+    direction = directed_application(query)
+    if direction:
+        short, projection = direction
+        name = "PDEControl.Duality." + short
+        if projection:
+            maps = "K" if short.startswith("exact_") else "S K"
+            application = f"({name} {maps} hc){projection} h"
+        else:
+            application = f"{name} A B C hc h"
+        return [dict(entries[name][0], application=application)]
+    # Do not rank an unsupported implication as an unordered pair of topics.
+    if (re.search(r"\b(?:imply|implies|implied)\b|推出|蕴含", query, re.I)
+            and re.search(_OBS, query, re.I) and re.search(_CONTROL, query, re.I)):
+        return []
     try:
         terms = concepts(query, query=True)
     except UnsupportedCondition:
@@ -476,7 +522,7 @@ if __name__ == "__main__":
     if args.external and args.type:
         parser.error("--type is available for the local Lean catalog only")
     query = " ".join(args.query).strip()
-    if args.external or query not in catalog():
+    if args.external or (query not in catalog() and not directed_application(query)):
         try:
             concepts(query, query=True)
         except UnsupportedCondition as error:
@@ -493,6 +539,8 @@ if __name__ == "__main__":
                 print(record["verification"], record["formalization_author"])
             print(record["name"], " — ", record["source"], sep="")
             print(record["summary"])
+            if "application" in record:
+                print("Use", record["application"])
             if args.type:
                 print(record["lean_type"])
     if not results and not args.json:

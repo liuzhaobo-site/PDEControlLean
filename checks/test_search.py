@@ -520,6 +520,59 @@ class TestPublicInterface(unittest.TestCase):
         self.assertFalse(search("矩阵满列秩的开性"))
         self.assertFalse(search("条件极化公式 T ≤ 0"))
 
+    def test_control_directions(self):
+        for query, theorem, direction in [
+            ("由可观测性不等式推出零能控性", "null_control_iff_observability", ".mpr"),
+            ("如何从零能控性推导出可观测性不等式？", "null_control_iff_observability", ".mp"),
+            ("observability inequality implies null controllability", "null_control_iff_observability", ".mpr"),
+            ("null controllability implies observability", "null_control_iff_observability", ".mp"),
+            ("HUM observability implies null controllability", "null_control_iff_observability", ".mpr"),
+            ("derive null controllability from observability", "null_control_iff_observability", ".mpr"),
+            ("derive observability from null controllability", "null_control_iff_observability", ".mp"),
+            ("does observability imply exact controllability?", "exact_control_iff_observability", ".mpr"),
+            ("精确能控性蕴含可观测性", "exact_control_iff_observability", ".mp"),
+            ("observability → control", "observability_implies_control", ""),
+            ("control implies observability", "control_implies_observability", ""),
+        ]:
+            with self.subTest(query=query):
+                result, = search(query)
+                name = "PDEControl.Duality." + theorem
+                self.assertEqual(result["name"], name)
+                if direction:
+                    maps = "K" if theorem.startswith("exact_") else "S K"
+                    self.assertEqual(result["application"], f"({name} {maps} hc){direction} h")
+                else:
+                    self.assertEqual(result["application"], name + " A B C hc h")
+                self.assertNotIn("application", search(name)[0])
+
+    def test_control_direction_limits(self):
+        for query in ["observability does not imply null controllability",
+                      "weak observability implies null controllability",
+                      "observability implies approximate controllability",
+                      "observability implies null controllability for heat equation",
+                      "可观测性不等式推出零能控性 T ≤ 0", "可观测性不能推出零能控性",
+                      "二维热方程零能控性", "可观测性推出零能控性 ω = ∅"]:
+            with self.subTest(query=query):
+                self.assertFalse(search(query))
+
+    def test_hum_synonyms(self):
+        for query in ["HUM method", "HUM approach", "HUM方法", "HUM 方法",
+                      "Hilbert uniqueness method", "希尔伯特唯一性方法"]:
+            self.assertEqual(search(query)[0]["name"], "PDEControl.Duality.observability_iff_control")
+
+    def test_direction_cli(self):
+        for query, suffix in [("由可观测性不等式推出零能控性", ".mpr h"),
+                              ("null controllability implies observability", ".mp h")]:
+            output = subprocess.check_output([sys.executable, str(ROOT/"search.py"), query, "--json"])
+            self.assertTrue(json.loads(output)["application"].endswith(suffix))
+
+    def test_application_links(self):
+        examples = (ROOT / "checks/Applications.lean").read_text().splitlines()
+        links = re.findall(r"checks/Applications\.lean#L(\d+)", (ROOT / "README.md").read_text())
+        self.assertEqual(list(map(int, links)), [i for i, line in enumerate(examples, 1)
+                                                if line.startswith("example ")])
+        self.assertEqual(len(links), 6)
+
     def test_bilingual_guide(self):
         from search import guide
         self.assertEqual(len(guide()), 43)

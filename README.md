@@ -8,6 +8,21 @@
 
 The library formalizes the real Hilbert space argument used in PDE control and the Hilbert uniqueness method (HUM). The abstract method takes an evolution, an observation estimate and a terminal duality identity as inputs. The one-dimensional heat application includes its own proof by moments. The library contains 1,120 public theorems, five structures and 228 definitions (including eighteen abbreviations). Four unmodified [PaperLib modules](NOTICE.md) contribute 133 analysis results.
 
+## PDE control theory in Lean 4
+
+The following [six examples](checks/Applications.lean) use Mathlib and the public library imports. Each starts from explicit hypotheses and ends with an application of a library theorem. Copy the imports and variable declarations at the top along with the example.
+
+| Mathematical question | Lean proof step |
+|---|---|
+| Does an observability inequality imply null controllability with the same control cost? | [Apply the reverse implication](checks/Applications.lean#L11) of `null_control_iff_observability` using `.mpr`. |
+| Does a uniform null control estimate imply observability? | [Apply the forward implication](checks/Applications.lean#L17) using `.mp`. |
+| When does an adjoint lower bound give exact controllability? | [Solve K u = x](checks/Applications.lean#L23) with `exact_control_iff_observability`. |
+| How does the Hilbert uniqueness method (HUM method) construct a control from an observation estimate? | [Use abstract duality](checks/Applications.lean#L29) with `observability_implies_control`. |
+| How do I prove internal null controllability of the one-dimensional Dirichlet heat equation? | [Apply the heat equation theorem](checks/Applications.lean#L36) on (0, π) at time 1 for any nonempty open subregion. |
+| Are smooth controls dense in L² on an interval? | [Approximate an input](checks/Applications.lean#L45) to any positive tolerance with `smooth_controls_dense`. |
+
+For heat equation null controllability, the control has type `ℝ → HeatState`. The support condition holds almost everywhere in space at each time. For the abstract results, supply the observation estimate for your equation separately.
+
 ## Mathematical guide
 
 | Topic | Where to start |
@@ -42,12 +57,15 @@ Run the offline search from the repository root. The English and Chinese questio
 
 ```sh
 python3 search.py "How can I steer the heat equation to rest?" --type -n 1
+python3 search.py "由可观测性不等式推出零能控性" --json -n 1
 python3 search.py "如何构造有界线性控制算子？" --json -n 1
 python3 search.py "热方程弱解与温和解的等价性"
 python3 search.py --external "索伯列夫迹定理"
 ```
 
 The search accepts H¹ and H^1, H⁻¹ and H^{-1}, H₀¹ and H_0^1, and L∞ and L^{\infty}. In PDE queries Ω denotes a domain and ω denotes an interior control region. These are search conventions. Always check the exact type. Try `python3 search.py --external "W^{1,p}"` for separate Sobolev references.
+
+For directional queries the optional JSON field `application` gives a Lean expression using the variable names in the examples. Apply `.mp` or `.mpr` after supplying the maps and the nonnegative cost hypothesis. The printed type may omit implicit arguments. Consult the source for exact binder types.
 
 The vocabulary is finite. Try fewer words if the search misses a result. Keep the domain, dimension and boundary conditions when checking a candidate. A missing match does not establish that no theorem exists.
 

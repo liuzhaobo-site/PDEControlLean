@@ -106,7 +106,8 @@ for unit in ("RankOpen", "TimeCutoff", "WeightedEndpoint", "BVSampling", "Midpoi
 for mod, entry in extractions.items():
     require(mod in modules and before[modules[mod]] == entry['adapted_sha256'], 'Review extraction '+mod)
 require(len(names)==1353 and list(names.values()).count('theorem')==1120,'Review changed API inventory')
-require(not re.search(r'\b(sorry|admit|axiom|unsafe|native_decide|implemented_by|extern|sorryAx)\b',Path('checks/Example.lean').read_text()),'Invalid example')
+for example in ('Example', 'Applications'):
+    require(not re.search(r'\b(sorry|admit|axiom|unsafe|native_decide|implemented_by|extern|sorryAx)\b',Path(f'checks/{example}.lean').read_text()),'Invalid example '+example)
 check_dependencies(command, 'before')
 command('build','lake','build','PDEControl')
 check_dependencies(command, 'built')
@@ -133,6 +134,7 @@ types = command('types',*lean,str(api))
 for n in [*names,*imports]:
     require("'"+n+"' depends on axioms:" in types or "'"+n+"' does not depend on any axioms" in types,'Missing axiom output '+n)
 command('example',*lean,'checks/Example.lean')
+command('applications',*lean,'checks/Applications.lean')
 kernel = command('kernel',*lean,'checks/Kernel.lean')
 require('PASS Lean kernel replay PDEControl' in kernel and 'skipped=0 ' in kernel,'Incomplete replay')
 def inventory(log):
